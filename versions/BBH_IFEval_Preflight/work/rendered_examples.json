@@ -1,0 +1,14 @@
+{
+  "qwen2.5-3b-instruct": {
+    "bbh_with_system": "<|im_start|>system\nYou are a helpful assistant.\n\nEvaluate the result of a random Boolean expression.<|im_end|>\n<|im_start|>user\nQ: not ( ( not not True ) ) is\nA:<|im_end|>\n<|im_start|>assistant\nFalse<|im_end|>\n<|im_start|>user\nQ: True and False and not True and True is\nA:<|im_end|>\n<|im_start|>assistant\nFalse<|im_end|>\n<|im_start|>user\nQ: not not ( not ( False ) ) is\nA:<|im_end|>\n<|im_start|>assistant\nTrue<|im_end|>\n<|im_start|>user\nQ: not False or ( True ) and True is\nA:<|im_end|>\n<|im_start|>assistant\n",
+    "bbh_without_system_first_400": "<|im_start|>system\nEvaluate the result of a random Boolean expression.<|im_end|>\n<|im_start|>user\nQ: not ( ( not not True ) ) is\nA:<|im_end|>\n<|im_start|>assistant\nFalse<|im_end|>\n<|im_start|>user\nQ: True and False and not True and True is\nA:<|im_end|>\n<|im_start|>assistant\nFalse<|im_end|>\n<|im_start|>user\nQ: not not ( not ( False ) ) is\nA:<|im_end|>\n<|im_start|>assistant\nTrue<|im_end|>\n<|im_start",
+    "system_text_count": 1,
+    "bbh_description_is_system_message_without_instruction": true
+  },
+  "smollm2-1.7b-instruct": {
+    "bbh_with_system": "<|im_start|>system\nYou are a helpful assistant.\n\nEvaluate the result of a random Boolean expression.<|im_end|>\n<|im_start|>user\nQ: not ( ( not not True ) ) is\nA:<|im_end|>\n<|im_start|>assistant\nFalse<|im_end|>\n<|im_start|>user\nQ: True and False and not True and True is\nA:<|im_end|>\n<|im_start|>assistant\nFalse<|im_end|>\n<|im_start|>user\nQ: not not ( not ( False ) ) is\nA:<|im_end|>\n<|im_start|>assistant\nTrue<|im_end|>\n<|im_start|>user\nQ: not False or ( True ) and True is\nA:<|im_end|>\n<|im_start|>assistant\n",
+    "bbh_without_system_first_400": "<|im_start|>system\nEvaluate the result of a random Boolean expression.<|im_end|>\n<|im_start|>user\nQ: not ( ( not not True ) ) is\nA:<|im_end|>\n<|im_start|>assistant\nFalse<|im_end|>\n<|im_start|>user\nQ: True and False and not True and True is\nA:<|im_end|>\n<|im_start|>assistant\nFalse<|im_end|>\n<|im_start|>user\nQ: not not ( not ( False ) ) is\nA:<|im_end|>\n<|im_start|>assistant\nTrue<|im_end|>\n<|im_start",
+    "system_text_count": 1,
+    "bbh_description_is_system_message_without_instruction": true
+  }
+}

@@ -1,0 +1,74 @@
+2026-11-24:17:39:19 WARNING  [config.evaluate_config:337] --limit SHOULD ONLY BE USED FOR TESTING. REAL METRICS SHOULD NOT BE COMPUTED USING LIMIT.
+2026-11-24:17:39:27 INFO     [_cli.run:392] Selected Tasks: ['gsm8k', 'minerva_math_algebra']
+2026-11-24:17:39:27 INFO     [evaluator:214] Setting random seed to 42 | Setting numpy seed to 42 | Setting torch manual seed to 42 | Setting fewshot manual seed to 42
+2026-11-24:17:39:27 WARNING  [evaluator:226] generation_kwargs: {'max_gen_toks': 1024} specified through cli, these settings will update set parameters in yaml tasks. Ensure 'do_sample=True' for non-greedy decoding!
+2026-11-24:17:39:27 INFO     [evaluator:239] Initializing hf model, with arguments: {'pretrained': '/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1', 'dtype': 'float16'}
+2026-11-24:17:39:30 INFO     [models.huggingface:289] Using device 'cuda:0'
+2026-11-24:17:39:30 INFO     [models.huggingface:582] Model parallel was set to False, max memory was not set, and device map was set to {'': 'cuda:0'}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.50it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.10it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.98it/s]
+Using the latest cached version of the dataset since openai/gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'main' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/openai___gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866 (last modified on Tue Nov 24 16:58:28 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'algebra' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/EleutherAI___hendrycks_math/algebra/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Tue Nov 24 16:58:41 2026).
+2026-11-24:17:39:32 INFO     [evaluator_utils:472] Selected tasks:
+2026-11-24:17:39:32 INFO     [evaluator_utils:506] Task: gsm8k (gsm8k/gsm8k.yaml)
+2026-11-24:17:39:32 INFO     [evaluator_utils:506] Task: minerva_math_algebra (minerva_math/minerva_math_algebra.yaml)
+2026-11-24:17:39:32 INFO     [evaluator:314] gsm8k: Using gen_kwargs: {'until': ['Question:', '</s>', '<|im_end|>'], 'do_sample': False, 'temperature': 0.0, 'max_gen_toks': 1024}
+2026-11-24:17:39:32 INFO     [evaluator:314] minerva_math_algebra: Using gen_kwargs: {'until': ['Problem:'], 'do_sample': False, 'temperature': 0.0, 'max_gen_toks': 1024}
+2026-11-24:17:39:32 INFO     [api.task:312] Building contexts for gsm8k on rank 0...
+  0%|          | 0/50 [00:00<?, ?it/s] 52%|█████▏    | 26/50 [00:00<00:00, 257.14it/s]100%|██████████| 50/50 [00:00<00:00, 267.41it/s]
+2026-11-24:17:39:32 INFO     [api.task:312] Building contexts for minerva_math_algebra on rank 0...
+  0%|          | 0/50 [00:00<?, ?it/s] 74%|███████▍  | 37/50 [00:00<00:00, 365.42it/s]100%|██████████| 50/50 [00:00<00:00, 365.21it/s]
+2026-11-24:17:39:32 INFO     [evaluator:589] Running generate_until requests
+Running generate_until requests:   0%|          | 0/100 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Running generate_until requests:   1%|          | 1/100 [00:14<23:49, 14.44s/it]Running generate_until requests:   9%|▉         | 9/100 [00:36<05:34,  3.68s/it]Running generate_until requests:  17%|█▋        | 17/100 [00:46<03:11,  2.31s/it]Running generate_until requests:  25%|██▌       | 25/100 [01:01<02:38,  2.12s/it]Running generate_until requests:  33%|███▎      | 33/100 [01:19<02:24,  2.15s/it]Running generate_until requests:  41%|████      | 41/100 [01:35<02:03,  2.10s/it]Running generate_until requests:  49%|████▉     | 49/100 [01:44<01:31,  1.79s/it]Running generate_until requests:  51%|█████     | 51/100 [02:22<02:59,  3.66s/it]Running generate_until requests:  59%|█████▉    | 59/100 [02:55<02:36,  3.82s/it]Running generate_until requests:  67%|██████▋   | 67/100 [03:32<02:14,  4.08s/it]Running generate_until requests:  75%|███████▌  | 75/100 [03:59<01:36,  3.85s/it]Running generate_until requests:  83%|████████▎ | 83/100 [04:19<00:58,  3.44s/it]Running generate_until requests:  91%|█████████ | 91/100 [04:37<00:27,  3.05s/it]Running generate_until requests:  99%|█████████▉| 99/100 [04:46<00:02,  2.44s/it]Running generate_until requests: 100%|██████████| 100/100 [04:46<00:00,  2.86s/it]
+fatal: not a git repository (or any of the parent directories): .git
+2026-11-24:17:44:21 INFO     [loggers.evaluation_tracker:247] Saving results aggregated
+2026-11-24:17:44:21 INFO     [loggers.evaluation_tracker:119] Saving per-task samples to /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/override/harness_logs/phaseB/gen_math/__home__qazaleh__.cache__huggingface__hub__models--Qwen--Qwen2.5-3B-Instruct__snapshots__aa8e72537993ba99e69dfaafa59ed015b17504d1/*.jsonl
+hf ({'pretrained': '/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1', 'dtype': 'float16'}), gen_kwargs: ({'max_gen_toks': 1024}), limit: 50.0, num_fewshot: None, batch_size: 8
+|       Tasks        |Version|     Filter     |n-shot|  Metric   |   |Value|   |Stderr|
+|--------------------|------:|----------------|-----:|-----------|---|----:|---|-----:|
+|gsm8k               |    3.0|flexible-extract|     5|exact_match|↑  | 0.72|±  |0.0641|
+|                    |       |strict-match    |     5|exact_match|↑  | 0.04|±  |0.0280|
+|minerva_math_algebra|    3.1|none            |     4|exact_match|↑  | 0.00|±  |0.0000|
+|                    |       |none            |     4|math_verify|↑  | 0.88|±  |0.0464|
+
+{
+  "phase": "B",
+  "variant": "override",
+  "group": "gen_math",
+  "gen_kwargs_override": {
+    "max_gen_toks": 1024
+  },
+  "batch_size": 8,
+  "argv": [
+    "lm-eval",
+    "run",
+    "--model",
+    "hf",
+    "--model_args",
+    "pretrained=/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1,dtype=float16",
+    "--tasks",
+    "gsm8k,minerva_math_algebra",
+    "--apply_chat_template",
+    "--fewshot_as_multiturn",
+    "true",
+    "--batch_size",
+    "8",
+    "--seed",
+    "42",
+    "--limit",
+    "50",
+    "--log_samples",
+    "--output_path",
+    "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/override/harness_logs/phaseB/gen_math",
+    "--gen_kwargs",
+    "{\"max_gen_toks\": 1024}"
+  ],
+  "wall_seconds": 302.3,
+  "peak_gpu_memory_reserved_gb": 8.066,
+  "peak_gpu_memory_allocated_gb": 7.653,
+  "torch": "2.9.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "weights_unchanged": true
+}

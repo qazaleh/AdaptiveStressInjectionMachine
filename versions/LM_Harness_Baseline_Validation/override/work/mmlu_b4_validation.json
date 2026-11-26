@@ -1,0 +1,17 @@
+{
+  "passed": false,
+  "checks": {
+    "n_docs_10": true,
+    "inputs_identical": true,
+    "selected_identical": true,
+    "acc_identical": true,
+    "all_finite": true,
+    "max_abs_delta_le_0.05": false
+  },
+  "tolerance_nats": 0.05,
+  "max_abs_delta": 0.09375,
+  "n_exactly_equal_logliks": 15,
+  "peak_gpu_memory_reserved_gb": 8.678,
+  "wall_seconds": 14.4,
+  "weights_unchanged": true
+}

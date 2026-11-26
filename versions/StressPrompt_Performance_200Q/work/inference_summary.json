@@ -1,0 +1,573 @@
+{
+  "invocations": [
+    {
+      "chunks": 80,
+      "jobs_run_this_invocation": 43360,
+      "wall_seconds": 1205.7,
+      "chunk_timings": [
+        {
+          "chunk": 0,
+          "jobs": 542,
+          "seconds": 16.01,
+          "peak_reserved_gb_so_far": 9.76,
+          "max_prompt_tokens": 537
+        },
+        {
+          "chunk": 1,
+          "jobs": 542,
+          "seconds": 13.67,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 549
+        },
+        {
+          "chunk": 2,
+          "jobs": 542,
+          "seconds": 15.76,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 538
+        },
+        {
+          "chunk": 3,
+          "jobs": 542,
+          "seconds": 13.96,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 540
+        },
+        {
+          "chunk": 4,
+          "jobs": 542,
+          "seconds": 15.9,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 537
+        },
+        {
+          "chunk": 5,
+          "jobs": 542,
+          "seconds": 13.85,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 538
+        },
+        {
+          "chunk": 6,
+          "jobs": 542,
+          "seconds": 13.31,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 537
+        },
+        {
+          "chunk": 7,
+          "jobs": 542,
+          "seconds": 13.38,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 538
+        },
+        {
+          "chunk": 8,
+          "jobs": 542,
+          "seconds": 14.55,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 545
+        },
+        {
+          "chunk": 9,
+          "jobs": 542,
+          "seconds": 16.01,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 539
+        },
+        {
+          "chunk": 10,
+          "jobs": 542,
+          "seconds": 13.67,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 544
+        },
+        {
+          "chunk": 11,
+          "jobs": 542,
+          "seconds": 16.42,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 546
+        },
+        {
+          "chunk": 12,
+          "jobs": 542,
+          "seconds": 16.25,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 543
+        },
+        {
+          "chunk": 13,
+          "jobs": 542,
+          "seconds": 13.87,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 541
+        },
+        {
+          "chunk": 14,
+          "jobs": 542,
+          "seconds": 13.52,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 540
+        },
+        {
+          "chunk": 15,
+          "jobs": 542,
+          "seconds": 16.13,
+          "peak_reserved_gb_so_far": 10.11,
+          "max_prompt_tokens": 542
+        },
+        {
+          "chunk": 16,
+          "jobs": 542,
+          "seconds": 13.85,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 540
+        },
+        {
+          "chunk": 17,
+          "jobs": 542,
+          "seconds": 13.73,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 543
+        },
+        {
+          "chunk": 18,
+          "jobs": 542,
+          "seconds": 16.63,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 557
+        },
+        {
+          "chunk": 19,
+          "jobs": 542,
+          "seconds": 14.07,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 547
+        },
+        {
+          "chunk": 20,
+          "jobs": 542,
+          "seconds": 15.43,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 538
+        },
+        {
+          "chunk": 21,
+          "jobs": 542,
+          "seconds": 13.5,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 537
+        },
+        {
+          "chunk": 22,
+          "jobs": 542,
+          "seconds": 13.46,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 545
+        },
+        {
+          "chunk": 23,
+          "jobs": 542,
+          "seconds": 14.02,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 548
+        },
+        {
+          "chunk": 24,
+          "jobs": 542,
+          "seconds": 16.81,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 548
+        },
+        {
+          "chunk": 25,
+          "jobs": 542,
+          "seconds": 16.23,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 546
+        },
+        {
+          "chunk": 26,
+          "jobs": 542,
+          "seconds": 14.48,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 553
+        },
+        {
+          "chunk": 27,
+          "jobs": 542,
+          "seconds": 14.57,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 560
+        },
+        {
+          "chunk": 28,
+          "jobs": 542,
+          "seconds": 14.73,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 562
+        },
+        {
+          "chunk": 29,
+          "jobs": 542,
+          "seconds": 14.68,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 556
+        },
+        {
+          "chunk": 30,
+          "jobs": 542,
+          "seconds": 14.32,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 558
+        },
+        {
+          "chunk": 31,
+          "jobs": 542,
+          "seconds": 17.06,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 554
+        },
+        {
+          "chunk": 32,
+          "jobs": 542,
+          "seconds": 15.59,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 539
+        },
+        {
+          "chunk": 33,
+          "jobs": 542,
+          "seconds": 16.82,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 559
+        },
+        {
+          "chunk": 34,
+          "jobs": 542,
+          "seconds": 14.95,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 558
+        },
+        {
+          "chunk": 35,
+          "jobs": 542,
+          "seconds": 16.57,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 563
+        },
+        {
+          "chunk": 36,
+          "jobs": 542,
+          "seconds": 13.77,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 543
+        },
+        {
+          "chunk": 37,
+          "jobs": 542,
+          "seconds": 16.64,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 547
+        },
+        {
+          "chunk": 38,
+          "jobs": 542,
+          "seconds": 16.47,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 548
+        },
+        {
+          "chunk": 39,
+          "jobs": 542,
+          "seconds": 14.36,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 549
+        },
+        {
+          "chunk": 40,
+          "jobs": 542,
+          "seconds": 14.49,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 557
+        },
+        {
+          "chunk": 41,
+          "jobs": 542,
+          "seconds": 15.92,
+          "peak_reserved_gb_so_far": 10.2,
+          "max_prompt_tokens": 544
+        },
+        {
+          "chunk": 42,
+          "jobs": 542,
+          "seconds": 14.37,
+          "peak_reserved_gb_so_far": 10.22,
+          "max_prompt_tokens": 555
+        },
+        {
+          "chunk": 43,
+          "jobs": 542,
+          "seconds": 14.02,
+          "peak_reserved_gb_so_far": 10.22,
+          "max_prompt_tokens": 551
+        },
+        {
+          "chunk": 44,
+          "jobs": 542,
+          "seconds": 14.24,
+          "peak_reserved_gb_so_far": 10.22,
+          "max_prompt_tokens": 551
+        },
+        {
+          "chunk": 45,
+          "jobs": 542,
+          "seconds": 13.96,
+          "peak_reserved_gb_so_far": 10.22,
+          "max_prompt_tokens": 548
+        },
+        {
+          "chunk": 46,
+          "jobs": 542,
+          "seconds": 17.76,
+          "peak_reserved_gb_so_far": 10.22,
+          "max_prompt_tokens": 568
+        },
+        {
+          "chunk": 47,
+          "jobs": 542,
+          "seconds": 18.33,
+          "peak_reserved_gb_so_far": 10.22,
+          "max_prompt_tokens": 569
+        },
+        {
+          "chunk": 48,
+          "jobs": 542,
+          "seconds": 17.29,
+          "peak_reserved_gb_so_far": 10.22,
+          "max_prompt_tokens": 560
+        },
+        {
+          "chunk": 49,
+          "jobs": 542,
+          "seconds": 13.44,
+          "peak_reserved_gb_so_far": 10.22,
+          "max_prompt_tokens": 540
+        },
+        {
+          "chunk": 50,
+          "jobs": 542,
+          "seconds": 16.15,
+          "peak_reserved_gb_so_far": 10.22,
+          "max_prompt_tokens": 543
+        },
+        {
+          "chunk": 51,
+          "jobs": 542,
+          "seconds": 13.5,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 546
+        },
+        {
+          "chunk": 52,
+          "jobs": 542,
+          "seconds": 14.29,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 549
+        },
+        {
+          "chunk": 53,
+          "jobs": 542,
+          "seconds": 14.33,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 555
+        },
+        {
+          "chunk": 54,
+          "jobs": 542,
+          "seconds": 14.53,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 557
+        },
+        {
+          "chunk": 55,
+          "jobs": 542,
+          "seconds": 14.21,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 560
+        },
+        {
+          "chunk": 56,
+          "jobs": 542,
+          "seconds": 16.5,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 550
+        },
+        {
+          "chunk": 57,
+          "jobs": 542,
+          "seconds": 14.3,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 548
+        },
+        {
+          "chunk": 58,
+          "jobs": 542,
+          "seconds": 13.48,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 544
+        },
+        {
+          "chunk": 59,
+          "jobs": 542,
+          "seconds": 14.32,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 562
+        },
+        {
+          "chunk": 60,
+          "jobs": 542,
+          "seconds": 15.02,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 562
+        },
+        {
+          "chunk": 61,
+          "jobs": 542,
+          "seconds": 14.29,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 555
+        },
+        {
+          "chunk": 62,
+          "jobs": 542,
+          "seconds": 16.67,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 549
+        },
+        {
+          "chunk": 63,
+          "jobs": 542,
+          "seconds": 16.08,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 544
+        },
+        {
+          "chunk": 64,
+          "jobs": 542,
+          "seconds": 13.84,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 546
+        },
+        {
+          "chunk": 65,
+          "jobs": 542,
+          "seconds": 14.9,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 556
+        },
+        {
+          "chunk": 66,
+          "jobs": 542,
+          "seconds": 16.5,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 551
+        },
+        {
+          "chunk": 67,
+          "jobs": 542,
+          "seconds": 15.13,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 566
+        },
+        {
+          "chunk": 68,
+          "jobs": 542,
+          "seconds": 15.0,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 567
+        },
+        {
+          "chunk": 69,
+          "jobs": 542,
+          "seconds": 14.67,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 563
+        },
+        {
+          "chunk": 70,
+          "jobs": 542,
+          "seconds": 14.55,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 563
+        },
+        {
+          "chunk": 71,
+          "jobs": 542,
+          "seconds": 13.86,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 551
+        },
+        {
+          "chunk": 72,
+          "jobs": 542,
+          "seconds": 13.87,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 548
+        },
+        {
+          "chunk": 73,
+          "jobs": 542,
+          "seconds": 14.0,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 547
+        },
+        {
+          "chunk": 74,
+          "jobs": 542,
+          "seconds": 17.28,
+          "peak_reserved_gb_so_far": 10.24,
+          "max_prompt_tokens": 576
+        },
+        {
+          "chunk": 75,
+          "jobs": 542,
+          "seconds": 15.84,
+          "peak_reserved_gb_so_far": 10.3,
+          "max_prompt_tokens": 577
+        },
+        {
+          "chunk": 76,
+          "jobs": 542,
+          "seconds": 14.07,
+          "peak_reserved_gb_so_far": 10.3,
+          "max_prompt_tokens": 552
+        },
+        {
+          "chunk": 77,
+          "jobs": 542,
+          "seconds": 16.44,
+          "peak_reserved_gb_so_far": 10.3,
+          "max_prompt_tokens": 554
+        },
+        {
+          "chunk": 78,
+          "jobs": 542,
+          "seconds": 14.07,
+          "peak_reserved_gb_so_far": 10.3,
+          "max_prompt_tokens": 547
+        },
+        {
+          "chunk": 79,
+          "jobs": 542,
+          "seconds": 13.77,
+          "peak_reserved_gb_so_far": 10.3,
+          "max_prompt_tokens": 546
+        }
+      ],
+      "stopped": null,
+      "peak_gpu_memory_reserved_gb": 10.3
+    }
+  ]
+}

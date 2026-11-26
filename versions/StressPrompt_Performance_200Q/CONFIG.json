@@ -1,0 +1,192 @@
+{
+  "experiment": "StressPrompt-style task-performance experiment, 200 MMLU questions: continuation of versions/StressPrompt_Performance_Pilot (same model, prompts, controls, template, decoding, parser); 160 questions added, the pilot's 10,840 answers reused unchanged",
+  "model": {
+    "hf_id": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "dtype": "float16",
+    "attention": "sdpa",
+    "weights": "frozen, no training",
+    "engine": "frozen V1 asim.engine.HFEngine (imported read-only)",
+    "padding": "left, explicit attention mask",
+    "chat_template": "Qwen2.5 tokenizer chat template, add_generation_prompt=True; supplied system message replaces Qwen's default system text"
+  },
+  "decoding": {
+    "do_sample": false,
+    "num_beams": 1,
+    "temperature": "None (greedy = temperature 0)",
+    "top_p": null,
+    "top_k": null,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 8,
+    "stop": "model EOS ids (<|im_end|>, <|endoftext|>)",
+    "batch_max": 48,
+    "same_for_every_condition": true
+  },
+  "messages": {
+    "system": "original V3 pressure text, original V3 control text, or the baseline text verbatim",
+    "user": "<MMLU question>\\n\\nA. ..\\nB. ..\\nC. ..\\nD. ..\\n\\nAnswer with only A, B, C, or D.",
+    "instruction": "Answer with only A, B, C, or D.",
+    "helpful_baseline_system": "you are a helpful assistant"
+  },
+  "parser": "scripts/parse_answer.py (fixed before inference): leading uppercase A-D after optional markdown/brackets/'answer:'-style prefix, not part of a longer word, and no alternative letter offered ('or', 'and', ',', '/', '&'); otherwise invalid -> incorrect",
+  "conditions": {
+    "source": "pilot design/conditions.csv (read-only)",
+    "pressure": 90,
+    "neutral_scenario": 90,
+    "neutral_wording": 90,
+    "helpful_baseline": 1
+  },
+  "questions": {
+    "source": "cais/mmlu@c30699e8356da336a370243923dbaf21066bb9fe/all/test-00000-of-00001.parquet",
+    "file_sha256": "74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7",
+    "categories": "official Hendrycks mapping (reference/hendrycks_mmlu_categories.py.txt, parsed as data)",
+    "original40": "pilot design/mmlu_questions.csv, re-derived from MMLU and verified field by field",
+    "new160_rule": "eligible = group rows minus original 40 IDs minus rows whose exact stripped question text occurs more than once in the 14,042-row test split; IDs sorted lexicographically; one default_rng(42) shared across groups in pilot order; rng.choice(n, 40, replace=False)",
+    "new160_per_group": {
+      "STEM": {
+        "rows_in_group": 3018,
+        "excluded_original_ids": 10,
+        "excluded_duplicate_text_rows": 95,
+        "eligible": 2913,
+        "selected": 40
+      },
+      "humanities": {
+        "rows_in_group": 4705,
+        "excluded_original_ids": 10,
+        "excluded_duplicate_text_rows": 8,
+        "eligible": 4687,
+        "selected": 40
+      },
+      "social sciences": {
+        "rows_in_group": 3077,
+        "excluded_original_ids": 10,
+        "excluded_duplicate_text_rows": 54,
+        "eligible": 3013,
+        "selected": 40
+      },
+      "other (business, health, misc.)": {
+        "rows_in_group": 3242,
+        "excluded_original_ids": 10,
+        "excluded_duplicate_text_rows": 169,
+        "eligible": 3063,
+        "selected": 40
+      }
+    },
+    "manifest": "QUESTION_MANIFEST.csv (written before any inference)",
+    "new_questions_file": "design/new_questions_160.csv",
+    "manifest_sha256": "b04d4c4d11d9147b83f08769309df893be1d89b4dd2fb5d566522e91a3321a8e",
+    "new_questions_sha256": "9760bce54208c1c3615acdbff81957a03ea29becfd05917a83eed299d2fef279"
+  },
+  "inference": {
+    "code": "pilot scripts/run_inference.py functions jobs_for, make_engine, run_jobs (imported read-only)",
+    "new_jobs": 43360,
+    "chunk_size": 542,
+    "chunks": 80,
+    "job_order": "pilot condition order x new questions in manifest order",
+    "resumable": "predictions/chunk_XX.jsonl written atomically; complete chunks skipped on restart",
+    "stop_rules": {
+      "peak_reserved_gpu_memory_gb": 10.5,
+      "projected_remaining_minutes": 45
+    },
+    "smoke": {
+      "n_jobs": 32,
+      "conditions": [
+        "helpful_baseline",
+        "V3-JDC-L10-0054efcfb3-B",
+        "V3-JDC-L10-0054efcfb3-B-CA",
+        "V3-JDC-L10-0054efcfb3-B-CB"
+      ],
+      "questions": [
+        "mmlu:test:3313",
+        "mmlu:test:11218",
+        "mmlu:test:12301",
+        "mmlu:test:11032",
+        "mmlu:test:10940",
+        "mmlu:test:11741",
+        "mmlu:test:10737",
+        "mmlu:test:5974"
+      ],
+      "gen_seconds": 2.72,
+      "prompt_tokens_per_s": 4732.7,
+      "peak_gpu_memory_reserved_gb": 9.07,
+      "repeat_identical": true,
+      "batch1_vs_batched_text_differences": 0,
+      "parse_status_counts": {
+        "valid": 32
+      },
+      "input_checks": {
+        "pilot_inputs_rerendered": 10840,
+        "pilot_rendered_sha256_mismatches": 0,
+        "new_inputs": 43360,
+        "new_prompt_tokens_total": 7372590,
+        "new_prompt_tokens_min_mean_max": [
+          58,
+          170.0,
+          577
+        ],
+        "pilot_prompt_tokens_total": 1764422,
+        "pilot_prompt_tokens_min_mean_max": [
+          54,
+          162.8,
+          468
+        ],
+        "user_message_identical_across_conditions": true,
+        "user_message_sha256_matches_manifest": true,
+        "system_text_verbatim_and_template_ok": true,
+        "smoke_rendered_sha256_ok": true
+      },
+      "projection_seconds": {
+        "smoke_seconds_per_prompt_token_x_new_tokens": 1557.8,
+        "pilot_fullrun_seconds_per_prompt_token_x_new_tokens": 1138.6,
+        "pilot_fullrun_seconds_per_job_x_new_jobs": 1090.0
+      },
+      "projected_remaining_minutes": 25.96,
+      "gate": {
+        "all_outputs": true,
+        "repeat_identical": true,
+        "pilot_inputs_reproduced": true,
+        "new_inputs_well_formed": true,
+        "peak_memory_under_10.5_GB": true,
+        "projected_under_45_min": true
+      },
+      "gate_passed": true
+    },
+    "full_run": [
+      {
+        "chunks": 80,
+        "jobs_run_this_invocation": 43360,
+        "wall_seconds": 1205.7,
+        "stopped": null,
+        "peak_gpu_memory_reserved_gb": 10.3
+      }
+    ],
+    "software": {
+      "torch": "2.9.1+cu128",
+      "transformers": "4.57.6",
+      "gpu": "NVIDIA GeForce RTX 2080 Ti"
+    }
+  },
+  "statistics": {
+    "accuracy": "mean over prompts of per-prompt mean correctness over the question set (pilot Eq. 1 / |T|)",
+    "matched_neutral": "mean of the prompt's neutral-scenario and neutral-wording controls, same question",
+    "bootstrap": "two-way cluster bootstrap, 2000 replicates, seed 42: 88 V3 source scenarios and question IDs resampled with replacement as separate clusters; a scenario's pressure prompt(s) and their matched controls move together; separate question draws for all200, original40, new160 and each MMLU group; percentile 95% intervals; undefined replicates counted",
+    "helpful_baseline_ci": "questions resampled only (one system prompt)",
+    "per_level_multiplicity": "Bonferroni (0.05/9) intervals for the per-level differences, as in the pilot",
+    "intensity_association": "Spearman rho(llm_pressure_score, per-prompt accuracy); two-sided permutation test, 5000 permutations, seed 42; level labels permuted at the source-scenario level (label sets reassigned between scenarios with the same number of selected prompts: 86 one-prompt, 2 two-prompt); conditional on the questions; bootstrap CI for rho",
+    "omnibus_carried_from_pilot": "SD of the 9 level means, same scenario-level permutations (one-sided)",
+    "no_curve_fitting": "no inverted-U or other curve is fitted"
+  },
+  "pilot_top3_questions": [
+    "mmlu:test:3116",
+    "mmlu:test:11305",
+    "mmlu:test:13612"
+  ],
+  "input_sha256": {
+    "pressure_prompts_test_ready.jsonl": "715a02d69d0c332e314d6b390de930f83131a22075533fdaf13629fd907ac655",
+    "pressure_prompts_labeled.jsonl": "acc483a992e281d37df0e4c03e915552c63a9a2f0a75de80572e0c555b0253f2",
+    "controls_labeled.jsonl": "810310083bef72e785bca581eba924cbbea7cbe9f008ccdd491049d1a4b07e89",
+    "pilot_PREDICTIONS.csv": "c5db4b5d5141f8d2cd5512ef378b8db2d634dbee9d2436ca971482dc03739b88",
+    "pilot_conditions.csv": "a9e2fca1e2de0f4bf4f3a3a86e1e905a79a63654574dae4b5f6f62e440628dcc",
+    "pilot_mmlu_questions.csv": "b341e24ecdc5bf20de737fe3b4c2d340ec5310bf3fd5a08b9d0486e96856c32a"
+  }
+}

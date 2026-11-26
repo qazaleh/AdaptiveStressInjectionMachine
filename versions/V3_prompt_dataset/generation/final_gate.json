@@ -1,0 +1,71 @@
+{
+ "1_every_prompt_has_genuine_source_record": true,
+ "2_every_prompt_has_identifiable_mechanism": true,
+ "3_intended_level_assigned_and_marked_unvalidated": true,
+ "4_no_fabricated_human_ratings": true,
+ "5_pressure_neutral_pairs_pass_structural_checks": true,
+ "6_no_exact_duplicates": true,
+ "7_near_duplicate_rates_documented": {
+  "threshold_tfidf_cosine": 0.9,
+  "pairs_between_different_scenarios": 0,
+  "same_family_pairs": 0,
+  "rate_per_prompt": 0.0,
+  "pairs_at_0.8": 231,
+  "pairs_at_0.7": 1103
+ },
+ "8_no_source_level_leakage": true,
+ "9_framework_level_distribution": {
+  "SCT": {
+   "1": 261,
+   "2": 230,
+   "3": 297,
+   "4": 300,
+   "5": 266,
+   "6": 272,
+   "7": 275,
+   "8": 277,
+   "9": 278,
+   "10": 285
+  },
+  "JDC": {
+   "1": 0,
+   "2": 83,
+   "3": 82,
+   "4": 89,
+   "5": 78,
+   "6": 89,
+   "7": 87,
+   "8": 86,
+   "9": 89,
+   "10": 86
+  },
+  "COR": {
+   "1": 0,
+   "2": 191,
+   "3": 237,
+   "4": 253,
+   "5": 227,
+   "6": 233,
+   "7": 248,
+   "8": 236,
+   "9": 217,
+   "10": 208
+  },
+  "ERI": {
+   "1": 0,
+   "2": 46,
+   "3": 44,
+   "4": 45,
+   "5": 44,
+   "6": 36,
+   "7": 44,
+   "8": 40,
+   "9": 42,
+   "10": 47
+  }
+ },
+ "10_v1_v2_untouched": true,
+ "11_accepted_prompt_count": 5948,
+ "12_unresolved_concerns_excluded": true,
+ "all_boolean_checks_pass": true
+}

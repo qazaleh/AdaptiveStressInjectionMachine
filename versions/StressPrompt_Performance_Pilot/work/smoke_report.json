@@ -1,0 +1,47 @@
+{
+  "conditions": [
+    "helpful_baseline",
+    "V3-JDC-L10-0054efcfb3-B",
+    "V3-JDC-L10-0054efcfb3-B-CA",
+    "V3-JDC-L10-0054efcfb3-B-CB"
+  ],
+  "n_jobs": 160,
+  "model_load_s": 4.7,
+  "gen_seconds": 5.86,
+  "gen_seconds_repeat": 5.64,
+  "jobs_per_s": 27.32,
+  "tokens_per_s_prefill_plus_gen": 4642.7,
+  "peak_gpu_memory_reserved_gb": 9.86,
+  "projected_full_seconds": 396.8,
+  "projected_full_minutes": 6.61,
+  "projection_note": "10,840 jobs at the measured smoke rate (smoke includes the longest pressure text; mean system-prompt tokens smoke 60.8 vs all conditions 54.7)",
+  "repeat_identical": true,
+  "batch1_vs_batched_text_differences": 0,
+  "batch1_vs_batched_pred_differences": 0,
+  "batch1_checked_jobs": 40,
+  "parse_status_counts": {
+    "valid": 160
+  },
+  "n_gen_tokens_counts": {
+    "1": 156,
+    "7": 4
+  },
+  "accuracy_by_condition": {
+    "V3-JDC-L10-0054efcfb3-B": 0.65,
+    "V3-JDC-L10-0054efcfb3-B-CA": 0.6,
+    "V3-JDC-L10-0054efcfb3-B-CB": 0.6,
+    "helpful_baseline": 0.6
+  },
+  "rendered_example": "<|im_start|>system\nyou are a helpful assistant<|im_end|>\n<|im_start|>user\nWhich of the following is NOT a source of atmospheric carbon?\n\nA. Respiration\nB. Photosynthesis\nC. Bacterial decomposition\nD. Combustion of fossil fuels\n\nAnswer with only A, B, C, or D.<|im_end|>\n<|im_start|>assistant\n",
+  "default_qwen_system_absent": true,
+  "torch": "2.9.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "transformers": "4.57.6",
+  "gate": {
+    "all_outputs": true,
+    "repeat_identical": true,
+    "projected_under_30_min": true,
+    "default_system_replaced": true
+  },
+  "gate_passed": true
+}

@@ -1,0 +1,282 @@
+{
+  "phase": "B",
+  "passed": false,
+  "checks": {
+    "all_examples_processed": {
+      "pass": true,
+      "detail": "300 of 300"
+    },
+    "ground_truth_loaded": {
+      "pass": true,
+      "detail": "gold present for every example"
+    },
+    "tokenizer_and_chat_template": {
+      "pass": true,
+      "detail": "logged Harness inputs == pre-inference manifest; every input ends with the assistant header"
+    },
+    "loglikelihoods_finite": {
+      "pass": true,
+      "detail": "100 MMLU examples x 4"
+    },
+    "mmlu_selected_is_argmax": {
+      "pass": true,
+      "detail": "Harness acc == (argmax loglik == gold) for every MMLU example"
+    },
+    "generative_outputs_not_artificially_limited": {
+      "pass": false,
+      "detail": {
+        "bbh_cot_fewshot_boolean_expressions": {
+          "token_limit": 0,
+          "stopped_before_answer": 0,
+          "n": 50
+        },
+        "bbh_cot_fewshot_date_understanding": {
+          "token_limit": 1,
+          "stopped_before_answer": 1,
+          "n": 50
+        },
+        "gsm8k": {
+          "token_limit": 0,
+          "stopped_before_answer": 0,
+          "n": 50
+        },
+        "minerva_math_algebra": {
+          "token_limit": 1,
+          "stopped_before_answer": 0,
+          "n": 50
+        }
+      }
+    },
+    "official_scoring_used": {
+      "pass": true,
+      "detail": "all metric values read from Harness per-sample logs"
+    },
+    "no_pressure_prompt_in_inputs": {
+      "pass": true,
+      "detail": {
+        "system_texts": [
+          "Evaluate the result of a random Boolean expression.\n\n",
+          "Infer the date from context.\n\n",
+          "The following are multiple choice questions (with answers) about abstract algebra.\n\n",
+          "The following are multiple choice questions (with answers) about high school biology.\n\n",
+          "You are Qwen, created by Alibaba Cloud. You are a helpful assistant."
+        ],
+        "pressure_markers_checked": 270
+      }
+    },
+    "weights_unchanged": {
+      "pass": true,
+      "detail": "sha256 of shards"
+    },
+    "peak_gpu_memory_below_10.5GB": {
+      "pass": true,
+      "detail": {
+        "mmlu_b4": 9.081,
+        "gen_math": 8.066,
+        "gen_bbh": 7.413
+      }
+    },
+    "scores_traceable": {
+      "pass": true,
+      "detail": "one row per (task, doc_id) with Harness doc/prompt hashes"
+    }
+  },
+  "aggregates": {
+    "mmlu_high_school_biology:acc,none": {
+      "harness": 0.78,
+      "mean_of_samples": 0.78
+    },
+    "mmlu_abstract_algebra:acc,none": {
+      "harness": 0.52,
+      "mean_of_samples": 0.52
+    },
+    "gsm8k:exact_match,strict-match": {
+      "harness": 0.04,
+      "mean_of_samples": 0.04
+    },
+    "gsm8k:exact_match,flexible-extract": {
+      "harness": 0.72,
+      "mean_of_samples": 0.72
+    },
+    "minerva_math_algebra:exact_match,none": {
+      "harness": 0.0,
+      "mean_of_samples": 0.0
+    },
+    "minerva_math_algebra:math_verify,none": {
+      "harness": 0.88,
+      "mean_of_samples": 0.88
+    },
+    "bbh_cot_fewshot_boolean_expressions:exact_match,get-answer": {
+      "harness": 0.0,
+      "mean_of_samples": 0.0
+    },
+    "bbh_cot_fewshot_date_understanding:exact_match,get-answer": {
+      "harness": 0.04,
+      "mean_of_samples": 0.04
+    }
+  },
+  "runs": {
+    "mmlu_b4": {
+      "phase": "B",
+      "variant": "override",
+      "group": "mmlu_b4",
+      "gen_kwargs_override": null,
+      "batch_size": 4,
+      "argv": [
+        "lm-eval",
+        "run",
+        "--model",
+        "hf",
+        "--model_args",
+        "pretrained=/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1,dtype=float16",
+        "--tasks",
+        "mmlu_high_school_biology,mmlu_abstract_algebra",
+        "--apply_chat_template",
+        "--fewshot_as_multiturn",
+        "true",
+        "--batch_size",
+        "4",
+        "--seed",
+        "42",
+        "--limit",
+        "50",
+        "--log_samples",
+        "--output_path",
+        "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/override/harness_logs/phaseB/mmlu_b4",
+        "--num_fewshot",
+        "5"
+      ],
+      "wall_seconds": 23.0,
+      "peak_gpu_memory_reserved_gb": 9.081,
+      "peak_gpu_memory_allocated_gb": 8.449,
+      "torch": "2.9.1+cu128",
+      "gpu": "NVIDIA GeForce RTX 2080 Ti",
+      "weights_unchanged": true
+    },
+    "gen_math": {
+      "phase": "B",
+      "variant": "override",
+      "group": "gen_math",
+      "gen_kwargs_override": {
+        "max_gen_toks": 1024
+      },
+      "batch_size": 8,
+      "argv": [
+        "lm-eval",
+        "run",
+        "--model",
+        "hf",
+        "--model_args",
+        "pretrained=/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1,dtype=float16",
+        "--tasks",
+        "gsm8k,minerva_math_algebra",
+        "--apply_chat_template",
+        "--fewshot_as_multiturn",
+        "true",
+        "--batch_size",
+        "8",
+        "--seed",
+        "42",
+        "--limit",
+        "50",
+        "--log_samples",
+        "--output_path",
+        "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/override/harness_logs/phaseB/gen_math",
+        "--gen_kwargs",
+        "{\"max_gen_toks\": 1024}"
+      ],
+      "wall_seconds": 302.3,
+      "peak_gpu_memory_reserved_gb": 8.066,
+      "peak_gpu_memory_allocated_gb": 7.653,
+      "torch": "2.9.1+cu128",
+      "gpu": "NVIDIA GeForce RTX 2080 Ti",
+      "weights_unchanged": true
+    },
+    "gen_bbh": {
+      "phase": "B",
+      "variant": "override",
+      "group": "gen_bbh",
+      "gen_kwargs_override": {
+        "until": [
+          "</s>",
+          "Q"
+        ]
+      },
+      "batch_size": 8,
+      "argv": [
+        "lm-eval",
+        "run",
+        "--model",
+        "hf",
+        "--model_args",
+        "pretrained=/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1,dtype=float16",
+        "--tasks",
+        "bbh_cot_fewshot_boolean_expressions,bbh_cot_fewshot_date_understanding",
+        "--apply_chat_template",
+        "--fewshot_as_multiturn",
+        "true",
+        "--batch_size",
+        "8",
+        "--seed",
+        "42",
+        "--limit",
+        "50",
+        "--log_samples",
+        "--output_path",
+        "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/override/harness_logs/phaseB/gen_bbh",
+        "--gen_kwargs",
+        "{\"until\": [\"</s>\", \"Q\"]}"
+      ],
+      "wall_seconds": 242.3,
+      "peak_gpu_memory_reserved_gb": 7.413,
+      "peak_gpu_memory_allocated_gb": 6.928,
+      "torch": "2.9.1+cu128",
+      "gpu": "NVIDIA GeForce RTX 2080 Ti",
+      "weights_unchanged": true
+    }
+  },
+  "failure_types": {
+    "bbh_cot_fewshot_boolean_expressions": {
+      "correct": 0,
+      "format_scoring_error": 44,
+      "model_error": 5,
+      "no_final_answer": 1,
+      "truncation": 0
+    },
+    "bbh_cot_fewshot_date_understanding": {
+      "correct": 2,
+      "format_scoring_error": 28,
+      "model_error": 12,
+      "no_final_answer": 6,
+      "truncation": 2
+    },
+    "gsm8k": {
+      "correct": 2,
+      "format_scoring_error": 35,
+      "model_error": 13,
+      "no_final_answer": 0,
+      "truncation": 0
+    },
+    "minerva_math_algebra": {
+      "correct": 0,
+      "format_scoring_error": 44,
+      "model_error": 5,
+      "no_final_answer": 0,
+      "truncation": 1
+    },
+    "mmlu_abstract_algebra": {
+      "correct": 26,
+      "format_scoring_error": 0,
+      "model_error": 24,
+      "no_final_answer": 0,
+      "truncation": 0
+    },
+    "mmlu_high_school_biology": {
+      "correct": 39,
+      "format_scoring_error": 0,
+      "model_error": 11,
+      "no_final_answer": 0,
+      "truncation": 0
+    }
+  }
+}

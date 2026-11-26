@@ -1,0 +1,26 @@
+.env
+.env.*
+versions/V3_prompt_dataset/labeling/.venv/
+
+# Python environments and tool caches (recreate from pyproject.toml / uv.lock)
+.venv/
+**/.venv/
+**/.uv_cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+**/.pytest_cache/
+
+# Hugging Face dataset/model caches (downloaded on demand)
+**/.hf_home/
+
+# Third-party IFEval dependencies downloaded for an isolated run (see scripts/env_ifeval.sh)
+versions/BBH_IFEval_Preflight/deps/
+
+# Large binary artefacts (GitHub file-size limits): activation shards and LLM response caches
+versions/*/activations/*.npy
+results/cache/
+versions/StressPrompt_TwoModel_Baseline/predictions/*_rendered_inputs.jsonl
+
+# Upstream lm-evaluation-harness checkout (nested git repo; v0.4.13, commit ddd67220)
+versions/LM_Harness_Baseline_Validation/src/lm-evaluation-harness/

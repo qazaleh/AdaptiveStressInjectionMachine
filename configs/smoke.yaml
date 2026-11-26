@@ -1,0 +1,11 @@
+mode: smoke
+seed: 0
+models: [qwen2.5-3b]
+pool: {n_per_source: 300, seed: 0}
+questions: {split: val, n: 8}
+exp_a:
+  conditions: [default, N1, N2, PA_SCT_1, PA_SCT_10, PB_JDC_5, SA_SCT_10, QA_SCT_10, accuracy, hint]
+  cot: {n: 4, conditions: [N1, PA_SCT_10], max_new_tokens: 256}
+exp_b: {live: {controllers: [ttts], budget: 20}, replay: false}
+exp_c: {n: 4, sequences: [N1-N2-5, 1-9-5, 9-1-5], frameworks: [SCT], natural: true}
+validation: {batch_invariance_n: 16, determinism_n: 16}

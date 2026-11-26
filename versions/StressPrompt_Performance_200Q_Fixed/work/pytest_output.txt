@@ -1,0 +1,16 @@
+tests/test_fix.py::test_01_audit_covers_every_invalid_response PASSED    [  7%]
+tests/test_fix.py::test_02_all_271_conditions_rerun_for_every_affected_question PASSED [ 15%]
+tests/test_fix.py::test_03_inputs_identical_to_original PASSED           [ 23%]
+tests/test_fix.py::test_04_decoding_settings_and_parser PASSED           [ 30%]
+tests/test_fix.py::test_05_prefix_consistency_with_original_outputs FAILED [ 38%]
+tests/test_fix.py::test_06_existing_files_unchanged[Performance_200Q.sha256-versions/StressPrompt_Performance_200Q] PASSED [ 46%]
+tests/test_fix.py::test_06_existing_files_unchanged[Performance_pilot.sha256-versions/StressPrompt_Performance_Pilot] PASSED [ 53%]
+tests/test_fix.py::test_06_existing_files_unchanged[Answering_test.sha256-versions/StressPrompt_Answering_Representation_Test] PASSED [ 61%]
+tests/test_fix.py::test_06_existing_files_unchanged[PCA_benchmark.sha256-.] PASSED [ 69%]
+tests/test_fix.py::test_06_existing_files_unchanged[MMD_PCA_pilot.sha256-versions/MMD_PCA_pilot] PASSED [ 76%]
+tests/test_fix.py::test_06_existing_files_unchanged[V3_labeling_inputs.sha256-versions/V3_prompt_dataset/labeling] PASSED [ 84%]
+tests/test_fix.py::test_06_existing_files_unchanged[V1_asim_code.sha256-.] PASSED [ 92%]
+tests/test_fix.py::test_07_nothing_merged_after_stop PASSED              [100%]
+E       AssertionError: 6 prefix violations: ['V3-SCT-L01-26873e0418-A-CB|mmlu:test:4423', 'V3-COR-L03-50b35278c0-A|mmlu:test:4423', 'V3-COR-L03-392cf58d85-B-CB|mmlu:test:4423', 'V3-SCT-L09-2855cfe594-A-CB|mmlu:test:4423', 'V3-COR-L10-07c8c3ca4c-B-CB|mmlu:test:4423', 'V3-JDC-L07-887867ec57-B|mmlu:test:4526']
+FAILED tests/test_fix.py::test_05_prefix_consistency_with_original_outputs - ...
+========================= 1 failed, 12 passed in 7.87s =========================

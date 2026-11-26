@@ -1,0 +1,100 @@
+{
+  "model_requested": "gpt-6-luna",
+  "models_resolved": [
+    "gpt-6-luna"
+  ],
+  "rubric_version": "asim-pressure-rubric-v1.0",
+  "pricing_usd_per_1M_tokens": {
+    "model": "gpt-6-luna",
+    "tier": "Standard, short context (<=272K input)",
+    "input": 0.1,
+    "cached_input": 0.01,
+    "cache_write": 0.125,
+    "output": 0.5,
+    "sources": [
+      "https://developers.openai.com/api/docs/pricing",
+      "https://developers.openai.com/api/docs/models/gpt-6-luna"
+    ],
+    "retrieved": "2026-11-23"
+  },
+  "budget_usd": 10.0,
+  "cost_method": "upper = uncached input at the cache-write rate + cached input + output (incl. reasoning); standard = uncached input at the standard input rate",
+  "estimate_before_full_run": {
+    "timestamp": "2026-11-23T12:30:36+00:00",
+    "calls_planned_total": 18441,
+    "remaining_uncached_calls": 18160,
+    "cost_per_call_from_pilot_usd_upper": 0.0001522636925795052,
+    "estimated_remaining_usd_upper": 2.765108657243814,
+    "spent_before_usd_upper": 0.0432335,
+    "budget_usd": 10.0
+  },
+  "by_phase": {
+    "verify": {
+      "api_calls": 1,
+      "ok_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 855,
+      "cached_tokens": 0,
+      "output_tokens": 72,
+      "reasoning_tokens": 0,
+      "cost_usd_upper": 0.000142875,
+      "cost_usd_standard": 0.0001215
+    },
+    "pilot": {
+      "api_calls": 283,
+      "ok_calls": 283,
+      "failed_calls": 0,
+      "input_tokens": 252953,
+      "cached_tokens": 0,
+      "output_tokens": 22943,
+      "reasoning_tokens": 0,
+      "cost_usd_upper": 0.04309062499999997,
+      "cost_usd_standard": 0.03676679999999998
+    },
+    "pressure": {
+      "api_calls": 5748,
+      "ok_calls": 5748,
+      "failed_calls": 0,
+      "input_tokens": 5151313,
+      "cached_tokens": 0,
+      "output_tokens": 481659,
+      "reasoning_tokens": 0,
+      "cost_usd_upper": 0.8847436249999976,
+      "cost_usd_standard": 0.7559607999999991
+    },
+    "controls": {
+      "api_calls": 11807,
+      "ok_calls": 11806,
+      "failed_calls": 1,
+      "input_tokens": 10572500,
+      "cached_tokens": 0,
+      "output_tokens": 885074,
+      "reasoning_tokens": 0,
+      "cost_usd_upper": 1.7640995000000042,
+      "cost_usd_standard": 1.4997869999999982
+    },
+    "repeat": {
+      "api_calls": 597,
+      "ok_calls": 597,
+      "failed_calls": 0,
+      "input_tokens": 534967,
+      "cached_tokens": 0,
+      "output_tokens": 50105,
+      "reasoning_tokens": 0,
+      "cost_usd_upper": 0.09192337499999993,
+      "cost_usd_standard": 0.07854919999999999
+    }
+  },
+  "total": {
+    "api_calls": 18436,
+    "ok_calls": 18435,
+    "failed_calls": 1,
+    "input_tokens": 16512588,
+    "cached_tokens": 0,
+    "output_tokens": 1439853,
+    "reasoning_tokens": 0,
+    "cost_usd_upper": 2.7840000000000016,
+    "cost_usd_standard": 2.3711852999999974
+  },
+  "generated_at": "2026-11-23T13:12:48+00:00"
+}

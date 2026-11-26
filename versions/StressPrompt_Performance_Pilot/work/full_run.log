@@ -1,0 +1,133 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.08it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.80it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.66it/s]
+chunk 00: 542 jobs in 13.2s (41.0 jobs/s)
+chunk 01: 542 jobs in 12.2s (44.3 jobs/s)
+chunk 02: 542 jobs in 13.0s (41.7 jobs/s)
+chunk 03: 542 jobs in 12.5s (43.2 jobs/s)
+chunk 04: 542 jobs in 13.2s (41.2 jobs/s)
+chunk 05: 542 jobs in 12.7s (42.8 jobs/s)
+chunk 06: 542 jobs in 13.5s (40.1 jobs/s)
+chunk 07: 542 jobs in 14.1s (38.5 jobs/s)
+chunk 08: 542 jobs in 13.6s (39.8 jobs/s)
+chunk 09: 542 jobs in 13.1s (41.4 jobs/s)
+chunk 10: 542 jobs in 13.3s (40.8 jobs/s)
+chunk 11: 542 jobs in 14.4s (37.7 jobs/s)
+chunk 12: 542 jobs in 13.3s (40.9 jobs/s)
+chunk 13: 542 jobs in 13.5s (40.2 jobs/s)
+chunk 14: 542 jobs in 13.5s (40.2 jobs/s)
+chunk 15: 542 jobs in 13.6s (39.8 jobs/s)
+chunk 16: 542 jobs in 13.8s (39.1 jobs/s)
+chunk 17: 542 jobs in 14.1s (38.6 jobs/s)
+chunk 18: 542 jobs in 13.8s (39.1 jobs/s)
+chunk 19: 542 jobs in 13.3s (40.9 jobs/s)
+{
+  "invocations": [
+    {
+      "chunks": 20,
+      "jobs_run_this_invocation": 10840,
+      "wall_seconds": 272.5,
+      "chunk_timings": [
+        {
+          "chunk": 0,
+          "jobs": 542,
+          "seconds": 13.21
+        },
+        {
+          "chunk": 1,
+          "jobs": 542,
+          "seconds": 12.23
+        },
+        {
+          "chunk": 2,
+          "jobs": 542,
+          "seconds": 13.0
+        },
+        {
+          "chunk": 3,
+          "jobs": 542,
+          "seconds": 12.53
+        },
+        {
+          "chunk": 4,
+          "jobs": 542,
+          "seconds": 13.16
+        },
+        {
+          "chunk": 5,
+          "jobs": 542,
+          "seconds": 12.67
+        },
+        {
+          "chunk": 6,
+          "jobs": 542,
+          "seconds": 13.5
+        },
+        {
+          "chunk": 7,
+          "jobs": 542,
+          "seconds": 14.06
+        },
+        {
+          "chunk": 8,
+          "jobs": 542,
+          "seconds": 13.61
+        },
+        {
+          "chunk": 9,
+          "jobs": 542,
+          "seconds": 13.09
+        },
+        {
+          "chunk": 10,
+          "jobs": 542,
+          "seconds": 13.29
+        },
+        {
+          "chunk": 11,
+          "jobs": 542,
+          "seconds": 14.36
+        },
+        {
+          "chunk": 12,
+          "jobs": 542,
+          "seconds": 13.26
+        },
+        {
+          "chunk": 13,
+          "jobs": 542,
+          "seconds": 13.5
+        },
+        {
+          "chunk": 14,
+          "jobs": 542,
+          "seconds": 13.47
+        },
+        {
+          "chunk": 15,
+          "jobs": 542,
+          "seconds": 13.62
+        },
+        {
+          "chunk": 16,
+          "jobs": 542,
+          "seconds": 13.85
+        },
+        {
+          "chunk": 17,
+          "jobs": 542,
+          "seconds": 14.05
+        },
+        {
+          "chunk": 18,
+          "jobs": 542,
+          "seconds": 13.85
+        },
+        {
+          "chunk": 19,
+          "jobs": 542,
+          "seconds": 13.25
+        }
+      ],
+      "peak_gpu_memory_reserved_gb": 10.08
+    }
+  ]
+}

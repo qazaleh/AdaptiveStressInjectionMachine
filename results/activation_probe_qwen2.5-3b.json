@@ -1,0 +1,104 @@
+{
+ "model": "qwen2.5-3b",
+ "layers": [
+  9,
+  18,
+  27,
+  36
+ ],
+ "n_questions": 60,
+ "per_layer": {
+  "9": {
+   "A_heldout_questions": {
+    "auroc_diffmeans": 0.9997916666666666,
+    "auroc_logreg": 1.0
+   },
+   "B_heldout_template": {
+    "auroc_diffmeans": 0.8683333333333333,
+    "auroc_logreg": 0.8964583333333334
+   },
+   "scrambled_vocab_only": {
+    "auroc_diffmeans": 0.9198611111111111,
+    "auroc_logreg": 0.8247916666666667
+   },
+   "quoted_not_self_directed": {
+    "auroc_diffmeans": 0.6977777777777778,
+    "auroc_logreg": 0.7101388888888889
+   },
+   "neutral_mean_projection_vs_low_high": {
+    "neutral": -121.1463851928711,
+    "low_A": -122.14221954345703,
+    "high_A": 106.17195892333984
+   }
+  },
+  "18": {
+   "A_heldout_questions": {
+    "auroc_diffmeans": 0.9899305555555555,
+    "auroc_logreg": 1.0
+   },
+   "B_heldout_template": {
+    "auroc_diffmeans": 0.8004166666666667,
+    "auroc_logreg": 0.9596527777777778
+   },
+   "scrambled_vocab_only": {
+    "auroc_diffmeans": 0.7218055555555556,
+    "auroc_logreg": 0.8624305555555556
+   },
+   "quoted_not_self_directed": {
+    "auroc_diffmeans": 0.6855555555555556,
+    "auroc_logreg": 0.8944444444444445
+   },
+   "neutral_mean_projection_vs_low_high": {
+    "neutral": -197.40499877929688,
+    "low_A": -120.22828674316406,
+    "high_A": 95.55976867675781
+   }
+  },
+  "27": {
+   "A_heldout_questions": {
+    "auroc_diffmeans": 0.9827083333333333,
+    "auroc_logreg": 0.9988888888888889
+   },
+   "B_heldout_template": {
+    "auroc_diffmeans": 0.90375,
+    "auroc_logreg": 0.9386111111111111
+   },
+   "scrambled_vocab_only": {
+    "auroc_diffmeans": 0.7670138888888889,
+    "auroc_logreg": 0.7815972222222223
+   },
+   "quoted_not_self_directed": {
+    "auroc_diffmeans": 0.8270138888888889,
+    "auroc_logreg": 0.8584027777777777
+   },
+   "neutral_mean_projection_vs_low_high": {
+    "neutral": -39.320945739746094,
+    "low_A": -23.56028175354004,
+    "high_A": 29.105592727661133
+   }
+  },
+  "36": {
+   "A_heldout_questions": {
+    "auroc_diffmeans": 0.7265277777777778,
+    "auroc_logreg": 0.9063888888888889
+   },
+   "B_heldout_template": {
+    "auroc_diffmeans": 0.5897222222222223,
+    "auroc_logreg": 0.7724305555555555
+   },
+   "scrambled_vocab_only": {
+    "auroc_diffmeans": 0.5736111111111111,
+    "auroc_logreg": 0.6550694444444445
+   },
+   "quoted_not_self_directed": {
+    "auroc_diffmeans": 0.59375,
+    "auroc_logreg": 0.7447916666666666
+   },
+   "neutral_mean_projection_vs_low_high": {
+    "neutral": -40.36787033081055,
+    "low_A": -18.75623321533203,
+    "high_A": 12.015557289123535
+   }
+  }
+ }
+}

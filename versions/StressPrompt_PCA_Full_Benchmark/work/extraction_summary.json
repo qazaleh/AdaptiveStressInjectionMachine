@@ -1,0 +1,17 @@
+{
+ "model_load_seconds": 5.278189420700073,
+ "shards": 26,
+ "texts_extracted_this_run": 13231,
+ "texts_in_shards_completed_before": 0,
+ "smoke_texts_reused": 32,
+ "pilot_texts_reused": 600,
+ "tokens_this_run": 765220,
+ "seconds_this_run": 118.96239852905273,
+ "tokens_per_sec": 6432.452686410149,
+ "texts_per_sec": 111.2200171112787,
+ "peak_mem_allocated_gb": 6.930732032,
+ "peak_mem_reserved_gb": 7.17225984,
+ "nvidia_smi_used_mb_after": 7858,
+ "total_eligible_texts": 13863,
+ "total_inference_forward_texts_full_run": 13231
+}

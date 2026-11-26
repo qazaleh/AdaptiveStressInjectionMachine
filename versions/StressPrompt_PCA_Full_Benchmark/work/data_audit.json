@@ -1,0 +1,121 @@
+{
+  "sources": {
+    "LABELED": "versions/V3_prompt_dataset/labeling/pressure_prompts_labeled.jsonl",
+    "TEST_READY": "versions/V3_prompt_dataset/labeling/pressure_prompts_test_ready.jsonl",
+    "CONTROLS": "versions/V3_prompt_dataset/labeling/controls_labeled.jsonl"
+  },
+  "labeled_pressure_rows": 5948,
+  "test_ready_pressure": 4621,
+  "not_test_ready_excluded": 1327,
+  "pressure_by_split": {
+    "train": 3290,
+    "test": 692,
+    "validation": 639
+  },
+  "controls_by_type": {
+    "neutral_scenario": 4621,
+    "neutral_wording": 4621
+  },
+  "texts_total": 13863,
+  "v3_scenario_ids_by_split": {
+    "test": 387,
+    "train": 1834,
+    "validation": 356
+  },
+  "v3_scenario_ids_total": 2577,
+  "prompts_per_v3_scenario": {
+    "1": 820,
+    "2": 1590,
+    "3": 53,
+    "4": 109,
+    "5": 4,
+    "6": 1
+  },
+  "llm_score_by_split": {
+    "test": {
+      "1": 23,
+      "2": 39,
+      "3": 85,
+      "4": 83,
+      "5": 78,
+      "6": 68,
+      "7": 159,
+      "8": 110,
+      "9": 47
+    },
+    "train": {
+      "1": 81,
+      "2": 262,
+      "3": 365,
+      "4": 365,
+      "5": 352,
+      "6": 405,
+      "7": 664,
+      "8": 501,
+      "9": 295
+    },
+    "validation": {
+      "1": 16,
+      "2": 57,
+      "3": 80,
+      "4": 79,
+      "5": 61,
+      "6": 82,
+      "7": 127,
+      "8": 91,
+      "9": 46
+    }
+  },
+  "framework_by_split": {
+    "test": {
+      "COR": 259,
+      "ERI": 40,
+      "JDC": 92,
+      "SCT": 301
+    },
+    "train": {
+      "COR": 1178,
+      "ERI": 237,
+      "JDC": 460,
+      "SCT": 1415
+    },
+    "validation": {
+      "COR": 184,
+      "ERI": 52,
+      "JDC": 122,
+      "SCT": 281
+    }
+  },
+  "source_by_split": {
+    "test": {
+      "DREADDIT": 23,
+      "ED": 405,
+      "SAD": 264
+    },
+    "train": {
+      "DREADDIT": 109,
+      "ED": 1859,
+      "SAD": 1322
+    },
+    "validation": {
+      "DREADDIT": 27,
+      "ED": 376,
+      "SAD": 236
+    }
+  },
+  "wording_family_by_split": {
+    "test": {
+      "A": 364,
+      "B": 328
+    },
+    "train": {
+      "A": 1673,
+      "B": 1617
+    },
+    "validation": {
+      "A": 318,
+      "B": 321
+    }
+  },
+  "problems": []
+}

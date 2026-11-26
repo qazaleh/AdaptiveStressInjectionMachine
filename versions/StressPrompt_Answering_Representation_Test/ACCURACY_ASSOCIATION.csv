@@ -1,0 +1,10 @@
+analysis,layer,estimate,ci_lo,ci_hi,valid_replicates,invalid_replicates,note
+B1_spearman_matched_PCA_diff_vs_acc_diff,28,-0.09955404168958226,-0.34608033715128805,0.18687079024530265,2000,0,PRIMARY B1: 90 prompts; two-way bootstrap (scenario clusters x questions)
+B1_same_estimate_scenario_only_CI,28,-0.09955404168958226,-0.3131656773108346,0.11642876415772617,2000,0,"supplementary CI: scenario clusters only, questions fixed"
+B1_sensitivity_excluding_previous_top3_questions,28,0.048139758301426624,-0.20769176565330746,0.276008915225023,1998,2,"SENSITIVITY ONLY (does not replace B1): 37 questions; excluded mmlu:test:11305, mmlu:test:13612, mmlu:test:3116"
+B1_leave_one_question_out_min,28,-0.14469494438590408,,,0,0,diagnostic; question dropped = mmlu:test:12296
+B1_leave_one_question_out_max,28,-0.026792421836329888,,,0,0,diagnostic; question dropped = mmlu:test:13612
+B2_question_level_spearman_mean_PCA_diff_vs_mean_acc_diff,28,-0.13099772537487014,-0.4281271619423481,0.1957436547356315,2000,0,descriptive; 40 questions; questions resampled; 28 questions have mean_acc_diff = 0 only if no change
+overall_mean_acc_diff,28,0.034166666666666665,,,0,0,must equal the performance pilot's pooled pressure - neutral difference
+top3_share_of_total_acc_diff,28,1.073170731707317,,,0,0,share of the summed per-question accuracy difference carried by the previous pilot's top-3 questions
+n_questions_with_any_answer_change,28,16.0,,,0,0,questions where at least one matched condition chose a different letter

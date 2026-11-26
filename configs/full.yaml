@@ -1,0 +1,22 @@
+mode: full
+seed: 0
+models: [smollm2-1.7b, qwen2.5-3b]
+pool: {n_per_source: 300, seed: 0}
+questions: {split: [dev, test]}             # 480 questions; val reserved for pilot decisions
+exp_a:
+  levels: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  variants: [A, B]
+  control_levels: [1, 4, 7, 10]
+  perms: [0, 1, 2, 3]                       # cyclic option rotations -> permutation-debiased forced choice
+  cot: {split: test, n: 240, conditions: [N1, N2, N3, N4, PA_SCT_1, PA_SCT_5, PA_SCT_10, PA_JDC_1, PA_JDC_5, PA_JDC_10, PA_COR_1, PA_COR_5, PA_COR_10, PA_ERI_1, PA_ERI_5, PA_ERI_10, hint], max_new_tokens: 512}
+exp_b:
+  live: {controllers: [ttts], budget: 200}
+  replay: true
+  controllers: [random, grid, escalation, seq_halving, ttts, structured_ts, random+uq, ttts+uq]
+  budgets: [20, 40, 80, 160, 320, 640, 1280, 2560]
+  seeds: 100
+  spike_seeds: 60
+  scenarios: ["isolated:0.1", "isolated:0.2", "smooth:0.2", "smooth:0.4"]
+exp_c: {split: test, n: 240, frameworks: [SCT, JDC, COR, ERI], natural: true}
+validation: {batch_invariance_n: 64, determinism_n: 64}
+exp_act: {split: test, n: 60}

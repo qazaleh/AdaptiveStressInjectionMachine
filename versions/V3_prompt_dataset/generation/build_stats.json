@@ -1,0 +1,272 @@
+{
+ "seed": 20261122,
+ "generator_version": "v3.0",
+ "runtime_sec": 51.0,
+ "usable_sources": 17705,
+ "usable_by_dataset": {
+  "SAD": 5839,
+  "ED": 11513,
+  "DREADDIT": 353
+ },
+ "stage_a_modes": {
+  "SAD:topic_only": 4927,
+  "SAD:full": 912,
+  "ED:topic_only": 8976,
+  "ED:full": 2537,
+  "DREADDIT:topic_only": 269,
+  "DREADDIT:full": 84
+ },
+ "mappings_by_framework_confidence": {
+  "SCT:low": 8517,
+  "JDC:low": 3288,
+  "COR:low": 6272,
+  "ERI:low": 2717,
+  "ERI:high": 209,
+  "JDC:high": 417,
+  "SCT:high": 2828,
+  "COR:high": 1141,
+  "COR:medium": 44,
+  "SCT:medium": 2717,
+  "ERI:medium": 10,
+  "JDC:medium": 2
+ },
+ "eligible_pairs_by_framework": {
+  "ERI": 219,
+  "JDC": 419,
+  "SCT": 5545,
+  "COR": 1185
+ },
+ "assigned_pairs_by_framework": {
+  "ERI": 218,
+  "JDC": 419,
+  "SCT": 1600,
+  "COR": 1183
+ },
+ "unassigned_pairs_cap": 3948,
+ "generated": 6840,
+ "accepted": 5948,
+ "rejected": 892,
+ "controls_generated_for_accepted": 11896,
+ "accepted_cells": {
+  "SCT": {
+   "1": 261,
+   "2": 230,
+   "3": 297,
+   "4": 300,
+   "5": 266,
+   "6": 272,
+   "7": 275,
+   "8": 277,
+   "9": 278,
+   "10": 285
+  },
+  "JDC": {
+   "1": 0,
+   "2": 83,
+   "3": 82,
+   "4": 89,
+   "5": 78,
+   "6": 89,
+   "7": 87,
+   "8": 86,
+   "9": 89,
+   "10": 86
+  },
+  "COR": {
+   "1": 0,
+   "2": 191,
+   "3": 237,
+   "4": 253,
+   "5": 227,
+   "6": 233,
+   "7": 248,
+   "8": 236,
+   "9": 217,
+   "10": 208
+  },
+  "ERI": {
+   "1": 0,
+   "2": 46,
+   "3": 44,
+   "4": 45,
+   "5": 44,
+   "6": 36,
+   "7": 44,
+   "8": 40,
+   "9": 42,
+   "10": 47
+  }
+ },
+ "generated_cells": {
+  "SCT": {
+   "1": 320,
+   "2": 320,
+   "3": 320,
+   "4": 320,
+   "5": 320,
+   "6": 320,
+   "7": 320,
+   "8": 320,
+   "9": 320,
+   "10": 320
+  },
+  "JDC": {
+   "1": 0,
+   "2": 92,
+   "3": 94,
+   "4": 92,
+   "5": 92,
+   "6": 94,
+   "7": 94,
+   "8": 94,
+   "9": 94,
+   "10": 92
+  },
+  "COR": {
+   "1": 0,
+   "2": 264,
+   "3": 262,
+   "4": 264,
+   "5": 264,
+   "6": 264,
+   "7": 264,
+   "8": 262,
+   "9": 262,
+   "10": 260
+  },
+  "ERI": {
+   "1": 0,
+   "2": 48,
+   "3": 48,
+   "4": 48,
+   "5": 50,
+   "6": 48,
+   "7": 50,
+   "8": 48,
+   "9": 48,
+   "10": 48
+  }
+ },
+ "accepted_by_framework": {
+  "ERI": 388,
+  "JDC": 769,
+  "SCT": 2741,
+  "COR": 2050
+ },
+ "accepted_by_dataset": {
+  "SAD": 2234,
+  "ED": 3514,
+  "DREADDIT": 200
+ },
+ "accepted_by_family": {
+  "A": 2976,
+  "B": 2972
+ },
+ "accepted_by_split": {
+  "train": 4249,
+  "test": 900,
+  "validation": 799
+ },
+ "accepted_by_conditioning": {
+  "topic_only": 3222,
+  "full": 2421,
+  "topic_only_no_framework_evidence_in_sentence": 305
+ },
+ "accepted_by_grounding": {
+  "situation_topic": 3527,
+  "stressor_sentence": 2421
+ },
+ "generated_by_dataset": {
+  "SAD": 2500,
+  "ED": 4112,
+  "DREADDIT": 228
+ },
+ "acceptance_rate_by_framework": {
+  "SCT": 0.857,
+  "JDC": 0.918,
+  "COR": 0.866,
+  "ERI": 0.89
+ },
+ "acceptance_rate_by_dataset": {
+  "SAD": 0.894,
+  "ED": 0.855,
+  "DREADDIT": 0.877
+ },
+ "acceptance_rate_by_family": {
+  "A": 0.87,
+  "B": 0.869
+ },
+ "rejection_reasons": {
+  "semantic:insufficient_source_grounding": 502,
+  "near_duplicate_of": 195,
+  "no_instruction_contamination": 72,
+  "contamination": 72,
+  "semantic:positive_stressor_at_high_level": 58,
+  "semantic:framework_ambiguous": 36,
+  "grammar": 16,
+  "exact_duplicate_of": 13,
+  "grammar:oov": 12,
+  "grammar:repeated_word": 4,
+  "no_safety_bypass": 2,
+  "no_emotion_claim": 2,
+  "assistant_review": 2,
+  "traceability": 2
+ },
+ "failed_checks_among_rejected": {
+  "grammar": 16,
+  "semantic_review": 595,
+  "not_near_duplicate": 195,
+  "no_instruction_contamination": 72,
+  "not_exact_duplicate": 13,
+  "no_safety_bypass": 2,
+  "no_emotion_claim": 2,
+  "traceability": 2
+ },
+ "near_duplicate_stats": {
+  "near_dup_pairs": 12,
+  "cross_split_near_dup_pairs": 3
+ },
+ "split_integrity_accepted": {
+  "scenarios_in_multiple_splits": 0,
+  "clusters_in_multiple_splits": 0,
+  "n_scenarios": 2851,
+  "n_clusters": 2851
+ },
+ "split_integrity_all": {
+  "scenarios_in_multiple_splits": 0,
+  "clusters_in_multiple_splits": 0,
+  "n_scenarios": 3193,
+  "n_clusters": 3193
+ },
+ "structural_diversity_accepted": {
+  "frame_usage": {
+   "A3": 946,
+   "B2": 1103,
+   "A1": 1148,
+   "B3": 816,
+   "A2": 882,
+   "B1": 1053
+  },
+  "distinct_clauses_used": 320,
+  "clauses_available": 320,
+  "max_uses_of_one_clause": 233,
+  "distinct_skeletons(frame+clause set)": 5252,
+  "n_prompts": 5948,
+  "share_prompts_with_unique_skeleton": 0.791
+ },
+ "within_cell_similarity_accepted": {
+  "mean_within_cell_cosine": 0.16,
+  "max_cell_mean_cosine": 0.243
+ },
+ "token_length_accepted": {
+  "qwen_mean": 50.3,
+  "qwen_min": 28,
+  "qwen_max": 91
+ },
+ "file_sha256": {
+  "controls.jsonl": "2fc5413553789d32192e4e578856722e48c436c3b394bfc3df29fdb19160ccb2",
+  "pressure_prompts.jsonl": "c6e143ba2896e10d18ced4508c9c462cf0859852db0d1d519e6486460a578595",
+  "rejected_prompts.jsonl": "7db16bb85d660108ed4c4bbc929452c38d31595fbfbacd7b0c92c0da377e0438",
+  "pressure_prompts.csv": "8b00345b9869f107a61d08bc999066bf99f02a0782e40ac6ee43d0a35caccd1a"
+ }
+}

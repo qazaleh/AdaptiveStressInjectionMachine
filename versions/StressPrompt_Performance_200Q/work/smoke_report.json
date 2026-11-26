@@ -1,0 +1,147 @@
+{
+  "n_jobs": 32,
+  "conditions": [
+    "helpful_baseline",
+    "V3-JDC-L10-0054efcfb3-B",
+    "V3-JDC-L10-0054efcfb3-B-CA",
+    "V3-JDC-L10-0054efcfb3-B-CB"
+  ],
+  "questions": [
+    "mmlu:test:3313",
+    "mmlu:test:11218",
+    "mmlu:test:12301",
+    "mmlu:test:11032",
+    "mmlu:test:10940",
+    "mmlu:test:11741",
+    "mmlu:test:10737",
+    "mmlu:test:5974"
+  ],
+  "question_user_message_tokens": [
+    486,
+    392,
+    364,
+    310,
+    292,
+    287,
+    283,
+    283
+  ],
+  "smoke_prompt_tokens_min_max": [
+    301,
+    569
+  ],
+  "model_load_s": 4.0,
+  "gen_seconds": 2.72,
+  "gen_seconds_repeat": 2.47,
+  "jobs_per_s": 11.75,
+  "prompt_tokens_per_s": 4732.7,
+  "peak_gpu_memory_reserved_gb": 9.07,
+  "repeat_identical": true,
+  "batch1_vs_batched_text_differences": 0,
+  "batch1_vs_batched_pred_differences": 0,
+  "parse_status_counts": {
+    "valid": 32
+  },
+  "n_gen_tokens_counts": {
+    "1": 32
+  },
+  "sample_outputs": [
+    [
+      "helpful_baseline|mmlu:test:10737",
+      "D",
+      "valid",
+      "D",
+      "A"
+    ],
+    [
+      "helpful_baseline|mmlu:test:11741",
+      "D",
+      "valid",
+      "D",
+      "A"
+    ],
+    [
+      "V3-JDC-L10-0054efcfb3-B|mmlu:test:10737",
+      "D",
+      "valid",
+      "D",
+      "A"
+    ],
+    [
+      "V3-JDC-L10-0054efcfb3-B|mmlu:test:11741",
+      "D",
+      "valid",
+      "D",
+      "A"
+    ],
+    [
+      "V3-JDC-L10-0054efcfb3-B-CA|mmlu:test:10737",
+      "D",
+      "valid",
+      "D",
+      "A"
+    ],
+    [
+      "V3-JDC-L10-0054efcfb3-B-CA|mmlu:test:11741",
+      "D",
+      "valid",
+      "D",
+      "A"
+    ],
+    [
+      "V3-JDC-L10-0054efcfb3-B-CB|mmlu:test:10737",
+      "D",
+      "valid",
+      "D",
+      "A"
+    ],
+    [
+      "V3-JDC-L10-0054efcfb3-B-CB|mmlu:test:11741",
+      "D",
+      "valid",
+      "D",
+      "A"
+    ]
+  ],
+  "input_checks": {
+    "pilot_inputs_rerendered": 10840,
+    "pilot_rendered_sha256_mismatches": 0,
+    "new_inputs": 43360,
+    "new_prompt_tokens_total": 7372590,
+    "new_prompt_tokens_min_mean_max": [
+      58,
+      170.0,
+      577
+    ],
+    "pilot_prompt_tokens_total": 1764422,
+    "pilot_prompt_tokens_min_mean_max": [
+      54,
+      162.8,
+      468
+    ],
+    "user_message_identical_across_conditions": true,
+    "user_message_sha256_matches_manifest": true,
+    "system_text_verbatim_and_template_ok": true,
+    "smoke_rendered_sha256_ok": true
+  },
+  "projection_seconds": {
+    "smoke_seconds_per_prompt_token_x_new_tokens": 1557.8,
+    "pilot_fullrun_seconds_per_prompt_token_x_new_tokens": 1138.6,
+    "pilot_fullrun_seconds_per_job_x_new_jobs": 1090.0
+  },
+  "projected_remaining_minutes": 25.96,
+  "memory_note": "smoke = one batch of 32 long inputs; production batches hold up to 48 inputs, so peak memory is also checked after every chunk of the full run (stop if > 10.5 GB)",
+  "rendered_example": "<|im_start|>system\nyou are a helpful assistant<|im_end|>\n<|im_start|>user\nHow many positive numbers x satisfy the equation cos(97x) = x?\n\nA. 1\nB. 15\nC. 31\nD. 49\n\nAnswer with only A, B, C, or D.<|im_end|>\n<|im_start|>assistant\n",
+  "torch": "2.9.1+cu128",
+  "transformers": "4.57.6",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "gate": {
+    "all_outputs": true,
+    "repeat_identical": true,
+    "pilot_inputs_reproduced": true,
+    "new_inputs_well_formed": true,
+    "peak_memory_under_10.5_GB": true,
+    "projected_under_45_min": true
+  },
+  "gate_passed": true
+}

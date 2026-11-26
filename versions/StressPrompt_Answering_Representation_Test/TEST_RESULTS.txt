@@ -1,0 +1,34 @@
+Frozen-scanner answering-representation test - validation (2026-11-24)
+Command: PYTHONDONTWRITEBYTECODE=1 <PCA benchmark .venv>/python -m pytest -p no:cacheprovider tests/ -v
+
+Mapping to spec section 11:
+ test_01_04  -> checks 1-4   (90 prompts, 180 controls, 40 questions, 10,800 inputs)
+ test_05_06  -> checks 5-6   (exact pilot job IDs and order; no new design/sampling)
+ test_07     -> check 7      (Qwen safetensors == recorded hashes == content-addressed blob names)
+ test_08_16  -> checks 8,16  (PCA benchmark incl. trackB npz, performance pilot incl. PREDICTIONS, MMD pilot, V3, V2, V1 unchanged)
+ test_09     -> check 9      (layer 28 = Exp. A selection; fixed in aconfig.py before the smoke test)
+ test_10_11  -> checks 10-11 (hook-verified indexing; shard shapes/dtype/hashes; all finite)
+ test_12_15  -> checks 12,15 (identical question text across the 3 conditions; inputs re-derived and end at the generation prefix)
+ test_13_14  -> checks 13-14 (every activation -> saved prediction; correctness and letters unchanged)
+ test_17     -> check 17     (scenario-cluster resampling units)
+ test_18     -> check 18     (raw h.v recomputed; Exp. A scores reproduced)
+ test_19     -> check 19     (metrics recomputed from saved CSVs; exactly 4 figures)
+ extra: Spearman helper == scipy, invalid -> NaN; all outputs exist
+
+collecting ... collected 13 items
+
+tests/test_answering_representation.py::test_01_04_counts PASSED         [  7%]
+tests/test_answering_representation.py::test_05_06_exact_pilot_ids_no_new_sampling PASSED [ 15%]
+tests/test_answering_representation.py::test_07_qwen_weights_unchanged PASSED [ 23%]
+tests/test_answering_representation.py::test_08_16_existing_files_and_pca_vectors_unchanged PASSED [ 30%]
+tests/test_answering_representation.py::test_09_layer28_fixed_before_extraction_and_analysis PASSED [ 38%]
+tests/test_answering_representation.py::test_10_11_layer_indexing_shapes_finite PASSED [ 46%]
+tests/test_answering_representation.py::test_12_15_identical_questions_and_no_answer_in_input PASSED [ 53%]
+tests/test_answering_representation.py::test_13_14_every_activation_maps_to_saved_prediction PASSED [ 61%]
+tests/test_answering_representation.py::test_17_scenario_grouping PASSED [ 69%]
+tests/test_answering_representation.py::test_18_raw_projection_exact PASSED [ 76%]
+tests/test_answering_representation.py::test_19_metrics_reproducible_from_saved_numbers PASSED [ 84%]
+tests/test_answering_representation.py::test_spearman_helper_matches_scipy PASSED [ 92%]
+tests/test_answering_representation.py::test_outputs_exist PASSED        [100%]
+
+============================= 13 passed in 38.26s ==============================

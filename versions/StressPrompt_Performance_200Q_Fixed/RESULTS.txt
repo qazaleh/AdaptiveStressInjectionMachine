@@ -1,0 +1,65 @@
+INVALID-RESPONSE REPAIR, STRESSPROMPT 200Q: STATUS AND ANSWERS
+==============================================================
+STATUS: STOPPED BEFORE MERGING. The problem is NOT resolved.
+- 6 of the 813 rerun outputs did not extend their original outputs. The protocol says to stop and report in that
+  case, so no corrected dataset was built and no results were recomputed.
+- Not produced: CORRECTED_PREDICTIONS.csv, CORRECTED_RESULTS.csv, ORIGINAL_VS_CORRECTED.md, updated plots.
+- The original 200Q experiment and all other project files are unchanged (verified by checksum).
+
+What was run
+- Audit of all 230 invalid responses.
+- Rerun of all 271 conditions for the 3 affected questions (813 jobs): same checkpoint, identical input texts (hash
+  verified), same template, greedy decoding, max_new_tokens 64, batch size 8, original parser.
+- Smoke test passed (6.71 GB peak). Full rerun took 108 s.
+
+1. Why were the original 230 responses invalid?
+   All 230 started with prose ("To solve the problem, we need to...") instead of an answer letter, and were cut off
+   at the 8-token limit before ending. None were ambiguous or empty.
+   - mmlu:test:4423 (math, expected value): 220
+   - mmlu:test:4477 (math, interval): 9
+   - mmlu:test:4526 (economics; refers to a wage table that is missing from MMLU): 1
+
+2. How many became valid after correction?
+   1 of 230, and not because of the longer limit. Its first generated token changed (now "B...", which is still
+   incorrect; gold is C). That is one of the six prefix violations.
+
+3. How many remain invalid, and why?
+   229 of 230.
+   - At 64 tokens the model is still partway through its derivation in every case, so every response is cut off
+     again.
+   - The original parser accepts only a leading answer letter. A response that opens with prose stays invalid at any
+     length.
+   So the token limit was the immediate cause, but raising it cannot fix these responses under the original parser.
+   The model did not follow "Answer with only A, B, C, or D" on these questions.
+
+4. How much did overall accuracy change?
+   Not recomputed, because of the stop.
+   - Among the 813 rerun jobs, correctness changed for 0 (276 correct before and after).
+   - So a merge would leave overall accuracy, and every accuracy-based result, exactly as in the original 200Q
+     analysis.
+
+5. Did the pressure-versus-neutral comparison change?
+   Not recomputed. For the reason above, it would be identical if merged: +0.022 [+0.005, +0.043].
+
+6. Did the accuracy-versus-pressure trend change?
+   Not recomputed. It would be identical if merged: rho = -0.425, permutation p = 0.0002 with questions held fixed,
+   question-resampled CI [-0.567, +0.022].
+
+7. Do the corrected results support an inverted-U pattern?
+   There are no corrected results. The original 200Q results show no inverted U, and the rerun changes no
+   correctness label.
+
+The six prefix violations (details in INVALID_RESPONSE_AUDIT.md)
+- 5 on mmlu:test:4423 and 1 on mmlu:test:4526. All differ at the first or second generated token.
+- The token limit cannot affect earlier tokens under greedy decoding. The one setting that changed and can affect
+  them is the batch size (8 instead of 48): FP16 near-ties flip with batch composition.
+- The earlier answering-representation test saw the same effect in 15 of 10,800 inputs.
+
+Decision needed
+Choose one option before anything is merged:
+(a) Accept the six batch-size differences and merge as specified. Results stay numerically identical; the invalid
+    count drops to 229.
+(b) Rerun the 3 questions at batch size 48 instead of 8, to see whether the prefixes then match. Batch composition
+    would still differ from the original run, so exact agreement is not guaranteed.
+(c) Keep the original 200Q results as final and document the 230 invalid responses as model non-compliance. They are
+    already scored incorrect, as the protocol requires.

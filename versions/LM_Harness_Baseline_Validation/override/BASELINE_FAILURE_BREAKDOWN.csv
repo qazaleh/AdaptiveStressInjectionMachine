@@ -1,0 +1,7 @@
+task,correct_official,correct_answer_format_rejected,model_error,ambiguous_flagged,truncation,n,n_manually_reviewed
+mmlu_high_school_biology,39,0,11,0,0,50,0
+mmlu_abstract_algebra,26,0,24,0,0,50,0
+gsm8k,2,38,10,0,0,50,13
+minerva_math_algebra,0,44,5,0,1,50,0
+bbh_cot_fewshot_boolean_expressions,0,45,5,0,0,50,9
+bbh_cot_fewshot_date_understanding,2,27,15,5,1,50,14

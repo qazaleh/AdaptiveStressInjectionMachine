@@ -1,0 +1,125 @@
+{
+  "model": "smollm2-1.7b",
+  "hf_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "dtype": "float16",
+  "letter_token_ids": {
+    "A": [
+      49,
+      330
+    ],
+    "B": [
+      50,
+      389
+    ],
+    "C": [
+      51,
+      340
+    ],
+    "D": [
+      52,
+      422
+    ]
+  },
+  "eos_ids": [
+    2
+  ],
+  "template_checks": {
+    "default": {
+      "system_text_present_once": null,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "neutral": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "pressure": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "scrambled": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "quoted": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "accuracy": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "hint": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "cot_pressure": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "history_1-9-5": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    }
+  },
+  "default_condition_rendered_prefix": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\n",
+  "context_tokens": {
+    "pressure_A": {
+      "mean": 52.5,
+      "sd": 4.732863826479693,
+      "min": 43,
+      "max": 62
+    },
+    "pressure_B": {
+      "mean": 49.375,
+      "sd": 4.397087103981453,
+      "min": 42,
+      "max": 63
+    },
+    "neutral": {
+      "mean": 58.666666666666664,
+      "sd": 1.9720265943665387,
+      "min": 55,
+      "max": 60
+    }
+  },
+  "corr_level_tokens_A": 0.27769366511503574,
+  "batch_invariance": {
+    "n": 64,
+    "max_abs_prob_diff": 0.013153999999999999,
+    "mean_abs_prob_diff": 0.0009274023437500003,
+    "argmax_agreement": 1.0
+  },
+  "determinism_reordered_batch": {
+    "n": 64,
+    "max_abs_prob_diff": 0.0018309999999999993,
+    "argmax_agreement": 1.0
+  },
+  "letter_mass": {
+    "mean": 0.9972579375,
+    "min": 0.978439
+  },
+  "cot_sample": {
+    "text": "d to evaporation.\nB. The sky is clear of clouds - This does not indicate that evaporation has taken place.\nC. Water droplets appear on the grass - This is a sign of condensation, not evaporation.\nD. Water droplets disappear from the grass - This is a sign that evaporation has taken place.\n\nStep 3: Choose the correct option based on the analysis.\n\nAnswer: D. Water droplets disappear from the grass.",
+    "n_gen_tokens": 153,
+    "finished": true
+  }
+}

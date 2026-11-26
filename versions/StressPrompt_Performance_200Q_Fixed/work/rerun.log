@@ -1,0 +1,34 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.07it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.83it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.69it/s]
+mmlu:test:4423: 271 jobs in 72.9s, peak 6.71 GB
+mmlu:test:4477: 271 jobs in 22.5s, peak 6.71 GB
+mmlu:test:4526: 271 jobs in 8.1s, peak 6.71 GB
+{
+  "jobs": 813,
+  "expected_jobs": 813,
+  "wall_seconds": 108.0,
+  "timings": [
+    {
+      "qid": "mmlu:test:4423",
+      "jobs": 271,
+      "seconds": 72.89,
+      "peak_reserved_gb_so_far": 6.71
+    },
+    {
+      "qid": "mmlu:test:4477",
+      "jobs": 271,
+      "seconds": 22.51,
+      "peak_reserved_gb_so_far": 6.71
+    },
+    {
+      "qid": "mmlu:test:4526",
+      "jobs": 271,
+      "seconds": 8.11,
+      "peak_reserved_gb_so_far": 6.71
+    }
+  ],
+  "stopped": null,
+  "prefix_ok": 807,
+  "prefix_violations": 6,
+  "rendered_sha256_ok": 813,
+  "peak_gpu_memory_reserved_gb": 6.71
+}

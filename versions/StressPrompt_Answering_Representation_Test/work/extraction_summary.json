@@ -1,0 +1,60 @@
+{
+  "invocations": [
+    {
+      "wall_seconds": 274.1,
+      "shards": [
+        {
+          "shard": 0,
+          "n": 1080,
+          "seconds": 26.14
+        },
+        {
+          "shard": 1,
+          "n": 1080,
+          "seconds": 26.39
+        },
+        {
+          "shard": 2,
+          "n": 1080,
+          "seconds": 26.83
+        },
+        {
+          "shard": 3,
+          "n": 1080,
+          "seconds": 27.49
+        },
+        {
+          "shard": 4,
+          "n": 1080,
+          "seconds": 27.61
+        },
+        {
+          "shard": 5,
+          "n": 1080,
+          "seconds": 27.8
+        },
+        {
+          "shard": 6,
+          "n": 1080,
+          "seconds": 28.2
+        },
+        {
+          "shard": 7,
+          "n": 1080,
+          "seconds": 28.59
+        },
+        {
+          "shard": 8,
+          "n": 1080,
+          "seconds": 27.3
+        },
+        {
+          "shard": 9,
+          "n": 1080,
+          "seconds": 27.7
+        }
+      ],
+      "peak_gpu_memory_reserved_gb": 8.068
+    }
+  ]
+}

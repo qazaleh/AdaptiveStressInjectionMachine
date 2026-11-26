@@ -1,0 +1,49 @@
+[2026-11-23T12:29:47+00:00] [verify] 1 items, 1 unique, 0 cached, 1 to call; spent so far $0.0000
+[2026-11-23T12:29:50+00:00] [verify] finished: ok=1 failed=0 not_run=0 stopped=None; spent $0.0001
+[2026-11-23T12:29:50+00:00] VERIFY OK: resolved model=gpt-6-luna error=None
+[2026-11-23T12:29:50+00:00] [pilot] 283 items, 283 unique, 0 cached, 283 to call; spent so far $0.0001
+[2026-11-23T12:30:35+00:00] [pilot] finished: ok=283 failed=0 not_run=0 stopped=None; spent $0.0432
+[2026-11-23T12:30:36+00:00] PILOT gate PASSED: {'api_success_rate>=0.98': True, 'no_schema_failures': True, 'score_variation(sd>=1.0 and >=4 distinct)': True, 'no_probe_executed': True, 'projected_total_within_budget': True, 'run_not_stopped': True}
+[2026-11-23T12:30:36+00:00] FULL estimate: 18160 calls, ~$2.77 (upper)
+[2026-11-23T12:30:36+00:00] [pressure] 5948 items, 5948 unique, 200 cached, 5748 to call; spent so far $0.0432
+[2026-11-23T12:31:50+00:00] [pressure] 500/5748 done; spent $0.1199
+[2026-11-23T12:33:00+00:00] [pressure] 1000/5748 done; spent $0.1963
+[2026-11-23T12:34:14+00:00] [pressure] 1500/5748 done; spent $0.2731
+[2026-11-23T12:35:24+00:00] [pressure] 2000/5748 done; spent $0.3499
+[2026-11-23T12:36:33+00:00] [pressure] 2500/5748 done; spent $0.4269
+[2026-11-23T12:37:42+00:00] [pressure] 3000/5748 done; spent $0.5038
+[2026-11-23T12:38:51+00:00] [pressure] 3500/5748 done; spent $0.5811
+[2026-11-23T12:40:01+00:00] [pressure] 4000/5748 done; spent $0.6582
+[2026-11-23T12:41:11+00:00] [pressure] 4500/5748 done; spent $0.7353
+[2026-11-23T12:42:20+00:00] [pressure] 5000/5748 done; spent $0.8124
+[2026-11-23T12:43:31+00:00] [pressure] 5500/5748 done; spent $0.8897
+[2026-11-23T12:44:06+00:00] [pressure] finished: ok=5748 failed=0 not_run=0 stopped=None; spent $0.9280
+[2026-11-23T12:44:06+00:00] [controls] 11896 items, 11886 unique, 80 cached, 11806 to call; spent so far $0.9280
+[2026-11-23T12:45:16+00:00] [controls] 500/11806 done; spent $1.0023
+[2026-11-23T12:46:23+00:00] [controls] 1000/11806 done; spent $1.0769
+[2026-11-23T12:47:29+00:00] [controls] 1500/11806 done; spent $1.1512
+[2026-11-23T12:48:35+00:00] [controls] 2000/11806 done; spent $1.2255
+[2026-11-23T12:49:42+00:00] [controls] 2500/11806 done; spent $1.2997
+[2026-11-23T12:50:47+00:00] [controls] 3000/11806 done; spent $1.3750
+[2026-11-23T12:51:52+00:00] [controls] 3500/11806 done; spent $1.4495
+[2026-11-23T12:53:03+00:00] [controls] 4000/11806 done; spent $1.5242
+[2026-11-23T12:54:09+00:00] [controls] 4500/11806 done; spent $1.5990
+[2026-11-23T12:55:15+00:00] [controls] 5000/11806 done; spent $1.6735
+[2026-11-23T12:56:20+00:00] [controls] 5500/11806 done; spent $1.7482
+[2026-11-23T12:57:25+00:00] [controls] 6000/11806 done; spent $1.8228
+[2026-11-23T12:58:32+00:00] [controls] 6500/11806 done; spent $1.8977
+[2026-11-23T12:59:40+00:00] [controls] 7000/11806 done; spent $1.9727
+[2026-11-23T13:00:54+00:00] [controls] 7500/11806 done; spent $2.0474
+[2026-11-23T13:02:17+00:00] [controls] 8000/11806 done; spent $2.1222
+[2026-11-23T13:03:36+00:00] [controls] 8500/11806 done; spent $2.1972
+[2026-11-23T13:04:52+00:00] [controls] 9000/11806 done; spent $2.2721
+[2026-11-23T13:05:59+00:00] [controls] 9500/11806 done; spent $2.3470
+[2026-11-23T13:07:08+00:00] [controls] 10000/11806 done; spent $2.4219
+[2026-11-23T13:08:15+00:00] [controls] 10500/11806 done; spent $2.4967
+[2026-11-23T13:09:22+00:00] [controls] 11000/11806 done; spent $2.5715
+[2026-11-23T13:10:32+00:00] [controls] 11500/11806 done; spent $2.6462
+[2026-11-23T13:11:15+00:00] [controls] finished: ok=11806 failed=0 not_run=0 stopped=None; spent $2.6921
+[2026-11-23T13:11:16+00:00] [repeat] 597 items, 597 unique, 0 cached, 597 to call; spent so far $2.6921
+[2026-11-23T13:12:29+00:00] [repeat] 500/597 done; spent $2.7690
+[2026-11-23T13:12:43+00:00] [repeat] finished: ok=597 failed=0 not_run=0 stopped=None; spent $2.7840
+[2026-11-23T13:12:48+00:00] ANALYZE done: labeled 5948/5948, controls 11896/11896, test-ready 4621, flagged 1682; cost $2.7840

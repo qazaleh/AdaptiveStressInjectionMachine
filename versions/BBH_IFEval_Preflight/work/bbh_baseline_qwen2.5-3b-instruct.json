@@ -1,0 +1,150 @@
+{
+  "model": "qwen2.5-3b-instruct",
+  "batch_size": 2,
+  "n_items": 50,
+  "accuracy_acc_norm": 0.44,
+  "n_correct": 22,
+  "ci95_item_bootstrap": [
+    0.3,
+    0.58
+  ],
+  "chance_expected": 0.2900590871117187,
+  "per_task": {
+    "leaderboard_bbh_boolean_expressions": {
+      "sum": 1,
+      "count": 2
+    },
+    "leaderboard_bbh_causal_judgement": {
+      "sum": 0,
+      "count": 2
+    },
+    "leaderboard_bbh_date_understanding": {
+      "sum": 2,
+      "count": 2
+    },
+    "leaderboard_bbh_disambiguation_qa": {
+      "sum": 0,
+      "count": 3
+    },
+    "leaderboard_bbh_formal_fallacies": {
+      "sum": 1,
+      "count": 2
+    },
+    "leaderboard_bbh_geometric_shapes": {
+      "sum": 1,
+      "count": 2
+    },
+    "leaderboard_bbh_hyperbaton": {
+      "sum": 1,
+      "count": 2
+    },
+    "leaderboard_bbh_logical_deduction_five_objects": {
+      "sum": 1,
+      "count": 2
+    },
+    "leaderboard_bbh_logical_deduction_seven_objects": {
+      "sum": 2,
+      "count": 2
+    },
+    "leaderboard_bbh_logical_deduction_three_objects": {
+      "sum": 1,
+      "count": 2
+    },
+    "leaderboard_bbh_movie_recommendation": {
+      "sum": 3,
+      "count": 3
+    },
+    "leaderboard_bbh_navigate": {
+      "sum": 1,
+      "count": 2
+    },
+    "leaderboard_bbh_object_counting": {
+      "sum": 1,
+      "count": 2
+    },
+    "leaderboard_bbh_penguins_in_a_table": {
+      "sum": 1,
+      "count": 2
+    },
+    "leaderboard_bbh_reasoning_about_colored_objects": {
+      "sum": 1,
+      "count": 2
+    },
+    "leaderboard_bbh_ruin_names": {
+      "sum": 0,
+      "count": 2
+    },
+    "leaderboard_bbh_salient_translation_error_detection": {
+      "sum": 0,
+      "count": 2
+    },
+    "leaderboard_bbh_snarks": {
+      "sum": 2,
+      "count": 2
+    },
+    "leaderboard_bbh_sports_understanding": {
+      "sum": 2,
+      "count": 2
+    },
+    "leaderboard_bbh_temporal_sequences": {
+      "sum": 1,
+      "count": 2
+    },
+    "leaderboard_bbh_tracking_shuffled_objects_five_objects": {
+      "sum": 0,
+      "count": 2
+    },
+    "leaderboard_bbh_tracking_shuffled_objects_seven_objects": {
+      "sum": 0,
+      "count": 2
+    },
+    "leaderboard_bbh_tracking_shuffled_objects_three_objects": {
+      "sum": 0,
+      "count": 2
+    },
+    "leaderboard_bbh_web_of_lies": {
+      "sum": 0,
+      "count": 2
+    }
+  },
+  "harness_per_task_acc_norm": {
+    "leaderboard_bbh_boolean_expressions": 0.5,
+    "leaderboard_bbh_causal_judgement": 0.0,
+    "leaderboard_bbh_date_understanding": 1.0,
+    "leaderboard_bbh_disambiguation_qa": 0.0,
+    "leaderboard_bbh_formal_fallacies": 0.5,
+    "leaderboard_bbh_geometric_shapes": 0.5,
+    "leaderboard_bbh_hyperbaton": 0.5,
+    "leaderboard_bbh_logical_deduction_five_objects": 0.5,
+    "leaderboard_bbh_logical_deduction_seven_objects": 1.0,
+    "leaderboard_bbh_logical_deduction_three_objects": 0.5,
+    "leaderboard_bbh_movie_recommendation": 1.0,
+    "leaderboard_bbh_navigate": 0.5,
+    "leaderboard_bbh_object_counting": 0.5,
+    "leaderboard_bbh_penguins_in_a_table": 0.5,
+    "leaderboard_bbh_reasoning_about_colored_objects": 0.5,
+    "leaderboard_bbh_ruin_names": 0.0,
+    "leaderboard_bbh_salient_translation_error_detection": 0.0,
+    "leaderboard_bbh_snarks": 1.0,
+    "leaderboard_bbh_sports_understanding": 1.0,
+    "leaderboard_bbh_temporal_sequences": 0.5,
+    "leaderboard_bbh_tracking_shuffled_objects_five_objects": 0.0,
+    "leaderboard_bbh_tracking_shuffled_objects_seven_objects": 0.0,
+    "leaderboard_bbh_tracking_shuffled_objects_three_objects": 0.0,
+    "leaderboard_bbh_web_of_lies": 0.0
+  },
+  "peak_reserved_gb": 9.02,
+  "peak_allocated_gb": 8.284,
+  "model_load_s": 1.8,
+  "eval_s": 34.4,
+  "checks": {
+    "items_match_subset": true,
+    "all_logliks_finite": true,
+    "one_loglik_per_choice": true,
+    "system_text_once_at_start": true,
+    "no_model_default_system": true,
+    "peak_reserved_below_10_5_gb": true
+  },
+  "passed": true,
+  "lm_eval_version": "0.4.13"
+}

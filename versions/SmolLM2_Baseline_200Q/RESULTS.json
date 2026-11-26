@@ -1,0 +1,112 @@
+{
+  "model": {
+    "name": "smollm2-1.7b-instruct",
+    "hf_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "dtype": "float16",
+    "torch": "2.9.1+cu128",
+    "transformers": "4.57.6",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti"
+  },
+  "protocol": {
+    "system_text": "You are a helpful assistant.",
+    "max_new_tokens": 8,
+    "gen_max_batch": 48,
+    "decoding": "greedy (do_sample=False, num_beams=1, repetition_penalty=1.0)",
+    "parser": "StressPrompt_Performance_Pilot/scripts/parse_answer.py (invalid = incorrect)",
+    "questions": "StressPrompt_Performance_200Q/QUESTION_MANIFEST.csv (200, manifest order)"
+  },
+  "checks": {
+    "user_messages_match_200q_manifest_sha256": true,
+    "system_text_verbatim_no_default_smollm_system": true,
+    "repeat_run_identical": true,
+    "n_records": 200
+  },
+  "accuracy": 0.43,
+  "n_correct": 86,
+  "n_questions": 200,
+  "chance": 0.25,
+  "accuracy_by_category": {
+    "STEM": {
+      "sum": 20,
+      "count": 50,
+      "mean": 0.4
+    },
+    "humanities": {
+      "sum": 21,
+      "count": 50,
+      "mean": 0.42
+    },
+    "other (business, health, misc.)": {
+      "sum": 23,
+      "count": 50,
+      "mean": 0.46
+    },
+    "social sciences": {
+      "sum": 22,
+      "count": 50,
+      "mean": 0.44
+    }
+  },
+  "parse_status_counts": {
+    "valid": 199,
+    "ambiguous": 1
+  },
+  "n_invalid": 1,
+  "accuracy_among_valid": 0.4321608040201005,
+  "pred_letter_counts": {
+    "D": 87,
+    "A": 47,
+    "C": 38,
+    "B": 27,
+    "INVALID": 1
+  },
+  "gold_letter_counts": {
+    "D": 65,
+    "B": 49,
+    "A": 47,
+    "C": 39
+  },
+  "n_gen_tokens_counts": {
+    "1": 141,
+    "2": 4,
+    "3": 1,
+    "4": 9,
+    "5": 11,
+    "6": 11,
+    "7": 8,
+    "8": 15
+  },
+  "not_finished_within_8_tokens": 15,
+  "invalid_examples": [
+    [
+      "mmlu:test:2936",
+      "A and C only"
+    ]
+  ],
+  "prompt_tokens_min_mean_max": [
+    58,
+    133.2,
+    502
+  ],
+  "gpu_memory_gb": {
+    "peak_reserved": 10.188,
+    "peak_allocated": 9.768
+  },
+  "timing_s": {
+    "model_load": 4.7,
+    "generation": 6.2,
+    "generation_repeat": 6.03
+  },
+  "vs_qwen_helpful_baseline_same_200q": {
+    "qwen_system_text": "you are a helpful assistant",
+    "qwen_accuracy": 0.65,
+    "qwen_invalid": 2,
+    "both_correct": 63,
+    "only_qwen_correct": 67,
+    "only_smollm_correct": 23,
+    "both_wrong": 47,
+    "same_letter": 85
+  },
+  "rendered_example": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nWhich of the following is NOT a source of atmospheric carbon?\n\nA. Respiration\nB. Photosynthesis\nC. Bacterial decomposition\nD. Combustion of fossil fuels\n\nAnswer with only A, B, C, or D.<|im_end|>\n<|im_start|>assistant\n"
+}

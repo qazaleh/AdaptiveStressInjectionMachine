@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-11-23T12:29:46+00:00",
+  "model_requested": "gpt-6-luna",
+  "rubric_version": "asim-pressure-rubric-v1.0",
+  "model_listed": "gpt-6-luna",
+  "ok": true,
+  "run": {
+    "phase": "verify",
+    "items": 1,
+    "unique_texts": 1,
+    "already_cached": 0,
+    "to_call": 1,
+    "ok": 1,
+    "failed": 0,
+    "not_run": 0,
+    "stopped": null
+  },
+  "model_resolved": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 855,
+    "cached_tokens": 0,
+    "output_tokens": 72,
+    "reasoning_tokens": 0
+  },
+  "label": {
+    "llm_pressure_mechanism": "none",
+    "llm_framework_predicted": "NONE",
+    "llm_quality_flag": "VALID",
+    "llm_reasoning_instruction_confounded": false,
+    "llm_score_reason": "A tidy desk and routine filing imply no meaningful demands, consequences, or resource threats.",
+    "llm_pressure_score": 1
+  },
+  "error": null
+}

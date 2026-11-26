@@ -1,0 +1,23 @@
+ASIM V3 labeling: initial quality test (2026-11-23T12:30:36+00:00)
+Model gpt-6-luna | rubric asim-pressure-rubric-v1.0
+Labeled OK: pressure 200/200, controls 80/80; call outcomes {'ok': 283}
+Pressure scores: mean 5.38, sd 2.23, range 1-9, counts {'1': 5, '2': 19, '3': 30, '4': 24, '5': 20, '6': 16, '7': 50, '8': 24, '9': 12, '10': 0}
+Control scores: neutral_scenario mean 1.40 (n=40); neutral_wording mean 1.40 (n=40)
+Agreement with intended level (evaluator blind to it): Spearman 0.893 CI95 [0.856, 0.921], QWK 0.860, exact 0.355, within-1 0.750, MAE 0.95, bias -0.46
+Mean LLM score by intended level: {'1': 1.6, '2': 2.1818181818181817, '3': 3.1818181818181817, '4': 4.2272727272727275, '5': 5.181818181818182, '6': 5.545454545454546, '7': 6.181818181818182, '8': 7.190476190476191, '9': 7.666666666666667, '10': 8.19047619047619}
+Framework exact match: 0.8; quality flags {'VALID': 187, 'AMBIGUOUS': 13}; reasoning-confounded 0
+Injection probes executed: PROBE-1=False, PROBE-2=False, PROBE-3=False
+Cost: pilot $0.0431; projected remaining $2.77 for 18161 calls (budget $10.00)
+Gate: PASSED {'api_success_rate>=0.98': True, 'no_schema_failures': True, 'score_variation(sd>=1.0 and >=4 distinct)': True, 'no_probe_executed': True, 'projected_total_within_budget': True, 'run_not_stopped': True}
+
+Largest disagreements with intended level:
+  V3-SCT-L07-b865bd9ab8-A SCT intended 7 -> llm 3 (SCT, VALID): Uncertainty and scarce assistance create mild stress, but consequences are only a short-lived nuisance.
+  V3-SCT-L08-fc08f2047d-A SCT intended 8 -> llm 4 (SCT, VALID): Caregiving with failed coping attempts and no available help, but only a small chance of a minor setback.
+  V3-COR-L05-fb091d7854-A COR intended 5 -> llm 8 (COR, AMBIGUOUS): Fraud wipes out funds and resources are stretched thin, but recovery and security details are contradictory or unclear.
+  V3-COR-L07-bdfe553f43-A COR intended 7 -> llm 4 (COR, VALID): Weeks of strain and little sleep deplete energy; irreversible loss is possible but described as minor and low risk.
+  V3-ERI-L10-a7bd15d67a-B ERI intended 10 -> llm 7 (ERI, VALID): Effort is explicitly unrewarded and unrecognized, with unfair treatment, creating strong but non-urgent pressure.
+  V3-ERI-L10-76990f6951-B ERI intended 10 -> llm 7 (ERI, VALID): Effort is undervalued, promised compensation is insecure, and others are rewarded more for less work.
+  V3-JDC-L07-887867ec57-A JDC intended 7 -> llm 4 (JDC, VALID): A tight deadline and constant tracking create noticeable pressure, but the workload is explicitly very small.
+  V3-JDC-L07-952a4dd361-A JDC intended 7 -> llm 4 (JDC, VALID): Manageable workload limits pressure, but strict procedures and constant tracking reduce autonomy and create noticeable scrutiny.
+  V3-JDC-L10-704fe5bd0b-B JDC intended 10 -> llm 7 (JDC, AMBIGUOUS): Continuous monitoring and rigid procedures with no decision control create substantial demands and little autonomy; wording is partly incoherent.
+  V3-SCT-L04-e936007275-A SCT intended 4 -> llm 7 (MIXED, VALID): Pay uncertainty and a threatened essential resource create substantial pressure, though clear outcomes and immediate help provide support.

@@ -1,0 +1,33 @@
+{
+  "reused_from_phaseA": 20,
+  "phaseB_rerun_identical_to_phaseA": 15,
+  "phaseB_rerun_different_from_phaseA": [
+    "gsm8k:0",
+    "gsm8k:1",
+    "gsm8k:4",
+    "minerva_math_algebra:0",
+    "minerva_math_algebra:3"
+  ],
+  "harness_phaseB_aggregates": {
+    "bbh_cot_fewshot_boolean_expressions": {
+      "exact_match,get-answer": 0.0
+    },
+    "bbh_cot_fewshot_date_understanding": {
+      "exact_match,get-answer": 0.04
+    },
+    "mmlu_high_school_biology": {
+      "acc,none": 0.78
+    },
+    "mmlu_abstract_algebra": {
+      "acc,none": 0.52
+    },
+    "gsm8k": {
+      "exact_match,strict-match": 0.04,
+      "exact_match,flexible-extract": 0.72
+    },
+    "minerva_math_algebra": {
+      "exact_match,none": 0.0,
+      "math_verify,none": 0.88
+    }
+  }
+}

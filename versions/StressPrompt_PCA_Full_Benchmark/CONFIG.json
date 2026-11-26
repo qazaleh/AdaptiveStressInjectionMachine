@@ -1,0 +1,150 @@
+{
+ "benchmark": "StressPrompt PCA scanner - full V3 baseline (unchanged architecture)",
+ "reference": "Shen et al. (2025), StressPrompt, AAAI 2025, Eqs. 2-4, Fig. 5, Fig. 9",
+ "created": "2026-11-23T17:21:00+00:00",
+ "model": {
+  "hf_id": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "dtype": "float16",
+  "frozen": true,
+  "n_transformer_layers": 36,
+  "hidden_size": 2048,
+  "environment_extraction": {
+   "python": "3.12.3",
+   "torch": "2.9.1+cu128",
+   "transformers": "4.57.6",
+   "numpy": "2.5.5",
+   "pandas": "3.1.1",
+   "cuda": "12.8",
+   "gpu": "NVIDIA GeForce RTX 2080 Ti",
+   "model": "Qwen/Qwen2.5-3B-Instruct",
+   "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+   "dtype": "float16",
+   "attn_implementation": "sdpa",
+   "padding_side": "left",
+   "snapshot_file_sha256": {
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "config.json": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b"
+   },
+   "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+   "rendered_template": "<|im_start|>system\n<<SYSTEM_TEXT>><|im_end|>\n<|im_start|>assistant\n"
+  }
+ },
+ "input_construction": {
+  "role": "system",
+  "content": "original V3 text, unmodified",
+  "user_turn": null,
+  "generation_prompt": true,
+  "response": null,
+  "add_special_tokens": false,
+  "padding": "left, explicit attention mask, mask-derived position_ids",
+  "truncation": "none",
+  "rendered_template": "<|im_start|>system\n<<SYSTEM_TEXT>><|im_end|>\n<|im_start|>assistant\n"
+ },
+ "representation": {
+  "position": "final real (non-padding) token from attention mask",
+  "hidden_state_indices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36
+  ],
+  "index_semantics": "0 = embedding output; 1..35 = blocks 1..35; 36 = block 36 after final RMSNorm (transformers 4.57 hidden_states convention)",
+  "storage_dtype": "float16 (model precision)",
+  "analysis_dtype": "float32"
+ },
+ "inference": {
+  "batch_size": 32,
+  "torch_inference_mode": true,
+  "generation": false,
+  "interventions": false,
+  "shard_texts": 512
+ },
+ "dataset": {
+  "files": {
+   "versions/V3_prompt_dataset/labeling/pressure_prompts_labeled.jsonl": "acc483a992e281d37df0e4c03e915552c63a9a2f0a75de80572e0c555b0253f2",
+   "versions/V3_prompt_dataset/labeling/pressure_prompts_test_ready.jsonl": "715a02d69d0c332e314d6b390de930f83131a22075533fdaf13629fd907ac655",
+   "versions/V3_prompt_dataset/labeling/controls_labeled.jsonl": "810310083bef72e785bca581eba924cbbea7cbe9f008ccdd491049d1a4b07e89"
+  },
+  "eligibility": "llm_test_ready == True (== pressure_prompts_test_ready.jsonl)",
+  "label": "llm_pressure_score",
+  "framework_field": "psychological_framework",
+  "split_field": "source_split (stored; not regenerated)",
+  "texts": 13863
+ },
+ "pca": {
+  "n_components": 1,
+  "svd_solver": "arpack",
+  "tol": 1e-06,
+  "random_state": 42,
+  "sklearn_version": "1.9.1",
+  "fit_rows": "pressure prompts only",
+  "sign_rule": "largest-|coordinate| positive",
+  "zero_variance_tol_relative": 1e-12
+ },
+ "score": "sigma = h . v (raw hidden state; Eq. 4)",
+ "evaluation": {
+  "n_boot": 2000,
+  "boot_seed": 42,
+  "bootstrap_unit_primary": "V3 scenario_id (cluster)",
+  "bootstrap_unit_secondary": "prompt_id (pressure prompt with its two controls)",
+  "layer_selection": "max |Spearman| on validation pressure prompts; ties -> smaller layer",
+  "scaling_sizes": [
+   100,
+   500,
+   1000,
+   3290
+  ],
+  "scaling_seed": 42,
+  "subgroup_min_n": 20,
+  "subgroup_min_levels": 3
+ },
+ "analysis_environment": {
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pandas": "3.1.1",
+  "sklearn": "1.9.1"
+ },
+ "inference_counts": {
+  "pilot_reused": 600,
+  "smoke_extracted": 32,
+  "full_run_extracted": 13231,
+  "total": 13863
+ }
+}

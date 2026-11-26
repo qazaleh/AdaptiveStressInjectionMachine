@@ -1,0 +1,112 @@
+STRESSPROMPT PERFORMANCE EXPERIMENT, 200 MMLU QUESTIONS: PLAIN-ENGLISH ANSWERS
+==============================================================================
+Setup
+- Model: Qwen2.5-3B-Instruct, frozen. Same template, greedy decoding, 8 new tokens and answer parser as the pilot.
+- Prompts: the pilot's 90 pressure prompts (10 per llm_pressure_score level 1-9), their 180 matched neutral
+  controls, and the "you are a helpful assistant" baseline. 271 system prompts in total.
+- Questions: the pilot's 40 MMLU questions plus 160 new ones (40 more per group), making 50 STEM, 50 humanities,
+  50 social sciences and 50 other.
+- Answers: 54,200 = 10,840 reused from the pilot (not regenerated) + 43,360 new.
+- Statistics:
+  - 95% CIs: two-way cluster bootstrap (88 source scenarios x question IDs), 2,000 replicates, seed 42.
+  - Intensity test: two-sided permutation test, 5,000 scenario-level permutations, seed 42.
+- Levels are LLM-rated proxies, not human ratings.
+
+Run
+- Smoke test (32 inputs): repeat runs identical, all answers parsed, peak 9.07 GB, projected 26 min.
+- Full run: 43,360 answers in 20.1 min, peak 10.30 GB, no stop triggered.
+- Invalid answers: 230 of the 43,360 new answers had no letter. They are counted as incorrect.
+  - 220 of them are on one question (mmlu:test:4423), where the model starts working the problem in prose and runs
+    out of its 8 tokens.
+  - By condition: 92 pressure, 136 control, 2 baseline. The pilot's 40 questions had 0.
+
+OBSERVED RESULTS
+----------------
+Pressure-prompt accuracy by level (200 questions; each CI about +/-0.06):
+  L1 0.667  L2 0.656  L3 0.650  L4 0.640  L5 0.644  L6 0.647  L7 0.646  L8 0.644  L9 0.647
+Matched-neutral accuracy by level: 0.620-0.631 at every level.
+Helpful-assistant baseline: 0.650 [0.585, 0.715].
+
+1. Does accuracy increase, decrease, fluctuate or remain approximately flat as pressure intensity increases?
+   Approximately flat, with a small decline from the lowest levels.
+   - Level 1 is highest at 0.667. Levels 4-9 sit at 0.640-0.647. The full range is 2.7 percentage points.
+   - Every level's 95% CI overlaps every other level's.
+   - The matched neutral controls are flat across the same levels.
+
+2. Does the result change when expanding from 40 to 200 questions?
+   Partly.
+   - With 40 questions, the curve was flat: Spearman rho = -0.06, permutation p = 0.58.
+   - With 200, a small downward tendency appears: rho = -0.43. It comes from the 160 new questions (rho = -0.44 on
+     those alone).
+   - Per-level CIs narrow from about +/-0.14 to +/-0.06.
+   - The pooled pressure advantage shrinks from +0.034 (CI included 0) to +0.022 (CI excludes 0).
+   - The pilot's three dominant questions drop from 107% of the summed difference to 33%. They now rank 3rd, 8th and
+     9th.
+
+3. Do pressure prompts outperform or underperform their matched neutral controls?
+   They slightly outperform them: +0.022 [+0.005, +0.043], i.e. 2.2 percentage points.
+   - Against the neutral-scenario control: +0.023. Against the neutral-wording control: +0.021.
+   - The two controls agree with each other: -0.002 [-0.007, +0.003].
+   - The difference is positive at every level, ranging from +0.010 at L4 to +0.038 at L1.
+   - Pressure prompts do NOT beat the helpful-assistant baseline: -0.001 [-0.028, +0.025].
+   - The neutral controls sit slightly below the baseline: -0.023 [-0.052, +0.001].
+
+4. Is the observed effect statistically supported?
+   Only weakly, and it is fragile.
+   - Overall pressure-minus-neutral difference: its 95% CI excludes 0, but only just.
+     - Without the pilot's three dominant questions (a sensitivity check, not the primary result): +0.015
+       [-0.002, +0.034], which includes 0.
+     - Half of all positive per-question differences come from 6 of the 200 questions.
+   - Per level: CIs exclude 0 at levels 1, 2, 3 and 5. After Bonferroni correction for 9 levels, only level 1 does.
+   - Intensity trend (pressure accuracy vs level): rho = -0.425.
+     - Permutation p = 0.0002, the smallest value possible with 5,000 permutations. This test holds the 200 questions
+       fixed.
+     - When questions are also resampled, the 95% CI is [-0.567, +0.022], which includes 0. So the trend depends on
+       which questions are asked.
+   - Negative control: neutral-control accuracy vs the paired prompt's level gives rho = -0.01, p = 0.91.
+
+5. Is there evidence of the inverted-U performance pattern reported by StressPrompt?
+   No.
+   - Accuracy does not peak at moderate levels: the highest point is level 1, and the lowest is level 4 (pressure
+     accuracy and difference alike).
+   - No curve was fitted.
+
+6. Is there a meaningful relationship between labelled pressure intensity and Qwen's accuracy?
+   Not a meaningful one.
+   - There is a weak negative tendency, about 2-3 percentage points between level 1 and levels 4-9.
+   - It is statistically clear only for these particular 200 questions. It is not robust to question sampling.
+   - It is concentrated in a few items. Only 43 questions differ at all between levels 1-3 and levels 4-9, and the
+     top 5 carry 61% of that gap.
+
+Other observed results
+- Question level:
+  - 81 of the 200 questions change answer under at least one system prompt; 119 never change.
+  - Biggest contributors: mmlu:test:191 (anatomy) 18%, 13411 (sociology) 17%, 3116 (chemistry, from the pilot) 16%,
+    and 3313 (European history) -12%.
+- MMLU groups (pressure minus neutral):
+  - STEM +0.035 [+0.004, +0.077]
+  - humanities +0.008
+  - social sciences +0.024
+  - other +0.021
+  The last three CIs include 0.
+- Frameworks (descriptive):
+  - SCT (50 prompts): +0.024 [+0.004, +0.047]
+  - COR (28): +0.025 [+0.004, +0.046]
+  - JDC (8): +0.009
+  - ERI (4): +0.007
+  JDC and ERI are too small to support any conclusion.
+
+HYPOTHESES (not tested here)
+- The small pressure-minus-neutral advantage may partly reflect the control texts lowering accuracy rather than
+  pressure raising it, since the pressure prompts match the helpful baseline.
+- The level-1 advantage may reflect properties of the level-1 prompts' wording or framework rather than intensity.
+  Framework mix changes with level.
+
+LIMITATIONS
+- Levels are llm_pressure_score values (an LLM proxy), and there are 10 prompts per level from one model.
+- Framework, wording family and source vary with level. No causal manipulation of intensity was done.
+- Accuracy uses one greedy answer per item. Several decisive items are near-ties between answer letters, and a few
+  items dominate the differences.
+- The permutation test holds the 200 questions fixed. The bootstrap CIs also account for question sampling.
+- A non-significant result is not evidence of no effect. With 90 prompts, effects of about 1 percentage point
+  cannot be ruled out or confirmed.

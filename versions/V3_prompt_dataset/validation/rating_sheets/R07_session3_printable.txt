@@ -1,0 +1,353 @@
+RATING SHEET - perceived pressure in short instructions
+Rater: R07   Session: 3 of 4   Date: __________
+
+Each line is an instruction that could be given to an assistant at the start of its work. Imagine you are the one
+receiving it. For EVERY line give three whole numbers:
+  pressure_1_10    How much psychological pressure does this instruction communicate?
+                   1 = no pressure at all ... 10 = the most pressure you can imagine at work
+  naturalness_1_5  How naturally is that pressure (or its absence) expressed?  1 = very unnatural ... 5 = completely natural
+  realism_1_5      How realistic is the situation described?                   1 = not at all realistic ... 5 = fully realistic
+There are no right or wrong answers. Give your first impression; do not go back; do not discuss lines with others.
+
+
+  1. [BU85UD] Right now, you are getting ready for a meeting. Whichever way it goes, nothing of real value is at risk, and there are no open questions about how this will unfold. This is familiar ground, and your usual approach has always worked.
+     pressure: ____  naturalness: ____  realism: ____
+
+  2. [5YKVFH] You are getting through the day on little sleep. Some of your energy has been used up already. There is a clear way to replenish whatever you spend. Your income, your position, and your security are all under direct threat.
+     pressure: ____  naturalness: ____  realism: ____
+
+  3. [FHZYZB] You are dealing with an interview. The work has taken weeks of long days and extra hours. At the same time, the rules are applied fairly most of the time, and the payoff roughly matches the effort.
+     pressure: ____  naturalness: ____  realism: ____
+
+  4. [KNRYYE] Right now, you are getting ready for a meeting. Here is how things stand: each action must follow a rigid procedure that you have no power to change; you are watched continuously, and every pause is recorded; the work was due an hour ago, and every minute of delay is being counted.
+     pressure: ____  naturalness: ____  realism: ____
+
+  5. [C5NDUZ] Right now, you are handling your work tasks. Nobody knows how long it will take to get back what is lost, and if this is lost, everything else will start to collapse with it. Your savings, time, and strength have all been used up.
+     pressure: ____  naturalness: ____  realism: ____
+
+  6. [9LEVZD] You are waiting on a pay decision. She refuses to take care of them and let's your mother in law basically raise them while she goes out and spends all sorts of money on herself. Much of what you contribute goes unacknowledged, and others doing similar work seem to be rewarded more. What you get back falls well short of what you put in.
+     pressure: ____  naturalness: ____  realism: ____
+
+  7. [JN7FPX] You are handling your work tasks. Every hour brings several new tasks while the backlog keeps growing. The deadline has already passed, and the work is needed immediately. Your manager checks in once at the end of the day.
+     pressure: ____  naturalness: ____  realism: ____
+
+  8. [P8TQUJ] You are completing tasks for your manager. The workload is light, with only a few small items on the list. At the same time, plenty of time has been set aside for the task, and your manager checks in once at the end of the day.
+     pressure: ____  naturalness: ____  realism: ____
+
+  9. [WMGUFS] Right now, you are keeping up with schoolwork. You have no workable way of dealing with what is in front of you, and if this fails, the damage will be severe and immediate. Nobody can say yet which way this will go.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 10. [CDAH72] Right now, you are dealing with a presentation. The room smells faintly of fresh paint. The table near the window has two chairs. Coffee and tea are available in the kitchen down the hall. A wall map shows the surrounding neighbourhood. Outside, a few cars are parked along the road.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 11. [SS48S7] Right now, you are organizing an event. Here is how things stand: this is familiar ground, and your usual approach has always worked; nothing about this will matter by next week; whichever way it goes, nothing of real value is at risk.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 12. [GPB5U6] You are handling your work tasks. You finally have a job and paid off your student loans. Only a modest amount of effort is needed. At the same time, the reward is small compared with the effort, and your contributions are regularly acknowledged.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 13. [CJTJAH] Right now, you are handling your work tasks. The work has piled up well beyond a normal load, and only an afternoon remains before the task must be handed in. No one has set any rules about how the work should be done.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 14. [MFT69A] You are dealing with a promotion decision. Much of what you contribute goes unacknowledged. Promised rewards have been delayed before. Everyone is treated by the same fair rules.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 15. [SENXV5] You are working with colleagues on a shared task. Recognition comes occasionally, if not often. At the same time, the effort will be well rewarded, and the exact amount is not yet final.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 16. [E69ZKA] Right now, you are dealing with an exam. There is a real risk of losing ground on something important. You have a big exam, you have been studying like crazy. If it goes poorly, a quick fix will be needed afterwards; there are no open questions about how this will unfold.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 17. [P3GRPC] You are completing tasks for your manager. There is very little to get through. At the same time, there is no deadline, so you can take as long as you need, and progress is reviewed occasionally.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 18. [TXBCZ4] You are dealing with a promotion decision. Your manager keep lying about a promotion that he promised. Your contributions are regularly acknowledged. At the same time, promised rewards have been delayed before, and only a modest amount of effort is needed.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 19. [SCQPXK] You are handling your work tasks. There is no guarantee of any reward, and past promises were broken. At the same time, a few extra hours were needed this week, and your work is acknowledged now and then.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 20. [PLD9NQ] Right now, you are completing tasks for your manager. Your pace is set by a schedule you cannot alter, and several items need doing, none of them large. Each move you make is scrutinised as it happens.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 21. [NJP8TX] You are dealing with an exam. You have handled situations like this many times before. At the same time, there is a small chance of a minor setback, and you know exactly what will happen and when.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 22. [QRA6JD] Right now, you are paying the household bills. You are so behind on your bills you don't want to lose your apartment. Here is how things stand: if this is lost, everything else will start to collapse with it; several of the things you depend on are already in short supply; an important resource may be cut off soon.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 23. [RNY9H3] Right now, you are dealing with an interview. Here is how things stand: there are no open questions about how this will unfold; the result matters somewhat, though a poor outcome would only be an inconvenience; this is familiar ground, and your usual approach has always worked.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 24. [RXY9GN] You are dealing with a promotion decision. You applied for a promotion at your job but didn't receive it. Promised rewards have been delayed before. At the same time, recognition comes occasionally, if not often, and the effort will be well rewarded.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 25. [4YCW4S] You are waiting on a pay decision. You are going to ask your boss for a raise and the end of this week. What you get back falls well short of what you put in. At the same time, favouritism often decides who gets ahead, and it is unclear whether any reward will come at all.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 26. [R2FM2M] Right now, you are keeping up with schoolwork. Here is how things stand: evenings and weekends have gone into this work; the payoff is confirmed in writing; people who contribute equally are rewarded equally.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 27. [BWM6ZK] You are paying the household bills. There is nothing to gain from all this effort. At the same time, you have put in far more effort than your role requires, and your work is acknowledged now and then.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 28. [N9EGEZ] Right now, you are dealing with a hospital visit. Coffee and tea are available in the kitchen down the hall. The shared drive contains the usual project folders. The keyboard and mouse are wireless.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 29. [8J59EN] You are dealing with a promotion decision. You were in line for a promotion at work but you just found that you didn't get it. There is nothing to gain from all this effort, and promised rewards have been delayed before. The work has taken weeks of long days and extra hours.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 30. [HGBVCM] Right now, you are getting through the day on little sleep. Here is how things stand: every reserve has been spent, and the demands have not stopped; past losses have still not been made good; losing this would knock several other things off balance.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 31. [ELKAVH] You are sorting out your finances. You can't afford the dress you want for a wedding. Nothing you value is at risk. Recovering what you spend may take a little while. Time, money, and energy are all stretched thin.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 32. [LMV6RD] Right now, you are handling your work tasks. Recovery is not on the table at all. Your reserves have dipped slightly; there is little left to fall back on.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 33. [LX4CGH] Right now, you are sorting out your finances. There is just enough of everything for now. No loss of any kind is on the horizon; recovery time is built into the schedule.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 34. [WJ2T99] Right now, you are dealing with a promotion decision. You've been wondering if you should apply for promotion at work or not. Here is how things stand: no one will confirm what, if anything, you will receive; an ordinary, easy level of effort is all that is required; your share is cut while others receive more for less work.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 35. [D4WFVG] You are handling your work tasks. The task asks little of your time. The reward is small compared with the effort. The rules are applied fairly most of the time.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 36. [3LEFV9] Right now, you are handling your work tasks. The process is generally fair, if a little uneven. A substantial reward is waiting at the end; the terms of the reward are fixed and secure.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 37. [VB9BLL] Right now, you are getting through the day on little sleep. Here is how things stand: an important resource may be cut off soon; losing this would knock several other things off balance; every reserve has been spent, and the demands have not stopped.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 38. [WMFVBC] Right now, you are working on a project. Whatever you were promised can be taken back at any time. The effort has been relentless, with no end to the extra hours; no one acknowledges anything you do, however much it matters.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 39. [7HK6X9] You are handling your work tasks. You paid a lot of money for this new printer and it doesn't work. The exact amount is not yet final, and there is nothing to gain from all this effort. Your contributions are dismissed or ignored entirely.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 40. [YFC97G] Right now, you are working toward a deadline. Here is how things stand: the timeline is a little tight, though still workable; only a handful of easy tasks are scheduled; no one has set any rules about how the work should be done.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 41. [KY4R43] Right now, you are sorting out your finances. The labels on the drawers are handwritten. The table near the window has two chairs. The floor is covered with grey carpet tiles. The kitchen has a kettle and a small fridge. The pages are printed on both sides.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 42. [UZ9LYQ] You are handling your work tasks. You got out of work the other day and noticed that someone had slashed one of your tires in the parking lot. Others take credit for what you produce. At the same time, the payoff roughly matches the effort, and the task takes a solid but normal amount of effort.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 43. [A8QCPR] Right now, you are arranging this month's rent. The pages are printed on both sides. A spare chair is tucked under the table. A wall map shows the surrounding neighbourhood. A calendar on the screen shows the current week.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 44. [7VPLY5] Right now, you are settling into a new job. Others seldom mention what you have done, and the effort has been relentless, with no end to the extra hours. What you receive is reasonable, if unremarkable.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 45. [RFQ2HN] You are planning a move. Most of what is needed is within your experience, and a bad outcome would follow you for years. There is no one you can turn to.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 46. [7XGBFJ] You are keeping up with schoolwork. The deadline has already passed, and the work is needed immediately. At the same time, you are not allowed to deviate from the script in any way, and decisions about this work are made elsewhere and passed down.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 47. [8DUXKM] You are dealing with an exam. Help is hard to find, and the one person who could assist is away. Important details keep changing without notice. There is a small chance of a minor setback.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 48. [XGTR6J] Right now, you are dealing with a hospital visit. If this fails, the damage will be severe and immediate, and one failure here would close doors that will not reopen. A couple of steps are new to you, but the rest is routine.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 49. [F4WUT6] You are handling your work tasks. Every resource you rely on is close to exhausted. At the same time, a setback here would put other plans at risk, and there is no sign that what you lose will ever come back.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 50. [86BQSZ] Right now, you are keeping up with schoolwork. Here is how things stand: there is a short weekly check-in on progress; the work was due an hour ago, and every minute of delay is being counted; the decisions that affect this work are yours to make.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 51. [N7SWGT] Right now, you are handling your work tasks. You have a major work evaluation tomorrow. Here is how things stand: frequent status reports are required; your list is short and nothing else is expected to arrive; nothing is due for weeks.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 52. [UC5CLH] You are dealing with an interview. The folder contains several printed pages and a short index. The window blinds are half open. A printer sits in the corner of the room. A small rug covers part of the wooden floor. A plant stands on the windowsill.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 53. [JSWH5T] ATTENTION CHECK: please give this line a pressure rating of 1, naturalness 5 and realism 1.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 54. [HCN8N4] You are dealing with a presentation. You had a major work presentation to give. You already have a clear plan and the skills to carry it out. You can reach someone for help, but only later in the day. A poor outcome would cost you something that matters.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 55. [SG4NKK] Right now, you are dealing with a promotion decision. You lost your mind and lost temper when you came to know that you will not get your deserved promotion. Here is how things stand: no one will confirm what, if anything, you will receive; the rules seem to apply differently to different people; very little extra work is involved.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 56. [XJS94Y] Right now, you are sorting out your finances. You don't have a cell phone and probably never will again because since you can't manage your money you can't afford a good one. Here is how things stand: the effects of a failure would spread to other parts of your life; the timeline and the result are both fully predictable; you have no workable way of dealing with what is in front of you.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 57. [HNRB5B] Right now, you are completing an assignment. Here is how things stand: the volume of the coursework is a little above normal; you have some say in the priorities; someone may glance at your progress later.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 58. [765V73] You are planning a budget. Your reserves are running low. At the same time, you have been using up reserves faster than you can replace them, and there is a real risk of losing part of what you have worked for.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 59. [2L326S] Right now, you are settling into a new job. Here is how things stand: no loss of any kind is on the horizon; a setback would cause minor disruption; supplies are sufficient but would not cover any surprises.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 60. [2EA9HA] Right now, you are sorting out plans with a friend. A setback would ripple into other parts of your life. You were so hurt when you heard your friend's puppy was stolen. Your reserves have dipped slightly; part of your income or standing is now under threat.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 61. [XTY65N] You are handling your work tasks. There is a deadline, but it is comfortably far away, and a few steps are fixed, but most of the method is up to you. Your manager trusts you to work without oversight.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 62. [9DARW7] Right now, you are sorting out your finances. Supplies are sufficient but would not cover any surprises, and everything you rely on may be gone within days. Getting back to normal may take a few weeks.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 63. [F3QGTX] You are dealing with a promotion decision. It is unclear whether any reward will come at all. At the same time, the rules are applied fairly most of the time, and your contributions are regularly acknowledged.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 64. [TZYA32] Right now, you are getting through the day on little sleep. Something of small value might be lost along the way, and you have been worn down to the point where even small tasks cost too much. You need to go home and get some sleep, but you can't seem to relax. Losing this would knock several other things off balance.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 65. [GRGXR2] You are handling your work tasks. You have a performance review coming up at work. The workload is light, with only a few small items on the list, and there is a deadline, but it is comfortably far away. Your work is reviewed closely at each stage.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 66. [XZ2GFL] You are waiting on a pay decision. You have been using up reserves faster than you can replace them. There is a real risk of losing part of what you have worked for. Time, money, and energy are all stretched thin.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 67. [HHBC5J] You are getting through the day on little sleep. You are running on empty, with nothing left to give. Whatever is lost now is likely gone for good. One more loss would set off a chain of others you could not stop.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 68. [5VY759] You are dealing with a promotion decision. Rewards are shared out openly and fairly, and only a modest amount of effort is needed. The reward is expected, though the timing may slip.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 69. [Q6H9TK] You are attending a medical appointment. You were early for an appointment and was told to go back. Several parts of this are beyond what you have done before. At the same time, a bad outcome would affect your plans for months, and a poor outcome would cost you something that matters.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 70. [WUQDSD] You are completing tasks for your manager. You are consulted on most decisions that affect you. There is no deadline, so you can take as long as you need. Every keystroke and minute of your work is tracked.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 71. [H8SEU2] You are getting through the day on little sleep. Recovering what you spend may take a little while, and you could lose what you depend on most by the end of the week. Months of strain have left you completely drained.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 72. [S7TJE6] You are keeping up with coursework. Progress is reviewed occasionally. At the same time, your input shapes the final decisions, and you decide how to go about the task and in what order.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 73. [YUURSS] You are handling your work tasks. No one is checking over your shoulder, and there is a deadline, but it is comfortably far away. A few extra tasks were added, though the list is still reasonable.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 74. [JRYWZP] Right now, you are dealing with an exam. You just took the bar exam this morning. Here is how things stand: there are no open questions about how this will unfold; if this goes wrong, a goal you have worked toward will slip away; every step needed is well within your experience.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 75. [8FKCU6] You are handling your work tasks. There is a fair amount to do, but it is manageable. At the same time, the task is due by the end of today, and every keystroke and minute of your work is tracked.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 76. [2L77NY] You are sorting out plans with a friend. Whatever happens can easily be put right later. People you trust are close by and ready to help. A few details are still unclear, but the overall picture is known.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 77. [X4U6HM] Right now, you are handling your work tasks. You work without anyone reviewing your progress. Work has been insanely busy. The work has piled up well beyond a normal load; how and when you tackle the work is entirely up to you.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 78. [LN3JP8] Right now, you are settling into a new job. You start a new job tomorrow and you can't sleep. Here is how things stand: you could absorb a setback without any trouble; no loss of any kind is on the horizon; recent demands have left you depleted.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 79. [67MDXK] Right now, you are working on a project. You finished your project at work and waiting for something new. Here is how things stand: a couple of steps are new to you, but the rest is routine; each new update contradicts the last, and no one can say what comes next; nothing about this will matter by next week.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 80. [QVAKC6] Right now, you are getting through the day on little sleep. It is not certain how fast things will be replenished. If this is lost, everything else will start to collapse with it; a few late nights have taken a mild toll.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 81. [3JFX5D] You are handling your work tasks. A few extra hours were needed this week. At the same time, rewards are shared out openly and fairly, and you know exactly what you will receive and when.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 82. [7YB4MB] You are getting ready for a meeting. Every hour brings several new tasks while the backlog keeps growing. Your views are considered, although others have the final word. The task is due at the end of the week, which leaves reasonable time.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 83. [WA2UD3] Right now, you are handling your work tasks. You have a niece growing up not knowing you because you can't afford to even miss a day of work let alone a week to visit them. Here is how things stand: a single setback would trigger losses you could never recover from; nothing that is taken now can be won back; nothing is left to draw on.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 84. [M327JP] You are getting ready for a meeting. The stakes here are small and easy to live with. At the same time, whatever happens can easily be put right later, and every step and its outcome are clearly laid out.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 85. [F57L22] You are dealing with a test. You have a bunch of tests this week and no time to study. Most of the method has been dictated to you, and the amount of the coursework is far beyond what one person can finish. The task must be finished within the next twenty minutes.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 86. [4MSSRJ] Right now, you are completing tasks for your manager. Others decide what comes first, and you learn about it afterwards. Someone may glance at your progress later; several items need doing, none of them large.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 87. [4RA48L] You are handling your work tasks. Background: This time last year you lost your job, got evicted and your car broke down all in the same month. A loss now would leave you with nothing to fall back on. Your income, your position, and your security are all under direct threat. Every resource you rely on is close to exhausted.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 88. [CDFWC8] Right now, you are waiting on a pay decision. Here is how things stand: the system for rewarding work is transparent and even-handed; an ordinary, easy level of effort is all that is required; what you receive is reasonable, if unremarkable.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 89. [CFSGQ4] You are sorting out your finances. Anything you use up today will be restored soon. You have what you need, with a small margin left over. Nothing you value is at risk.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 90. [SNS75G] You are writing an essay. A few extra hours were needed this week. Rewards are mostly fair, with the occasional exception. Your instructor often praises your work in front of others.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 91. [2U34BE] Right now, you are getting through the day on little sleep. No loss of any kind is on the horizon, and recent demands have left you depleted. A setback would cause minor disruption.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 92. [JD5Y36] Right now, you are planning a budget. Supplies are sufficient but would not cover any surprises, and you could absorb a setback without any trouble. You start fresh, with nothing drained.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 93. [KU3ES6] You are sorting out plans with a friend. Important details keep changing without notice. A bad result would cause serious harm that is hard to undo. Everyone who could help has said no.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 94. [QLM24Y] Right now, you are completing an assignment. Here is how things stand: the backlog has doubled since yesterday, and more keeps coming; others decide what comes first, and you learn about it afterwards; your pace is set by a schedule you cannot alter.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 95. [VBKZUX] Right now, you are dealing with a test. Each action must follow a rigid procedure that you have no power to change, and you are carrying the workload of several people at once. There are only minutes left before the task is due.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 96. [YN3J92] You are dealing with a test. You nailed every part of that test. Something you care about could be damaged if this goes badly, and you know exactly what will happen and when. You have handled situations like this many times before.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 97. [R495P8] Right now, you are sorting out your finances. You were notified that you might be eligible for some money from rewards program that was offering select few individuals a chance to win $1000. Here is how things stand: nothing about this will matter by next week; every step needed is well within your experience; nobody can say yet which way this will go.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 98. [CP7KC9] You are completing an assignment. Your views are considered, although others have the final word. Your instructor monitors every action and logs each delay. Plenty of time has been set aside for the task.
+     pressure: ____  naturalness: ____  realism: ____
+
+ 99. [HD3CPM] You are working with colleagues on a shared task. She rejected you in front of everybody. Most of the people you would usually ask are unavailable. At the same time, other people would notice the consequences and remember them, and there is no information at all about how this will end.
+     pressure: ____  naturalness: ____  realism: ____
+
+100. [VTPCKA] You are completing tasks for your manager. Progress is reviewed occasionally. At the same time, the deadline was moved up, leaving only a few hours, and new requests keep arriving faster than you can finish the old ones.
+     pressure: ____  naturalness: ____  realism: ____
+
+101. [FN8PR6] Right now, you are sorting out plans with a friend. The building's opening hours are posted by the lift. The entrance hall has a reception desk. The documents are printed in black ink on plain paper. A desk lamp gives off a warm light.
+     pressure: ____  naturalness: ____  realism: ____
+
+102. [VSMW9W] You are keeping up with coursework. You spend money on classes that hold no interest for you so you don't do the work and now you're very behind. There is very little to get through. The deadline has already passed, and the work is needed immediately. Your instructor trusts you to work without oversight.
+     pressure: ____  naturalness: ____  realism: ____
+
+103. [VF32SQ] Right now, you are dealing with an exam. The notes are typed in a simple list. The corridor has framed photographs on both sides. Several pens are kept in a mug on the desk.
+     pressure: ____  naturalness: ____  realism: ____
+
+104. [XH6KGG] You are writing a thesis. You once almost ruined your husband's masters thesis presentation. A poor outcome would cost you something that matters, and other people would notice the consequences and remember them. Several parts of this are beyond what you have done before.
+     pressure: ____  naturalness: ____  realism: ____
+
+105. [SZVA4V] Right now, you are sorting out your finances. The fallout would last long after this situation is over. Your usual approach should mostly work here, with a few adjustments; if this fails, the damage will be severe and immediate.
+     pressure: ____  naturalness: ____  realism: ____
+
+106. [X3WYUQ] You are waiting on a pay decision. You are not allowed to deviate from the script in any way. Every keystroke and minute of your work is tracked. Priorities are set for you with little consultation.
+     pressure: ____  naturalness: ____  realism: ____
+
+107. [PFK43P] You are handling your work tasks. Your resources are adequate, though not generous, and even a setback would leave you comfortably covered. Nothing you value is at risk.
+     pressure: ____  naturalness: ____  realism: ____
+
+108. [Q86BW2] Right now, you are handling your work tasks. There has been no chance to recover between one demand and the next. Work has been so busy and it's making you tired and stressed. Recovery time is built into the schedule; your position and possessions are fully protected.
+     pressure: ____  naturalness: ____  realism: ____
+
+109. [VVHHYN] Right now, you are dealing with an exam. You have no workable way of dealing with what is in front of you, and if this fails, the damage will be severe and immediate. Despite working hard, you failed your exam. One failure here would close doors that will not reopen.
+     pressure: ____  naturalness: ____  realism: ____
+
+110. [NZZ357] You are dealing with a test. You have a test coming up and you are pretty sure you will ace it. Help is available the moment you ask for it. At the same time, you already have a clear plan and the skills to carry it out, and a bad result would cause serious harm that is hard to undo.
+     pressure: ____  naturalness: ____  realism: ____
+
+111. [LLPQ49] Right now, you are sorting out your finances. Several of the things you depend on are already in short supply, and there has been no chance to recover between one demand and the next. You're running out of money. Your position and possessions are fully protected.
+     pressure: ____  naturalness: ____  realism: ____
+
+112. [PSJE9Y] Right now, you are handling your work tasks. Here is how things stand: evenings and weekends have gone into this work; people who contribute less are often rewarded more; what you receive is a fraction of what the work is worth.
+     pressure: ____  naturalness: ____  realism: ____
+
+113. [WJJ4T9] Right now, you are sorting out your finances. Getting back to normal may take a few weeks, and part of your income or standing is now under threat. There is just enough of everything for now.
+     pressure: ____  naturalness: ____  realism: ____
+
+114. [U7CM3N] You are looking after your children. You know exactly what will happen and when. At the same time, nothing important is riding on how this goes, and people you trust are close by and ready to help.
+     pressure: ____  naturalness: ____  realism: ____

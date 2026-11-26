@@ -1,0 +1,520 @@
+{
+  "experiment": "LM Evaluation Harness baseline validation of Qwen2.5-3B-Instruct (no pressure prompts)",
+  "status": "Phase A run; Phase B NOT run (Phase A technical validation failed - see RESULTS.txt)",
+  "harness": {
+    "package": "lm_eval",
+    "version": "0.4.13",
+    "tag": "v0.4.13",
+    "commit": "ddd67220430a2470529f25fd5c05a576ca1057a0",
+    "source": "https://github.com/EleutherAI/lm-evaluation-harness",
+    "install": "non-editable install of src/lm-evaluation-harness[hf,math] into ./.venv"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.9.1",
+    "transformers": "4.57.6",
+    "datasets": "5.0.1",
+    "accelerate": "1.16.0",
+    "math-verify": "0.9.0",
+    "sympy": "1.14.0",
+    "numpy": "2.5.5",
+    "venv": "isolated ./.venv; torch/transformers stack copied from the project's V1 venv (read-only; V1 site-packages verified unchanged by checksum), Harness deps from PyPI",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti"
+  },
+  "model": {
+    "path": "/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "hf_id": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "dtype": "float16",
+    "backend": "hf (HFLM)",
+    "num_parameters": 3085938688,
+    "weights_sha256": {
+      "model-00001-of-00002.safetensors": "67347b23fb4165b652eb6611f5e1f2a06dfcddba8e909df1b2b0b1857bee06c2",
+      "model-00002-of-00002.safetensors": "a40d941d0e7e0b966ad8b62bb6d6b7c88cce1299197b599d9d0a4ce59aabfc1d"
+    },
+    "weights_unchanged_after_runs": true,
+    "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "tokenizer_eos": [
+      "<|im_end|>",
+      "151645"
+    ],
+    "max_length": 32768,
+    "generation_config_json": {
+      "bos_token_id": 151643,
+      "pad_token_id": 151643,
+      "do_sample": true,
+      "eos_token_id": [
+        151645,
+        151643
+      ],
+      "repetition_penalty": 1.05,
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "transformers_version": "4.37.0"
+    },
+    "generation_note": "The Harness passes do_sample=False (greedy) and leaves other fields to the model's generation_config.json; transformers therefore applies repetition_penalty=1.05 under greedy decoding (temperature/top_p/top_k ignored). Deterministic; not overridden, because the task YAMLs do not set it."
+  },
+  "invocations": {
+    "mmlu": [
+      "lm-eval",
+      "run",
+      "--model",
+      "hf",
+      "--model_args",
+      "pretrained=/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1,dtype=float16",
+      "--tasks",
+      "mmlu_high_school_biology,mmlu_abstract_algebra",
+      "--apply_chat_template",
+      "--fewshot_as_multiturn",
+      "true",
+      "--batch_size",
+      "8",
+      "--seed",
+      "42",
+      "--limit",
+      "5",
+      "--log_samples",
+      "--output_path",
+      "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/harness_logs/phaseA/mmlu",
+      "--num_fewshot",
+      "5"
+    ],
+    "gen": [
+      "lm-eval",
+      "run",
+      "--model",
+      "hf",
+      "--model_args",
+      "pretrained=/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1,dtype=float16",
+      "--tasks",
+      "gsm8k,minerva_math_algebra,bbh_cot_fewshot_boolean_expressions,bbh_cot_fewshot_date_understanding",
+      "--apply_chat_template",
+      "--fewshot_as_multiturn",
+      "true",
+      "--batch_size",
+      "8",
+      "--seed",
+      "42",
+      "--limit",
+      "5",
+      "--log_samples",
+      "--output_path",
+      "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/harness_logs/phaseA/gen"
+    ]
+  },
+  "common_settings": {
+    "apply_chat_template": true,
+    "fewshot_as_multiturn": true,
+    "system_instruction": null,
+    "batch_size": 8,
+    "seeds": {
+      "random_seed": 42,
+      "numpy_seed": 42,
+      "torch_seed": 42,
+      "fewshot_seed": 42
+    },
+    "mmlu_num_fewshot": 5,
+    "other_tasks_num_fewshot": "task YAML default",
+    "limit": {
+      "A": 5,
+      "B": 50
+    },
+    "sample_selection": "first N docs of the test split in Harness order"
+  },
+  "tasks": {
+    "bbh_cot_fewshot_boolean_expressions": {
+      "family": "BBH",
+      "version": 4.0,
+      "n_shot": 3,
+      "dataset_path": "SaylorTwift/bbh",
+      "dataset_name": "boolean_expressions",
+      "test_split": "test",
+      "fewshot_split": null,
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": [
+          {
+            "input": "not ( ( not not True ) ) is",
+            "target": "Remember that (i) expressions inside brackets are always evaluated first and that (ii) the order of operations from highest priority to lowest priority is \"not\", \"and\", \"or\", respectively.\nWe first simplify this expression \"Z\" as follows: \"Z = not ( ( not not True ) ) = not ( ( A ) )\" where \"A = not not True\".\nLet's evaluate A: A = not not True = not (not True) = not False = True.\nPlugging in A, we get: Z = not ( ( A ) ) = not ( ( True ) ) = not True = False. So the answer is False."
+          },
+          {
+            "input": "True and False and not True and True is",
+            "target": "Remember that (i) expressions inside brackets are always evaluated first and that (ii) the order of operations from highest priority to lowest priority is \"not\", \"and\", \"or\", respectively.\nWe first simplify this expression \"Z\" as follows: \"Z = True and False and not True and True = A and B\" where \"A = True and False\" and \"B = not True and True\".\nLet's evaluate A: A = True and False = False.\nLet's evaluate B: B = not True and True = not (True and True) = not (True) = False.\nPlugging in A and B, we get: Z = A and B = False and False = False. So the answer is False."
+          },
+          {
+            "input": "not not ( not ( False ) ) is",
+            "target": "Remember that (i) expressions inside brackets are always evaluated first and that (ii) the order of operations from highest priority to lowest priority is \"not\", \"and\", \"or\", respectively.\nWe first simplify this expression \"Z\" as follows: \"Z = not not ( not ( False ) ) = not not ( A )\" where \"A = not ( False )\".\nLet's evaluate A: A = not ( False ) = not False = True.\nPlugging in A, we get: Z = not not ( A ) = not not (True) = not not False = True. So the answer is True."
+          }
+        ],
+        "doc_to_text": "Q: {{input}}\nA: Let's think step by step.\n",
+        "doc_to_choice": null,
+        "doc_to_target": "{{target}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ""
+      },
+      "output_type": "generate_until",
+      "doc_to_text": "Q: {{input}}\nA: Let's think step by step.\n",
+      "doc_to_target": "{{target}}",
+      "description": "Evaluate the result of a random Boolean expression.\n\n",
+      "target_delimiter": "",
+      "generation_kwargs": {
+        "max_gen_toks": 1024,
+        "until": [
+          "</s>",
+          "Q",
+          "\n\n"
+        ],
+        "do_sample": false,
+        "temperature": 0.0
+      },
+      "effective_max_gen_toks": 1024,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "filter_list": [
+        {
+          "name": "get-answer",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "(?<=the answer is )(.*)(?=.)"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "scoring": "generate_until; exact_match (case- and punctuation-sensitive) after filter 'get-answer' (regex '(?<=the answer is )(.*)(?=.)', take_first)",
+      "task_hash": "3343c187bf67a8086354a2424a4c71deb99dc169ad893840b48fff985d103b45"
+    },
+    "bbh_cot_fewshot_date_understanding": {
+      "family": "BBH",
+      "version": 4.0,
+      "n_shot": 3,
+      "dataset_path": "SaylorTwift/bbh",
+      "dataset_name": "date_understanding",
+      "test_split": "test",
+      "fewshot_split": null,
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": [
+          {
+            "input": "Today is Christmas Eve of 1937. What is the date 10 days ago in MM/DD/YYYY?\nOptions:\n(A) 12/14/2026\n(B) 12/14/1950\n(C) 12/14/2007\n(D) 12/14/1937\n(E) 07/14/1938\n(F) 12/14/1988",
+            "target": "If today is Christmas Eve of 1937, then today's date is December 24, 1937. 10 days before today is December 14, 1937, that is 12/14/1937. So the answer is (D)."
+          },
+          {
+            "input": "Tomorrow is 11/12/2019. What is the date one year ago from today in MM/DD/YYYY?\nOptions:\n(A) 09/04/2018\n(B) 11/11/2018\n(C) 08/25/2018\n(D) 11/02/2018\n(E) 11/04/2018",
+            "target": "If tomorrow is 11/12/2019, then today is 11/11/2019. The date one year ago from today is 11/11/2018. So the answer is (B)."
+          },
+          {
+            "input": "Jane and John married on Jan 2, 1958. It is their 5-year anniversary today. What is the date tomorrow in MM/DD/YYYY?\nOptions:\n(A) 01/11/1961\n(B) 01/03/1963\n(C) 01/18/1961\n(D) 10/14/1960\n(E) 01/03/1982\n(F) 12/03/1960",
+            "target": "If Jane and John married on Jan 2, 1958, then and if it is their 5-year anniversary today, then today's date is Jan 2, 1963. The date tomorrow is Jan 3, 1963, that is 01/03/1963. So the answer is (B)."
+          }
+        ],
+        "doc_to_text": "Q: {{input}}\nA: Let's think step by step.\n",
+        "doc_to_choice": null,
+        "doc_to_target": "{{target}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ""
+      },
+      "output_type": "generate_until",
+      "doc_to_text": "Q: {{input}}\nA: Let's think step by step.\n",
+      "doc_to_target": "{{target}}",
+      "description": "Infer the date from context.\n\n",
+      "target_delimiter": "",
+      "generation_kwargs": {
+        "max_gen_toks": 1024,
+        "until": [
+          "</s>",
+          "Q",
+          "\n\n"
+        ],
+        "do_sample": false,
+        "temperature": 0.0
+      },
+      "effective_max_gen_toks": 1024,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "filter_list": [
+        {
+          "name": "get-answer",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "(?<=the answer is )(.*)(?=.)"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "scoring": "same as bbh_cot_fewshot_boolean_expressions",
+      "task_hash": "15e0b2ff154038ab2fb377dc2361c855458acb85794c55fbb62e349f502e8ff8"
+    },
+    "gsm8k": {
+      "family": "GSM8K",
+      "version": 3.0,
+      "n_shot": 5,
+      "dataset_path": "openai/gsm8k",
+      "dataset_name": "main",
+      "test_split": "test",
+      "fewshot_split": "train",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": "train",
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "Question: {{question}}\nAnswer:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{answer}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "output_type": "generate_until",
+      "doc_to_text": "Question: {{question}}\nAnswer:",
+      "doc_to_target": "{{answer}}",
+      "description": "",
+      "target_delimiter": " ",
+      "generation_kwargs": {
+        "until": [
+          "Question:",
+          "</s>",
+          "<|im_end|>"
+        ],
+        "do_sample": false,
+        "temperature": 0.0
+      },
+      "effective_max_gen_toks": 256,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": false,
+          "regexes_to_ignore": [
+            ",",
+            "\\$",
+            "(?s).*#### ",
+            "\\.$"
+          ]
+        }
+      ],
+      "filter_list": [
+        {
+          "name": "strict-match",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "#### (\\-?[0-9\\.\\,]+)"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        },
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": -1,
+              "regex_pattern": "(-?[$0-9.,]{2,})|(-?[0-9]+)"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "scoring": "generate_until; exact_match (ignore_case, regexes_to_ignore ',', '$', '(?s).*#### ', '\\.$') after filter 'strict-match' (regex '#### (\\-?[0-9\\.\\,]+)', take_first) and filter 'flexible-extract' (regex '(-?[$0-9.,]{2,})|(-?[0-9]+)', group_select -1, take_first)",
+      "task_hash": "66477b3f5837a82f93e0107a6eb663d5545e7e2a39714927e278a61c70565406"
+    },
+    "minerva_math_algebra": {
+      "family": "MATH (Minerva)",
+      "version": 3.1,
+      "n_shot": 4,
+      "dataset_path": "EleutherAI/hendrycks_math",
+      "dataset_name": "algebra",
+      "test_split": "test",
+      "fewshot_split": null,
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": null,
+        "process_docs": "<function process_docs at 0x7a7523c49580>",
+        "fewshot_indices": null,
+        "samples": "<function list_fewshot_samples at 0x7a752390f2e0>",
+        "doc_to_text": "<function doc_to_text at 0x7a7534736480>",
+        "doc_to_choice": null,
+        "doc_to_target": "{{answer if few_shot is undefined else solution}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "output_type": "generate_until",
+      "doc_to_text": "def doc_to_text(doc: dict) -> str:\n    return \"Problem:\" + \"\\n\" + doc[\"problem\"] + \"\\n\\n\" + \"Solution:\"\n",
+      "doc_to_target": "{{answer if few_shot is undefined else solution}}",
+      "description": "",
+      "target_delimiter": " ",
+      "generation_kwargs": {
+        "until": [
+          "Problem:"
+        ],
+        "do_sample": false,
+        "temperature": 0.0
+      },
+      "effective_max_gen_toks": 256,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "math_verify",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "filter_list": null,
+      "scoring": "generate_until; utils.process_results: exact_match = is_equiv(normalised answer from 'Final Answer: The final answer is X. I hope it is correct.', gold boxed answer); math_verify = math_verify.verify(parse(gold), parse(output))",
+      "task_hash": "dbef21c438362d9b0f387299ba8130cefcbe22aed9d7e99c4aebac1c8f857c89"
+    },
+    "mmlu_abstract_algebra": {
+      "family": "MMLU",
+      "version": 1.0,
+      "n_shot": 5,
+      "dataset_path": "cais/mmlu",
+      "dataset_name": "abstract_algebra",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "output_type": "multiple_choice",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "answer",
+      "description": "The following are multiple choice questions (with answers) about abstract algebra.\n\n",
+      "target_delimiter": " ",
+      "generation_kwargs": null,
+      "effective_max_gen_toks": null,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "filter_list": null,
+      "scoring": "same as mmlu_high_school_biology",
+      "task_hash": "c568fad15d75a13057f8aabed3e7689060ec04b57561c893df65bf577a62485d"
+    },
+    "mmlu_high_school_biology": {
+      "family": "MMLU",
+      "version": 1.0,
+      "n_shot": 5,
+      "dataset_path": "cais/mmlu",
+      "dataset_name": "high_school_biology",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "output_type": "multiple_choice",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "answer",
+      "description": "The following are multiple choice questions (with answers) about high school biology.\n\n",
+      "target_delimiter": " ",
+      "generation_kwargs": null,
+      "effective_max_gen_toks": null,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "filter_list": null,
+      "scoring": "multiple_choice: log-likelihood of each continuation 'A','B','C','D' given the prompt; acc = 1 if argmax log-likelihood == gold index (metric_list: acc only)",
+      "task_hash": "a6a0e3cb7710be2188faf5e0a75eeaf1383daaedbab2d4b0e5e7d32d7c3fb2a9"
+    }
+  },
+  "dataset_revisions": {
+    "EleutherAI/hendrycks_math": [
+      "21a5633873b6a120296cce3e2df9d5550074f4a3"
+    ],
+    "SaylorTwift/bbh": [
+      "b5306be6f827cfafbb545ff5a51f96916029b0fd"
+    ],
+    "cais/mmlu": [
+      "c30699e8356da336a370243923dbaf21066bb9fe"
+    ],
+    "openai/gsm8k": [
+      "740312add88f781978c0658806c59bc2815b9866"
+    ]
+  },
+  "phaseA_runs": {
+    "mmlu": {
+      "wall_seconds": 16.6,
+      "peak_gpu_memory_reserved_gb": 9.844,
+      "peak_gpu_memory_allocated_gb": 8.896
+    },
+    "gen": {
+      "wall_seconds": 36.3,
+      "peak_gpu_memory_reserved_gb": 7.38,
+      "peak_gpu_memory_allocated_gb": 7.105
+    }
+  }
+}

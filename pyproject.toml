@@ -1,0 +1,25 @@
+[project]
+name = "asim"
+version = "0.1.0"
+description = "Adaptive Stress Injection Machine: controlled study of psychological-pressure framing, adaptive pressure testing, and pressure-history effects in open-weight LLMs"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch==2.9.1",
+    "transformers==4.57.6",
+    "datasets==5.0.1",
+    "huggingface_hub==0.36.2",
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "pandas==3.1.1",
+    "matplotlib==3.11.2",
+    "pyyaml==6.0.3",
+    "pytest==9.2.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["gpu: requires CUDA and cached model weights"]

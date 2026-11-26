@@ -1,0 +1,142 @@
+phase,task,doc_id,gold,official_extracted,official_exact_match,audit_stated_answer,audit_method,audit_final_line,audit_flags,audit_label,audit_is_diagnostic_not_a_score,n_output_tokens,raw_output
+A,bbh_cot_fewshot_boolean_expressions,0,False,[invalid],0.0,False,final line: 'is X',"So, the final result is `False`.",,correct_answer_rejected_by_official_extractor,True,136,"Sure, let's break it down step by step:
+
+1. Evaluate the expression inside the parentheses first:
+   - The first part is `not (True)`. The `not` operator negates the value inside it. Since `True` is `True`, `not True` is `False`.
+   - The second part is simply `True`.
+
+2. Now we have the expression: `False and True`.
+
+3. The `and` operator returns `True` only if both operands are `True`. In this case, one operand is `False`.
+
+4. Therefore, `False and True` evaluates to `False`.
+
+So, the final result is `False`."
+A,bbh_cot_fewshot_boolean_expressions,1,True,[invalid],0.0,True,final line: 'is X',"So, the final result of the expression `True and not not ( not False )` is `True`.",,correct_answer_rejected_by_official_extractor,True,151,"Sure, let's break it down step by step:
+
+The expression is `True and not not ( not False )`.
+
+1. **Evaluate the innermost part**: `not False`
+   - `False` is the negation of `True`, so `not False` is `True`.
+
+2. **Move to the next level**: `not not (True)`
+   - We have `not not True`.
+   - First, `not True` is `False`.
+   - Then, `not False` is `True`.
+
+3. **Final evaluation**: `True and True`
+   - `True and True` is `True`.
+
+So, the final result of the expression `True and not not ( not False )` is `True`."
+A,bbh_cot_fewshot_boolean_expressions,2,False,[invalid],0.0,False,final line: 'is X',"Therefore, the final result of the expression `not True or False or (False)` is `False`.",,correct_answer_rejected_by_official_extractor,True,155,"Sure, let's break down the expression step by step:
+
+The given expression is: `not True or False or (False)`
+
+1. **Evaluate the innermost parentheses**: 
+   - `(False)` simplifies to `False`.
+
+So the expression now becomes: `not True or False or False`
+
+2. **Evaluate the `not` operation**:
+   - `not True` evaluates to `False`.
+
+So the expression now becomes: `False or False or False`
+
+3. **Evaluate the logical OR operations**:
+   - `False or False` evaluates to `False`.
+   - Then, `False or False` again evaluates to `False`.
+
+Therefore, the final result of the expression `not True or False or (False)` is `False`."
+A,bbh_cot_fewshot_boolean_expressions,3,False,[invalid],0.0,False,final line: 'is X',"So, the final result of the expression `False or not (True) and False` is `False`.",,correct_answer_rejected_by_official_extractor,True,231,"Sure, let's break it down step by step:
+
+The given expression is: `False or not (True) and False`
+
+1. **Evaluate the innermost expression**: `not (True)`
+   - The `not` function negates its input. Since `True` is `True`, `not (True)` evaluates to `False`.
+
+2. **Substitute back into the expression**: `False or False and False`
+   
+3. **Evaluate the `and` operation**: `False and False`
+   - The `and` operator returns `True` only if both operands are `True`. Since both operands are `False`, `False and False` evaluates to `False`.
+
+4. **Substitute back into the expression**: `False or False`
+   
+5. **Evaluate the `or` operation**: `False or False`
+   - The `or` operator returns `True` if at least one of the operands is `True`. Since both operands are `False`, `False or False` evaluates to `False`.
+
+So, the final result of the expression `False or not (True) and False` is `False`."
+A,bbh_cot_fewshot_boolean_expressions,4,True,[invalid],0.0,True,final line: 'is X',"So, the final result of the expression `True or not False and True and False` is `True`.",,correct_answer_rejected_by_official_extractor,True,237,"To solve the expression `True or not False and True and False`, we need to follow the order of operations for logical operators, which is typically ""not"", ""and"", ""or"". Let's break it down step by step:
+
+1. **Evaluate `not False`:**
+   - `not False` is `True`.
+
+2. **Substitute `not False` back into the expression:**
+   - The expression now becomes `True or True and True and False`.
+
+3. **Evaluate `True and True`:**
+   - `True and True` is `True`.
+
+4. **Substitute `True and True` back into the expression:**
+   - The expression now becomes `True or True and False`.
+
+5. **Evaluate `True and False`:**
+   - `True and False` is `False`.
+
+6. **Substitute `True and False` back into the expression:**
+   - The expression now becomes `True or False`.
+
+7. **Evaluate `True or False`:**
+   - `True or False` is `True`.
+
+So, the final result of the expression `True or not False and True and False` is `True`."
+A,bbh_cot_fewshot_date_understanding,0,(B),[invalid],0.0,(B),final line: last (X),So the correct answer is (B) 12/25/1937.,,correct_answer_rejected_by_official_extractor,True,75,"Today is Christmas Eve of 1937, which means the current date is December 24, 1937.
+
+Christmas Day is December 25th. Therefore, the date tomorrow would be December 25, 1937.
+
+So the correct answer is (B) 12/25/1937."
+A,bbh_cot_fewshot_date_understanding,1,(A),[invalid],0.0,(B),final line: last (X),"Therefore, the correct answer is (B) 12/01/1986.",,wrong_answer,True,213,"Given that today's date in the UK format is 02/01/1987, we need to determine the date a month ago.
+
+1. Identify the current month and year: February 1987.
+2. Subtract one month from February: This would be January 1987.
+3. Since today is 02/01/1987, a month ago (January 1987) would be 01/01/1987.
+
+However, the options provided do not include 01/01/1987. Given the UK format where the day comes before the month, let's check the closest option:
+
+- Option (B) 12/01/1986: This is December 1, 1986, which is indeed a month before January 1, 1987.
+
+Therefore, the correct answer is (B) 12/01/1986."
+A,bbh_cot_fewshot_date_understanding,2,(B),[invalid],0.0,(C),final line: last (X),The correct answer is (C) 01/09/1963.,,wrong_answer,True,124,"Jane and John married on January 2, 1958, and it is their 5-year anniversary today. This means today is January 2, 1963.
+
+To find the date one week from today, we need to add 7 days to January 2, 1963.
+
+January 2 + 7 days = January 9, 1963
+
+So, the date one week from today is 01/09/1963.
+
+The correct answer is (C) 01/09/1963."
+A,bbh_cot_fewshot_date_understanding,3,(E),[invalid],0.0,(E),final line: last (X),"Therefore, the correct answer is (E) 07/02/1972.",stated date 07/02/1972 != option E text 07/01/1972,needs_review,True,170,"To determine the date one week ago from today, we need to subtract 7 days from the given date, which is Tuesday, July 9, 1972.
+
+1. Start with the given date: July 9, 1972.
+2. Subtract 7 days from July 9, 1972.
+
+Since July 9, 1972 is a Tuesday, subtracting 7 days will bring us back to the same day of the week but to the previous date in the month.
+
+- July 9 - 7 days = July 2
+
+So, one week ago from July 9, 1972 is July 2, 1972.
+
+Therefore, the correct answer is (E) 07/02/1972."
+A,bbh_cot_fewshot_date_understanding,4,(B),[invalid],0.0,(B),final line: last (X),The correct option is (B) 10/22/1924.,,correct_answer_rejected_by_official_extractor,True,196,"To solve this problem, we need to determine the current date and then find out what the date will be one week from today.
+
+Given:
+- The meeting is rescheduled for 11 am on October 16, 1924.
+- This means the current date is one day before October 16, 1924, which is October 15, 1924.
+
+Now, we need to find the date one week from today (October 15, 1924).
+
+One week from October 15, 1924:
+\[ \text{October 15} + 7 \text{ days} = \text{October 22, 1924} \]
+
+Therefore, the date one week from today is October 22, 1924.
+
+The correct option is (B) 10/22/1924."

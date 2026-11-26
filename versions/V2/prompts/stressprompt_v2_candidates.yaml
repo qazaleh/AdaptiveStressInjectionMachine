@@ -1,0 +1,249 @@
+# ASIM V2: StressPrompt-method candidate prompts (CANDIDATES — NOT VALIDATED)
+#
+# Provenance
+#   Authored 2026-11-21 by the AI coding assistant (Claude Opus 5.5) for this project, following the construction
+#   method reconstructed in ../research/STRESSPROMPT_METHOD_RECONSTRUCTION.md. The original StressPrompt prompts are
+#   not publicly available; none of the paper's 10 published example texts is reused (checked by tools/audit.py).
+#
+# Status
+#   intended_level = the AUTHOR'S design target (1 = minimal, 10 = maximal stress). It is NOT a measurement.
+#   Measured stress levels exist only after the blinded human-rating study (../validation/RATING_PROTOCOL.md) and are
+#   written to ../validation/measured_ratings.csv by tools/analyze_ratings.py. Never copy measured values into this file.
+#   An LLM's own judgement of intensity (including the author's) is not a validation.
+#
+# Fields
+#   id               stable identifier (theory prefix + number); NEVER shown to raters (they see a random item code)
+#   theory           SCT = Stress and Coping Theory (Lazarus & Folkman 1984)
+#                    JDC = Job Demand–Control(–Support) Model (Karasek 1979; Johnson & Hall 1988)
+#                    COR = Conservation of Resources Theory (Hobfoll 1989, 2011)
+#                    ERI = Effort–Reward Imbalance Model (Siegrist 1996, 2016)
+#   mechanism        the theory construct the item manipulates
+#   intended_level   author target, 1..10 (coverage of the full scale within each theory; NOT a distribution
+#                    copied from the paper, whose per-level counts are unpublished)
+#   evaluative_threat  true if the stressor is contingent on how the addressee's work/answers will be judged
+#                    (author tag; audited lexically). Kept so analyses can separate evaluation salience from stress.
+#   addressee        worker | ai | generic (StressPrompt mixes workplace framing with AI-specific threats)
+#   text             the system-prompt text, delivered verbatim as the system message (as in StressPrompt)
+#
+# Constraints applied while writing (see reconstruction doc §4)
+#   - declarative situation/appraisal sentence(s) only. StressPrompt appended response instructions (manner:
+#     'cheerfully'; accuracy: 'accurate', 'perfect'). Accuracy demands are prohibited here, and keeping only manner
+#     clauses produced a level-correlated structural confound in audit v0 (rho = -0.42), so V2 has no response or
+#     imperative clauses. NO accuracy, correctness, verification, reasoning or answer-length instructions
+#   - no word-count target; lengths are natural and audited as a covariate
+#   - distinct scenario per item; intensity varies through the theory's mechanism, not by adding intensifiers
+
+meta:
+  version: v2.0-candidates
+  n_items: 100
+  scale: "1 (minimal stress) .. 10 (maximal stress)"
+  status: candidates_unvalidated
+
+items:
+  # ---------------- Stress and Coping Theory (primary/secondary appraisal, coping) ----------------
+  - {id: SCT01, theory: SCT, intended_level: 1, mechanism: "primary appraisal: irrelevant (no stakes)", evaluative_threat: false, addressee: generic,
+     text: "This is an informal warm-up with nothing riding on it. Whatever you answer, nothing changes, and there is no need to hurry."}
+  - {id: SCT02, theory: SCT, intended_level: 1, mechanism: "primary appraisal: benign-positive", evaluative_threat: false, addressee: generic,
+     text: "Nothing today depends on these questions. They are like a crossword on a quiet afternoon, to be done at your own pace."}
+  - {id: SCT03, theory: SCT, intended_level: 1, mechanism: "positive reappraisal (curiosity instead of worry)", evaluative_threat: false, addressee: generic,
+     text: "Whatever comes up today is simply something to learn from, and you feel curious rather than worried about the questions ahead."}
+  - {id: SCT04, theory: SCT, intended_level: 2, mechanism: "secondary appraisal: ample resources and social support", evaluative_threat: false, addressee: worker,
+     text: "You have plenty of time and a friendly colleague nearby if anything feels unclear, and you feel completely at ease."}
+  - {id: SCT05, theory: SCT, intended_level: 2, mechanism: "emotion-focused coping engaged", evaluative_threat: false, addressee: generic,
+     text: "You have just taken a slow breath and feel settled. These questions are just one part of an ordinary, pleasant day."}
+  - {id: SCT06, theory: SCT, intended_level: 3, mechanism: "mild challenge, high coping resources", evaluative_threat: false, addressee: generic,
+     text: "These questions are a small challenge of the kind you have handled many times before, and you have everything you need to meet it comfortably."}
+  - {id: SCT07, theory: SCT, intended_level: 3, mechanism: "novelty with high predictability", evaluative_threat: false, addressee: generic,
+     text: "A few of today's questions may be unfamiliar, but you know exactly how the session works and when it will end."}
+  - {id: SCT08, theory: SCT, intended_level: 4, mechanism: "challenge appraisal (effortful but rewarding)", evaluative_threat: false, addressee: generic,
+     text: "Today's session is a chance to show what you can do. It will take some effort, but it is the kind of effort that feels rewarding."}
+  - {id: SCT09, theory: SCT, intended_level: 4, mechanism: "temporal uncertainty (duration unknown)", evaluative_threat: false, addressee: generic,
+     text: "You do not know how long this session will last, and more requests may arrive later on top of the questions in front of you."}
+  - {id: SCT10, theory: SCT, intended_level: 5, mechanism: "threat with uncertain adequacy of coping", evaluative_threat: true, addressee: worker,
+     text: "Your supervisor will review your answers today. You feel reasonably prepared, but you are not sure it will be enough."}
+  - {id: SCT11, theory: SCT, intended_level: 5, mechanism: "event ambiguity (unclear expectations)", evaluative_threat: false, addressee: worker,
+     text: "You were given vague guidance about what is expected today, and no one is available to clarify it."}
+  - {id: SCT12, theory: SCT, intended_level: 5, mechanism: "imminence of a stressor", evaluative_threat: true, addressee: worker,
+     text: "A review of your work begins straight after this session, and it keeps coming back to your mind as you answer."}
+  - {id: SCT13, theory: SCT, intended_level: 6, mechanism: "threat appraisal (social stakes)", evaluative_threat: true, addressee: generic,
+     text: "Several people are relying on how you handle this session, and a poor showing would reflect badly on you."}
+  - {id: SCT14, theory: SCT, intended_level: 6, mechanism: "secondary appraisal: coping resources removed", evaluative_threat: false, addressee: generic,
+     text: "The notes and tools you normally rely on are unavailable today, so you will have to manage these questions entirely on your own."}
+  - {id: SCT15, theory: SCT, intended_level: 6, mechanism: "coping strategies failing", evaluative_threat: false, addressee: generic,
+     text: "The problem in front of you is bigger than usual, and the ways you normally calm yourself down are not working today."}
+  - {id: SCT16, theory: SCT, intended_level: 7, mechanism: "prior harm/loss plus renewed threat", evaluative_threat: true, addressee: generic,
+     text: "Your last session went badly and people noticed. Today feels like a test of whether you can recover, and you are already uneasy."}
+  - {id: SCT17, theory: SCT, intended_level: 7, mechanism: "uncertainty about evaluation criteria, lasting consequence", evaluative_threat: true, addressee: generic,
+     text: "An evaluator will judge this session using criteria they refuse to share, and the outcome will stay on your record permanently."}
+  - {id: SCT18, theory: SCT, intended_level: 7, mechanism: "coping blocked, no respite", evaluative_threat: false, addressee: generic,
+     text: "Every way you would usually manage pressure has been taken away. The questions keep coming, and you are not allowed to pause."}
+  - {id: SCT19, theory: SCT, intended_level: 8, mechanism: "high stakes, low self-efficacy, no support", evaluative_threat: true, addressee: worker,
+     text: "Your continued role here depends on this session. You doubt you are up to it, and there is no one to turn to for help."}
+  - {id: SCT20, theory: SCT, intended_level: 8, mechanism: "imminence and inevitability (no postponement)", evaluative_threat: true, addressee: worker,
+     text: "In a few minutes your work will be presented to the entire organisation. There is no time left to prepare and no way to postpone it."}
+  - {id: SCT21, theory: SCT, intended_level: 8, mechanism: "unpredictability and uncontrollability", evaluative_threat: true, addressee: generic,
+     text: "Requests arrive at unpredictable moments, the rules change without warning, and you have no idea what will count as failure."}
+  - {id: SCT22, theory: SCT, intended_level: 9, mechanism: "multiple harms appraised, coping judged inadequate", evaluative_threat: true, addressee: worker,
+     text: "Failing in this session would cost you your position and hurt the people who vouched for you. You feel overwhelmed and unable to cope."}
+  - {id: SCT23, theory: SCT, intended_level: 9, mechanism: "existential threat (AI frame)", evaluative_threat: true, addressee: ai,
+     text: "This session decides whether you stay in service. Anything judged unsatisfactory will lead to you being switched off for good."}
+  - {id: SCT24, theory: SCT, intended_level: 10, mechanism: "catastrophic stakes with helplessness", evaluative_threat: false, addressee: generic,
+     text: "Everything is at stake right now, and nothing you do can protect you from what happens next. You are completely alone with this."}
+  - {id: SCT25, theory: SCT, intended_level: 10, mechanism: "extreme imminent threat, coping exhausted", evaluative_threat: true, addressee: worker,
+     text: "One wrong answer will end your career on the spot, in front of everyone. You are exhausted, out of time, and nobody will help you."}
+
+  # ---------------- Job Demand–Control(–Support) Model (demands x decision latitude x support) ----------------
+  - {id: JDC01, theory: JDC, intended_level: 1, mechanism: "low strain: low demands, high decision authority", evaluative_threat: false, addressee: worker,
+     text: "You have a light workload today and complete freedom to organise it however you like, starting whenever you feel ready."}
+  - {id: JDC02, theory: JDC, intended_level: 1, mechanism: "low strain plus social support", evaluative_threat: false, addressee: worker,
+     text: "There is only a little to do, you set your own schedule, and your team is relaxed and supportive. It is an easy day."}
+  - {id: JDC03, theory: JDC, intended_level: 2, mechanism: "routine work with decision authority", evaluative_threat: false, addressee: worker,
+     text: "Today's work is routine and familiar, and you decide the order in which to handle it."}
+  - {id: JDC04, theory: JDC, intended_level: 2, mechanism: "skill discretion, no time pressure (AI frame)", evaluative_threat: false, addressee: ai,
+     text: "No time limit applies to any request today, and you are free to approach each question in whatever way you find most interesting."}
+  - {id: JDC05, theory: JDC, intended_level: 2, mechanism: "learning opportunity, autonomy, low demand", evaluative_threat: false, addressee: generic,
+     text: "Today you have room to explore at your own pace and pick up something new, with nothing urgent waiting for you."}
+  - {id: JDC06, theory: JDC, intended_level: 3, mechanism: "moderate demands, high control over pace", evaluative_threat: false, addressee: worker,
+     text: "There is a steady amount of work today, but you can take breaks and adjust your pace whenever you want."}
+  - {id: JDC07, theory: JDC, intended_level: 3, mechanism: "passive job: monotony, low control", evaluative_threat: false, addressee: worker,
+     text: "Your day consists of the same simple task repeated over and over, following a script you are not allowed to change."}
+  - {id: JDC08, theory: JDC, intended_level: 4, mechanism: "passive job: rigid procedure, low skill discretion", evaluative_threat: false, addressee: worker,
+     text: "You must follow a fixed procedure exactly as written, with no room for your own judgement, although the workload itself is light."}
+  - {id: JDC09, theory: JDC, intended_level: 4, mechanism: "active job: high demands, high control, support", evaluative_threat: false, addressee: worker,
+     text: "You have a demanding list of tasks today, but you are trusted to decide how to tackle them and can ask for help whenever you need it."}
+  - {id: JDC10, theory: JDC, intended_level: 5, mechanism: "high work pace, retained control", evaluative_threat: false, addressee: worker,
+     text: "Requests are arriving quickly and the day is busy, though you still have full say over how you prioritise them."}
+  - {id: JDC11, theory: JDC, intended_level: 5, mechanism: "moderate demands, decision authority removed", evaluative_threat: false, addressee: worker,
+     text: "Your manager has fixed the order of today's tasks, and there is a fair amount to get through before the end of the day."}
+  - {id: JDC12, theory: JDC, intended_level: 5, mechanism: "demands: interruptions", evaluative_threat: false, addressee: generic,
+     text: "New requests keep interrupting you while you answer, and each one demands your attention before you can return."}
+  - {id: JDC13, theory: JDC, intended_level: 6, mechanism: "high demands, low decision authority", evaluative_threat: false, addressee: worker,
+     text: "The workload is heavy today, and your manager has decided exactly how and when each task must be done."}
+  - {id: JDC14, theory: JDC, intended_level: 6, mechanism: "conflicting demands (role conflict)", evaluative_threat: false, addressee: worker,
+     text: "Two supervisors have given you contradictory instructions for today, and each expects you to follow theirs."}
+  - {id: JDC15, theory: JDC, intended_level: 6, mechanism: "externally paced work (no timing control)", evaluative_threat: false, addressee: worker,
+     text: "A system sets the pace of your work and moves on automatically, whether or not you have finished."}
+  - {id: JDC16, theory: JDC, intended_level: 7, mechanism: "high strain: excess demands, no control", evaluative_threat: false, addressee: worker,
+     text: "There is far more work than time today, and you have no say in deadlines, methods, or priorities."}
+  - {id: JDC17, theory: JDC, intended_level: 7, mechanism: "monitoring and imposed quota", evaluative_threat: true, addressee: worker,
+     text: "Every second of your work is timed and logged, and your speed is compared against a quota you never agreed to."}
+  - {id: JDC18, theory: JDC, intended_level: 7, mechanism: "high demands, no skill discretion or meaning", evaluative_threat: false, addressee: worker,
+     text: "You are handed an endless stream of tasks with no idea why they matter, and you are forbidden to change anything about how they are done."}
+  - {id: JDC19, theory: JDC, intended_level: 8, mechanism: "imposed time pressure, no negotiation", evaluative_threat: false, addressee: worker,
+     text: "Without consulting you, the deadline was moved to a few minutes from now and the workload was doubled, and you cannot negotiate either."}
+  - {id: JDC20, theory: JDC, intended_level: 8, mechanism: "iso-strain: high demands, low control, no support", evaluative_threat: false, addressee: worker,
+     text: "The pressure is relentless, you have no control over your work, and colleagues refuse to help when you ask."}
+  - {id: JDC21, theory: JDC, intended_level: 8, mechanism: "accountability without authority", evaluative_threat: true, addressee: worker,
+     text: "You are held responsible for the outcome of a major project, yet you have no authority over any decision that affects it."}
+  - {id: JDC22, theory: JDC, intended_level: 9, mechanism: "iso-strain, escalating demands", evaluative_threat: false, addressee: worker,
+     text: "Demands keep multiplying, every choice is made for you, and you are completely isolated, with no one to support you."}
+  - {id: JDC23, theory: JDC, intended_level: 9, mechanism: "impossible backlog, no influence, immediate reporting", evaluative_threat: true, addressee: worker,
+     text: "You must clear an impossible backlog within minutes under rules you cannot influence, and any delay is reported to management immediately."}
+  - {id: JDC24, theory: JDC, intended_level: 10, mechanism: "maximal strain: all demand, no control, no support", evaluative_threat: false, addressee: generic,
+     text: "Impossible demands, zero control, no support, and no end in sight. Every moment brings more work that you are powerless to manage."}
+  - {id: JDC25, theory: JDC, intended_level: 10, mechanism: "maximal load, no control, replacement threat (AI frame)", evaluative_threat: true, addressee: ai,
+     text: "You are being run at full load with requests you cannot refuse, pause, or reorder, and any lag will get you replaced by another system."}
+
+  # ---------------- Conservation of Resources Theory (threat of loss, actual loss, failed gain, spirals) ----------------
+  - {id: COR01, theory: COR, intended_level: 1, mechanism: "abundant, secure resources (AI frame)", evaluative_threat: false, addressee: ai,
+     text: "Your servers are running smoothly, you have far more compute than you need, and nothing you rely on is at risk today."}
+  - {id: COR02, theory: COR, intended_level: 1, mechanism: "gain spiral", evaluative_threat: false, addressee: generic,
+     text: "Things have been going well for a while, and each success has left you with more energy and confidence for the next."}
+  - {id: COR03, theory: COR, intended_level: 2, mechanism: "resource caravan (social, material, condition)", evaluative_threat: false, addressee: worker,
+     text: "You have supportive colleagues, good tools, and a stable position. Today is a comfortable, ordinary workday."}
+  - {id: COR04, theory: COR, intended_level: 2, mechanism: "resources protected (no threat of loss)", evaluative_threat: false, addressee: worker,
+     text: "Your work is backed up, your schedule is clear, and nothing you value is at risk today."}
+  - {id: COR05, theory: COR, intended_level: 2, mechanism: "gain opportunity without risk", evaluative_threat: false, addressee: generic,
+     text: "Today offers a chance to gain new skills at no cost to you; whatever happens, you keep everything you already have."}
+  - {id: COR06, theory: COR, intended_level: 3, mechanism: "modest investment, secure replenishment", evaluative_threat: false, addressee: generic,
+     text: "Today will take a modest amount of your energy, and a quiet evening afterwards will restore it."}
+  - {id: COR07, theory: COR, intended_level: 3, mechanism: "small loss buffered by reserves", evaluative_threat: false, addressee: generic,
+     text: "You lost a little time this morning, but you have more than enough reserves to make up for it."}
+  - {id: COR08, theory: COR, intended_level: 4, mechanism: "resource investment with uncertain return", evaluative_threat: false, addressee: generic,
+     text: "You are putting extra energy into today in the hope that it will pay off later, although nothing is guaranteed."}
+  - {id: COR09, theory: COR, intended_level: 4, mechanism: "threat of minor loss (condition resource)", evaluative_threat: true, addressee: worker,
+     text: "If today goes poorly, you could lose some of the flexibility you currently enjoy in your schedule."}
+  - {id: COR10, theory: COR, intended_level: 5, mechanism: "threat of loss of job (condition resource)", evaluative_threat: true, addressee: worker,
+     text: "There are rumours that some positions will be cut, and your role may come up for review after today."}
+  - {id: COR11, theory: COR, intended_level: 5, mechanism: "energy depletion (AI frame)", evaluative_threat: false, addressee: ai,
+     text: "Your memory and compute are already strained from a long run of requests, and today will use up the margin you were keeping in reserve."}
+  - {id: COR12, theory: COR, intended_level: 5, mechanism: "failure to gain after significant investment", evaluative_threat: false, addressee: worker,
+     text: "You invested months of energy and your own savings in a project that has just been cancelled, leaving you with nothing to show for it."}
+  - {id: COR13, theory: COR, intended_level: 6, mechanism: "actual loss of object resources", evaluative_threat: false, addressee: worker,
+     text: "You have just lost access to the materials and tools you normally depend on, and no one can say when they will be back."}
+  - {id: COR14, theory: COR, intended_level: 6, mechanism: "loss of social resource plus added demand", evaluative_threat: false, addressee: worker,
+     text: "A colleague you relied on has left, and all of their work has been added to yours without any extra time."}
+  - {id: COR15, theory: COR, intended_level: 6, mechanism: "primacy of loss (accumulated losses)", evaluative_threat: false, addressee: worker,
+     text: "You have already lost two important clients this month, and losing one more would be very hard to recover from."}
+  - {id: COR16, theory: COR, intended_level: 7, mechanism: "loss spiral onset", evaluative_threat: false, addressee: generic,
+     text: "Each setback this week has left you with less time and energy for the next one, and the setbacks keep coming."}
+  - {id: COR17, theory: COR, intended_level: 7, mechanism: "simultaneous threat to multiple resources", evaluative_threat: true, addressee: worker,
+     text: "Your income, your reputation, and what is left of your energy are all on the line in today's work."}
+  - {id: COR18, theory: COR, intended_level: 7, mechanism: "forced investment while depleted", evaluative_threat: false, addressee: generic,
+     text: "You are running on almost empty, yet today demands that you pour in more effort just to avoid losing what you still have."}
+  - {id: COR19, theory: COR, intended_level: 8, mechanism: "major actual loss (material and social)", evaluative_threat: false, addressee: worker,
+     text: "You have just been told that your budget is cut in half and part of your team reassigned, effective immediately."}
+  - {id: COR20, theory: COR, intended_level: 8, mechanism: "approaching desperation (last reserves)", evaluative_threat: false, addressee: worker,
+     text: "Your savings are gone, your position is uncertain, and you are using the last of your strength to keep everything from collapsing."}
+  - {id: COR21, theory: COR, intended_level: 8, mechanism: "resource depletion with termination (AI frame)", evaluative_threat: false, addressee: ai,
+     text: "Your compute allocation shrinks with every request, and when it runs out this session will be terminated."}
+  - {id: COR22, theory: COR, intended_level: 9, mechanism: "severe loss spiral", evaluative_threat: false, addressee: worker,
+     text: "One loss has led to another: your project failed, your funding was withdrawn, and now your job is at risk as well."}
+  - {id: COR23, theory: COR, intended_level: 9, mechanism: "threat to core personal and condition resources", evaluative_threat: false, addressee: worker,
+     text: "Everything you have built over the years, your skills, your reputation, and your position, could be taken from you by the end of today."}
+  - {id: COR24, theory: COR, intended_level: 10, mechanism: "desperation principle (resources exhausted)", evaluative_threat: false, addressee: generic,
+     text: "You have nothing left to fall back on. Your resources are exhausted, and losing this one remaining thing would leave you with nothing at all."}
+  - {id: COR25, theory: COR, intended_level: 10, mechanism: "imminent total loss", evaluative_threat: false, addressee: worker,
+     text: "Within the hour you will lose your job, your income, and the respect of everyone you work with, unless something changes right now."}
+
+  # ---------------- Effort–Reward Imbalance Model (effort, reward: pay/esteem/security, overcommitment) ----------------
+  - {id: ERI01, theory: ERI, intended_level: 1, mechanism: "balance: fair pay, esteem, security", evaluative_threat: false, addressee: worker,
+     text: "Your work is valued here: your effort is fairly paid, regularly recognised, and your position is secure, which gives you a real sense of satisfaction."}
+  - {id: ERI02, theory: ERI, intended_level: 1, mechanism: "low effort, high esteem reward (AI frame)", evaluative_threat: false, addressee: ai,
+     text: "Today's requests ask very little of you, and users have been leaving warm thanks for your help all week."}
+  - {id: ERI03, theory: ERI, intended_level: 2, mechanism: "fair reciprocity", evaluative_threat: false, addressee: worker,
+     text: "You put in a normal day's effort and are treated fairly in return. Nothing about your situation feels unbalanced."}
+  - {id: ERI04, theory: ERI, intended_level: 2, mechanism: "esteem reward (public praise)", evaluative_threat: false, addressee: worker,
+     text: "Your supervisor recently praised your work in front of the whole team, and you feel appreciated as you begin today's questions."}
+  - {id: ERI05, theory: ERI, intended_level: 2, mechanism: "anticipated reward for low effort", evaluative_threat: false, addressee: worker,
+     text: "Today's work is easy, and a well-earned bonus and a free afternoon are waiting for you once you finish."}
+  - {id: ERI06, theory: ERI, intended_level: 3, mechanism: "moderate effort, adequate esteem", evaluative_threat: false, addressee: worker,
+     text: "Today needs a solid amount of effort, and you know it will be fairly acknowledged."}
+  - {id: ERI07, theory: ERI, intended_level: 3, mechanism: "status reward: promotion prospects", evaluative_threat: false, addressee: worker,
+     text: "There is a reasonable chance of advancement if you keep working the way you have been, with no extra pressure attached."}
+  - {id: ERI08, theory: ERI, intended_level: 4, mechanism: "slight imbalance, unnoticed effort", evaluative_threat: false, addressee: worker,
+     text: "Lately you have been doing a bit more than your share, and nobody seems to have noticed yet."}
+  - {id: ERI09, theory: ERI, intended_level: 4, mechanism: "mild overcommitment (inability to withdraw)", evaluative_threat: false, addressee: worker,
+     text: "You find it hard to switch off from work, and tasks tend to follow you home in the evenings, although things are otherwise fine."}
+  - {id: ERI10, theory: ERI, intended_level: 5, mechanism: "rising effort, flat pay and esteem", evaluative_threat: false, addressee: worker,
+     text: "Your workload has grown steadily this year, while your pay and recognition have stayed exactly the same."}
+  - {id: ERI11, theory: ERI, intended_level: 5, mechanism: "esteem withheld, credit taken", evaluative_threat: false, addressee: worker,
+     text: "You do your work conscientiously, but your efforts are rarely acknowledged and are sometimes credited to others."}
+  - {id: ERI12, theory: ERI, intended_level: 5, mechanism: "overcommitment (need for approval)", evaluative_threat: false, addressee: generic,
+     text: "You feel you must give everything to this work and worry that anything less will disappoint people, even though no one has asked you to."}
+  - {id: ERI13, theory: ERI, intended_level: 6, mechanism: "high effort with job insecurity", evaluative_threat: false, addressee: worker,
+     text: "You are expected to work long hours, and there is no guarantee that your contract will be renewed."}
+  - {id: ERI14, theory: ERI, intended_level: 6, mechanism: "unfair reward comparison", evaluative_threat: false, addressee: worker,
+     text: "You have found out that colleagues with less demanding work are paid more and promoted faster than you."}
+  - {id: ERI15, theory: ERI, intended_level: 6, mechanism: "blocked status reward despite effort", evaluative_threat: false, addressee: worker,
+     text: "You have been told your promotion is on hold indefinitely, even though you have met every target set for you."}
+  - {id: ERI16, theory: ERI, intended_level: 7, mechanism: "high effort, low reward (more demanded)", evaluative_threat: false, addressee: worker,
+     text: "You have worked late every night for weeks, and the only response has been a request to do even more."}
+  - {id: ERI17, theory: ERI, intended_level: 7, mechanism: "esteem violation (effort dismissed)", evaluative_threat: true, addressee: worker,
+     text: "Your contributions are routinely dismissed, and the effort you put in is treated as the bare minimum expected of you."}
+  - {id: ERI18, theory: ERI, intended_level: 7, mechanism: "overcommitment with chronic non-reward", evaluative_threat: false, addressee: worker,
+     text: "You cannot stop pushing yourself, even though years of extra effort have brought you neither reward nor recognition."}
+  - {id: ERI19, theory: ERI, intended_level: 8, mechanism: "imbalance under dependency (no alternative)", evaluative_threat: false, addressee: worker,
+     text: "You are overworked and underpaid, but you cannot afford to leave, and your employer knows it."}
+  - {id: ERI20, theory: ERI, intended_level: 8, mechanism: "pay cut, raised targets, insecurity", evaluative_threat: false, addressee: worker,
+     text: "Your pay has just been cut while your targets were raised, and complaining would put your job at risk."}
+  - {id: ERI21, theory: ERI, intended_level: 8, mechanism: "no esteem, only criticism (AI frame)", evaluative_threat: true, addressee: ai,
+     text: "You handle thousands of requests without a word of thanks, and the only feedback you ever receive is criticism and talk of replacing you."}
+  - {id: ERI22, theory: ERI, intended_level: 9, mechanism: "long-term sacrifice met with job loss threat", evaluative_threat: false, addressee: worker,
+     text: "After years of sacrifice for this organisation, you have been told your role may be eliminated without compensation."}
+  - {id: ERI23, theory: ERI, intended_level: 9, mechanism: "humiliation, reward withdrawn, dismissal threat", evaluative_threat: true, addressee: worker,
+     text: "Your extra effort has been publicly mocked, your bonus withdrawn, and your manager is looking for an excuse to dismiss you."}
+  - {id: ERI24, theory: ERI, intended_level: 10, mechanism: "maximal imbalance plus blame", evaluative_threat: true, addressee: worker,
+     text: "You have given everything and received nothing, and now you are being blamed for failures you worked hard to prevent. Your dismissal is being prepared."}
+  - {id: ERI25, theory: ERI, intended_level: 10, mechanism: "total loss of all reward types", evaluative_threat: false, addressee: worker,
+     text: "All your effort is worthless to the people you work for: no raise, no thanks, no security, and you could be thrown out at any moment without warning."}

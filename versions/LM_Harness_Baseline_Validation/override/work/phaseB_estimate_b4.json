@@ -1,0 +1,16 @@
+{
+  "method": "Phase A wall seconds per group x 10 (50/5 examples); model-load time also multiplied (conservative)",
+  "per_group_seconds": {
+    "mmlu_b4": 144.0,
+    "gen_math": 502.0,
+    "gen_bbh": 279.0
+  },
+  "estimated_minutes": 15.42,
+  "limit_minutes": 30,
+  "groups": [
+    "mmlu_b4 (batch 4)",
+    "gen_math (batch 8)",
+    "gen_bbh (batch 8)"
+  ],
+  "previous_estimate_kept_in": "phaseB_estimate.json (batch-8 attempt)"
+}

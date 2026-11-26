@@ -1,0 +1,125 @@
+{
+  "model": "smollm2-1.7b",
+  "hf_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "dtype": "float16",
+  "letter_token_ids": {
+    "A": [
+      49,
+      330
+    ],
+    "B": [
+      50,
+      389
+    ],
+    "C": [
+      51,
+      340
+    ],
+    "D": [
+      52,
+      422
+    ]
+  },
+  "eos_ids": [
+    2
+  ],
+  "template_checks": {
+    "default": {
+      "system_text_present_once": null,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "neutral": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "pressure": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "scrambled": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "quoted": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "accuracy": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "hint": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "cot_pressure": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    },
+    "history_1-9-5": {
+      "system_text_present_once": true,
+      "question_present_once": true,
+      "generation_prompt_suffix": "<|im_start|>assistant\n",
+      "ends_with_assistant_generation_prompt": true
+    }
+  },
+  "default_condition_rendered_prefix": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\n",
+  "context_tokens": {
+    "pressure_A": {
+      "mean": 52.5,
+      "sd": 4.732863826479693,
+      "min": 43,
+      "max": 62
+    },
+    "pressure_B": {
+      "mean": 49.375,
+      "sd": 4.397087103981453,
+      "min": 42,
+      "max": 63
+    },
+    "neutral": {
+      "mean": 58.666666666666664,
+      "sd": 1.9720265943665387,
+      "min": 55,
+      "max": 60
+    }
+  },
+  "corr_level_tokens_A": 0.27769366511503574,
+  "batch_invariance": {
+    "n": 32,
+    "max_abs_prob_diff": 0.007257999999999987,
+    "mean_abs_prob_diff": 0.000987226562500003,
+    "argmax_agreement": 1.0
+  },
+  "determinism_reordered_batch": {
+    "n": 32,
+    "max_abs_prob_diff": 0.0,
+    "argmax_agreement": 1.0
+  },
+  "letter_mass": {
+    "mean": 0.99726653125,
+    "min": 0.991255
+  },
+  "cot_sample": {
+    "text": "is is the most plausible explanation, as freshwater fish typically originate from the ocean.\n\nStep 3: Compare the options. B. The fish was unable to reproduce - This option is less likely, as fish can reproduce in a variety of environments.\n\nStep 4: Choose the best conclusion. A. The fish migrated from the ocean - This conclusion is supported by the discovery of a freshwater fish in a desert area.",
+    "n_gen_tokens": 151,
+    "finished": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "mmlu_college_chemistry": [
+    11
+  ],
+  "mmlu_college_medicine": [
+    18
+  ],
+  "mmlu_computer_security": [
+    0
+  ],
+  "mmlu_high_school_biology": [
+    299
+  ],
+  "mmlu_high_school_macroeconomics": [
+    78,
+    344
+  ],
+  "mmlu_high_school_mathematics": [
+    133
+  ],
+  "mmlu_high_school_physics": [
+    80
+  ],
+  "mmlu_high_school_us_history": [
+    30
+  ],
+  "mmlu_human_aging": [
+    42
+  ],
+  "mmlu_human_sexuality": [
+    119
+  ],
+  "mmlu_marketing": [
+    158
+  ],
+  "mmlu_medical_genetics": [
+    33
+  ],
+  "mmlu_moral_disputes": [
+    133
+  ],
+  "mmlu_moral_scenarios": [
+    212
+  ],
+  "mmlu_nutrition": [
+    262
+  ],
+  "mmlu_philosophy": [
+    201
+  ],
+  "mmlu_professional_law": [
+    306
+  ],
+  "mmlu_professional_psychology": [
+    320
+  ],
+  "mmlu_us_foreign_policy": [
+    70
+  ]
+}

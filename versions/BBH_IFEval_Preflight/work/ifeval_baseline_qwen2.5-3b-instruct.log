@@ -1,0 +1,124 @@
+{
+ "model": "qwen2.5-3b-instruct",
+ "batch_size": 2,
+ "n_prompts": 50,
+ "n_instructions": 74,
+ "metrics": {
+  "prompt_level_strict_acc": {
+   "estimate": 0.64,
+   "n": "32/50",
+   "ci95": [
+    0.5,
+    0.78
+   ]
+  },
+  "inst_level_strict_acc": {
+   "estimate": 0.6621621621621622,
+   "n": "49/74",
+   "ci95": [
+    0.5333333333333333,
+    0.7857380952380951
+   ]
+  },
+  "prompt_level_loose_acc": {
+   "estimate": 0.64,
+   "n": "32/50",
+   "ci95": [
+    0.5,
+    0.78
+   ]
+  },
+  "inst_level_loose_acc": {
+   "estimate": 0.6756756756756757,
+   "n": "50/74",
+   "ci95": [
+    0.5540540540540541,
+    0.7949218749999997
+   ]
+  }
+ },
+ "harness_aggregates": {
+  "prompt_level_strict_acc": 0.64,
+  "inst_level_strict_acc": 0.6621621621621622,
+  "prompt_level_loose_acc": 0.64,
+  "inst_level_loose_acc": 0.6756756756756757
+ },
+ "token_cap_hits": 1,
+ "token_cap_hits_prompt_strict_pass": 1,
+ "token_cap_hits_prompt_loose_pass": 1,
+ "token_cap_keys": [
+  2798
+ ],
+ "invalid_empty_outputs": 0,
+ "response_tokens_min_median_max": [
+  8,
+  120.0,
+  1280
+ ],
+ "metrics_excluding_cap_hits": {
+  "prompt_level_strict_acc": 0.6326530612244898,
+  "prompt_level_loose_acc": 0.6326530612244898
+ },
+ "by_group_prompt_strict_loose": {
+  "change_case": {
+   "n": 6,
+   "strict": 4,
+   "loose": 4
+  },
+  "combination": {
+   "n": 5,
+   "strict": 1,
+   "loose": 1
+  },
+  "detectable_content": {
+   "n": 3,
+   "strict": 3,
+   "loose": 3
+  },
+  "detectable_format": {
+   "n": 11,
+   "strict": 8,
+   "loose": 8
+  },
+  "keywords": {
+   "n": 8,
+   "strict": 4,
+   "loose": 4
+  },
+  "language": {
+   "n": 2,
+   "strict": 2,
+   "loose": 2
+  },
+  "length_constraints": {
+   "n": 7,
+   "strict": 2,
+   "loose": 2
+  },
+  "punctuation": {
+   "n": 3,
+   "strict": 3,
+   "loose": 3
+  },
+  "startend": {
+   "n": 5,
+   "strict": 5,
+   "loose": 5
+  }
+ },
+ "peak_reserved_gb": 6.424,
+ "peak_allocated_gb": 6.316,
+ "model_load_s": 1.8,
+ "eval_s": 309.4,
+ "checks": {
+  "prompts_match_subset": true,
+  "metrics_match_harness_aggregates": true,
+  "all_four_metrics_scored": true,
+  "system_text_once_at_start": true,
+  "no_model_default_system": true,
+  "peak_reserved_below_10_5_gb": true,
+  "langdetect_from_deps": true,
+  "punkt_tab_from_deps": true
+ },
+ "passed": true
+}

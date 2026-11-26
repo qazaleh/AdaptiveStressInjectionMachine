@@ -1,0 +1,10 @@
+tests/test_two_model.py::test_01_selection_270_prompts_540_controls_20_questions PASSED [ 11%]
+tests/test_two_model.py::test_02_selection_reproducible_from_v3_and_200q PASSED [ 22%]
+tests/test_two_model.py::test_03_smoke_tests_passed PASSED               [ 33%]
+tests/test_two_model.py::test_04_predictions_complete_and_mapped PASSED  [ 44%]
+tests/test_two_model.py::test_05_loglikelihoods_finite_and_selection_is_argmax PASSED [ 55%]
+tests/test_two_model.py::test_06_system_text_injected_and_rest_of_input_unchanged PASSED [ 66%]
+tests/test_two_model.py::test_07_analysis_outputs_reproduce_predictions PASSED [ 77%]
+tests/test_two_model.py::test_08_previous_results_unchanged PASSED       [ 88%]
+tests/test_two_model.py::test_09_llama_status_recorded PASSED            [100%]
+============================== 9 passed in 37.05s ==============================

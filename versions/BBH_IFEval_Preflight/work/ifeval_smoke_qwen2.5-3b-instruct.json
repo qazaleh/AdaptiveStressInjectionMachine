@@ -1,0 +1,122 @@
+{
+  "model": "qwen2.5-3b-instruct",
+  "batch_size": 2,
+  "examples": [
+    {
+      "key": 3407,
+      "group": "change_case",
+      "n_instructions": 2
+    },
+    {
+      "key": 3345,
+      "group": "keywords",
+      "n_instructions": 3
+    },
+    {
+      "key": 1908,
+      "group": "length_constraints",
+      "n_instructions": 3
+    }
+  ],
+  "harness_results": {
+    "prompt_level_strict_acc,none": 0.3333333333333333,
+    "inst_level_strict_acc,none": 0.625,
+    "prompt_level_loose_acc,none": 0.3333333333333333,
+    "inst_level_loose_acc,none": 0.625
+  },
+  "per_example": [
+    {
+      "key": 3407,
+      "instruction_id_list": [
+        "change_case:capital_word_frequency",
+        "change_case:capital_word_frequency"
+      ],
+      "response_tokens": 58,
+      "prompt_level_strict_acc": true,
+      "inst_level_strict_acc": [
+        true,
+        true
+      ],
+      "prompt_level_loose_acc": true,
+      "inst_level_loose_acc": [
+        true,
+        true
+      ]
+    },
+    {
+      "key": 3345,
+      "instruction_id_list": [
+        "keywords:frequency",
+        "detectable_format:number_bullet_lists",
+        "keywords:forbidden_words"
+      ],
+      "response_tokens": 91,
+      "prompt_level_strict_acc": false,
+      "inst_level_strict_acc": [
+        false,
+        true,
+        true
+      ],
+      "prompt_level_loose_acc": false,
+      "inst_level_loose_acc": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "key": 1908,
+      "instruction_id_list": [
+        "length_constraints:number_sentences",
+        "detectable_format:number_bullet_lists",
+        "detectable_content:number_placeholders"
+      ],
+      "response_tokens": 519,
+      "prompt_level_strict_acc": false,
+      "inst_level_strict_acc": [
+        false,
+        true,
+        false
+      ],
+      "prompt_level_loose_acc": false,
+      "inst_level_loose_acc": [
+        false,
+        true,
+        false
+      ]
+    }
+  ],
+  "task_generation_kwargs": {
+    "until": [],
+    "do_sample": false,
+    "temperature": 0.0,
+    "max_gen_toks": 1280
+  },
+  "model_generation_config_defaults": {
+    "repetition_penalty": 1.05,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "do_sample": true
+  },
+  "peak_reserved_gb": 6.354,
+  "peak_allocated_gb": 6.242,
+  "peak_reserved_gb_repeat": 6.354,
+  "model_load_s": 1.9,
+  "eval_s": 27.1,
+  "eval_s_repeat": 26.5,
+  "checks": {
+    "three_examples_keys_match_subset": true,
+    "responses_non_empty": true,
+    "all_four_metrics_scored": true,
+    "no_truncation_at_1280": true,
+    "system_text_once_at_start": true,
+    "no_model_default_system": true,
+    "repeat_run_identical": true,
+    "peak_reserved_below_10_5_gb": true,
+    "langdetect_from_deps": true,
+    "punkt_tab_from_deps": true,
+    "home_nltk_data_absent": true
+  },
+  "passed": true
+}
