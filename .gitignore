@@ -11,15 +11,13 @@ __pycache__/
 .pytest_cache/
 **/.pytest_cache/
 
-# Hugging Face dataset/model caches (downloaded on demand)
-**/.hf_home/
-
 # Third-party IFEval dependencies downloaded for an isolated run (see scripts/env_ifeval.sh)
 versions/BBH_IFEval_Preflight/deps/
 
 # Large binary artefacts (GitHub file-size limits): activation shards and LLM response caches
 versions/*/activations/*.npy
-results/cache/
+# raw LLM caches exceed 100 MB each; split zstd copies live in cache_archive/results_cache/
+results/cache/*.sqlite
 versions/StressPrompt_TwoModel_Baseline/predictions/*_rendered_inputs.jsonl
 
 # Upstream lm-evaluation-harness checkout (nested git repo; v0.4.13, commit ddd67220)
