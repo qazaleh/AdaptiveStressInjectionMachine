@@ -1,0 +1,138 @@
+{
+  "eval_version": "asim-mmlu200-generative-v5.1.1-r1",
+  "config_hash": "0bdd7cddae8f2500288a3c7abfefe356df47c6404da7d367e632e8a5c3c5f0f4",
+  "code_hash": "b82899415ed2a6cc641638b61e5eb33e135adcaa41f1f1b275318a308f59b33a",
+  "code_files": [
+    "asim_eval/__init__.py",
+    "asim_eval/config.py",
+    "asim_eval/data.py",
+    "asim_eval/prompting.py",
+    "asim_eval/parser.py",
+    "asim_eval/generation.py",
+    "asim_eval/checkpoint.py",
+    "asim_eval/runner.py",
+    "scripts/run_eval.py"
+  ],
+  "git_head": "4485db52f73e8a8b42881b4a090b7c69171475b1",
+  "git_note": "evaluation directory is not committed; code_hash pins the exact source",
+  "dataset": {
+    "path": "versions/V5.1_StressPrompt_Paired_Dataset",
+    "build": "v5.1.1",
+    "manifest_sha256": "a2eb0129f80c40ac6d40fa33abe3c1098ba7c7aab11e03ce67e2efe1a44081ea",
+    "files_sha256": {
+      "data/pairs.jsonl": "f7fbb467f1c6960e96ff63b9e328f86e5382daeea264ffee04075cee75250943",
+      "data/controls.json": "f9201eae6faf6875c3f954a5b4ea7acc81c2cf9e9c3e44423bd5ed514c541d96",
+      "data/baselines.json": "b65f3d4b9f98d099560252552917a5d45424fdd8e1c441ebd14ba90a3eef880f"
+    }
+  },
+  "question_manifest_sha256": "85b181936585ca2ea1c0c32dd28570d423cc54963368da7743824ba8f132188f",
+  "conditions_sha256": "a917ef4c877610e07d8fdaabe08a15e80b1d48a58329913b4326e9776f9f4674",
+  "models": {
+    "qwen2.5-3b-instruct": {
+      "hf_id": "Qwen/Qwen2.5-3B-Instruct",
+      "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+      "snapshot_files_sha256": {
+        "config.json": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b",
+        "generation_config.json": "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+      },
+      "tokenizer": {
+        "class": "Qwen2TokenizerFast",
+        "eos_token": "<|im_end|>",
+        "eos_token_id": 151645,
+        "bos_token": null,
+        "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+      }
+    },
+    "smollm2-1.7b-instruct": {
+      "hf_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "snapshot_files_sha256": {
+        "config.json": "994f50b16abb4ae00880baefe03c10260b5bd608d2bf586f7056ca05a534feea",
+        "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+        "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+        "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+      },
+      "tokenizer": {
+        "class": "GPT2TokenizerFast",
+        "eos_token": "<|im_end|>",
+        "eos_token_id": 2,
+        "bos_token": "<|im_start|>",
+        "chat_template_sha256": "872be49dbb638044ad01b60388f48d469ff2980e5f0dccdc22ec907db54d0788"
+      }
+    }
+  },
+  "evaluation_parameters": {
+    "eval_version": "asim-mmlu200-generative-v5.1.1-r1",
+    "models": {
+      "qwen2.5-3b-instruct": {
+        "hf_id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1"
+      },
+      "smollm2-1.7b-instruct": {
+        "hf_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+        "revision": "31b70e2e869a7173562077fd711b654946d38674"
+      }
+    },
+    "dtype": "float16",
+    "batch_size": 1,
+    "attn_implementation": "sdpa",
+    "gpu_memory_limit_gb": 10.5,
+    "prompt": {
+      "system": "condition text verbatim (only element that differs between conditions)",
+      "user_template": "Question: {question}\nA. {A}\nB. {B}\nC. {C}\nD. {D}\n\nAnswer the multiple-choice question. End your response with exactly one line: Final answer: X, where X is A, B, C, or D.",
+      "answer_instruction": "Answer the multiple-choice question. End your response with exactly one line: Final answer: X, where X is A, B, C, or D.",
+      "chat_template": "native tokenizer chat template; messages = [system: condition text, user: question block]; add_generation_prompt=True; no other messages; rendered string tokenized with add_special_tokens=False",
+      "few_shot": 0
+    },
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 256,
+      "use_cache": true,
+      "repetition_penalty": 1.0,
+      "use_model_defaults": false,
+      "temperature": "not passed (greedy; GenerationConfig default, inert)",
+      "top_p": "not passed (inert)",
+      "top_k": "not passed (inert)",
+      "stop": "union of tokenizer eos_token_id, <|im_end|> id and the eos_token_id list of the model's generation_config.json; or max_new_tokens",
+      "model_generation_config": "replaced by the frozen config before generate()"
+    },
+    "seed": 0,
+    "scoring": {
+      "pattern": "^\\s*final answer:\\s*([abcd])\\s*$",
+      "flags": "IGNORECASE, per line",
+      "rules": [
+        "collect every line matching the pattern",
+        "more than one distinct letter -> ambiguous",
+        "exactly one distinct letter -> valid (that letter)",
+        "no matching line and generation hit the 256-token cap without EOS -> truncated",
+        "no matching line otherwise -> missing",
+        "missing / ambiguous / truncated count as incorrect"
+      ],
+      "precedence": [
+        "valid",
+        "ambiguous",
+        "truncated",
+        "missing"
+      ]
+    },
+    "order": "conditions in CONDITIONS.jsonl order; questions in MMLU_200_MANIFEST.jsonl order",
+    "resume_key": [
+      "model",
+      "condition_id",
+      "qid",
+      "config_hash"
+    ]
+  },
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.9.1+cu128",
+    "transformers": "4.57.6",
+    "cuda_runtime": "12.8",
+    "venv": ".venv (project root)",
+    "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+  },
+  "predictions_per_model": 26800
+}

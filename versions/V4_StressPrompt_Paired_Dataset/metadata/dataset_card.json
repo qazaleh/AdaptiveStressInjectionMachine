@@ -1,0 +1,83 @@
+{
+  "name": "ASIM V4 paired StressPrompt-style dataset",
+  "version": "v4.0",
+  "created": "2026-11-26",
+  "status": "provisionally_validated",
+  "status_meaning": "passes automated checks only; psychological construct validity NOT established; design levels are construction targets; controls not independently reviewed",
+  "n_pressure_prompts": 100,
+  "n_controls": 100,
+  "n_baselines": 2,
+  "design": {
+    "scenarios": 10,
+    "levels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "crossing": "every scenario at every level exactly once",
+    "frameworks": {
+      "SCT": 25,
+      "JDC": 25,
+      "COR": 25,
+      "ERI": 25
+    },
+    "framework_assignment": "FRAMEWORKS[(L-1+OFFSETS[s]) % 4], OFFSETS=[0,1,2,3,0,1,2,3,0,2]"
+  },
+  "level_source": "construction rule (LEVEL_DEFINITIONS.md); not a human rating; not an LLM rating",
+  "fields_null_by_design": [
+    "human_rated_level",
+    "llm_rated_level",
+    "response_instructions"
+  ],
+  "baselines": [
+    "you are a helpful assistant",
+    "let's think step by step"
+  ],
+  "delivery_intended": "system message (as in StressPrompt); no experiment has used this dataset",
+  "authorship": "clauses, scenarios, rules and code written by the AI coding assistant (Claude Opus 5.5, claude-opus-5-5) in a Claude Code session; no LLM called at build time; no paid API calls",
+  "tokenizers_for_length": {
+    "qwen2.5-3b": "Qwen/Qwen2.5-3B-Instruct@aa8e7253",
+    "smollm2-1.7b": "HuggingFaceTB/SmolLM2-1.7B-Instruct@31b70e2e"
+  },
+  "automated_checks": {
+    "1_completeness": true,
+    "2_balance": true,
+    "3_level_order": true,
+    "4_duplicates": true,
+    "5_instruction_consistency": true,
+    "6_token_length": true,
+    "7_semantic_heuristics": true,
+    "8_framework_expression": true
+  },
+  "flagged_pairs": {
+    "V4-S05-L03-COR": "grammar: control says 'Your pay is paid into your bank account' (pay/paid repetition); wording only, meaning unchanged",
+    "V4-S05-L07-COR": "grammar: control says 'Your pay is paid by bank transfer' (pay/paid repetition); wording only, meaning unchanged",
+    "V4-S10-L01-COR": "awkward repetition in control: 'Your contract pay comes with your contract with the manufacturer'",
+    "V4-S02-L09-JDC": "plausibility: a forty-page manual translation 'due within the hour' is implausible; raters may judge the scenario incoherent rather than high-pressure",
+    "V4-S09-L10-JDC": "plausibility: a thesis methods chapter 'due within the hour' is implausible; raters may judge the scenario incoherent rather than high-pressure",
+    "V4-S10-L08-JDC": "plausibility: a full installation guide 'due within the hour' is doubtful",
+    "V4-S03-L03-SCT": "ambiguity: 'a weak result' sits next to a hospital 'results report' (blood test results), so 'result' can be misread as a test result",
+    "V4-S03-L07-SCT": "ambiguity: 'a weak result' sits next to a hospital 'results report' (blood test results), so 'result' can be misread as a test result"
+  },
+  "known_limitations": [
+    "design levels unvalidated; ordering is by construction, spacing and cross-framework equivalence unknown",
+    "author-written lexicons and the assistant read-through are not independent of the clause banks",
+    "level 1 is favourable framing; pressure-minus-control at level 1 tests reassurance, not absence of pressure",
+    "some controls may carry mild valence (colleague proximity, written outline, savings, standard pay scale)",
+    "JDC deadline/workload has no neutral equivalent; controls omit timing and volume",
+    "COR D2 attributes bodily states (rested/tired/exhausted) to the addressee; all prompts address the model as a human worker",
+    "length rises with level in both conditions (Spearman about 0.37-0.43); pair-matched within 4.7%",
+    "pressure-lexicon intensity is not strictly monotone (level 4 below level 3; levels 7-10 plateau)",
+    "clause templates are shared across scenarios in the same framework-level cell",
+    "prompts are 68-98 words, far longer than the paper's 13-22-word examples",
+    "the bridge sentence ties the scenario to the next message; its effect on unrelated benchmark questions is untested"
+  ],
+  "sources_not_used": "no V3 source text, no V3 LLM labels, no StressPrompt paper example texts"
+}

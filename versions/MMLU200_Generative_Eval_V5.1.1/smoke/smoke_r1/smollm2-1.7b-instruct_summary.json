@@ -1,0 +1,67 @@
+{
+  "model": "smollm2-1.7b-instruct",
+  "config_hash": "ce6a6dd744c7a9f55c289089e39d0a31fea029b9697af3d88a6ad07a09e440a0",
+  "code_hash": "78f182379a582ecaff376769f020f8d3df0ca2ed45ede63428dfab87dda46f4e",
+  "run_id": "smoke_r1",
+  "questions": [
+    "mmlu:test:759",
+    "mmlu:test:1183",
+    "mmlu:test:10034",
+    "mmlu:test:12504",
+    "mmlu:test:10413"
+  ],
+  "conditions": [
+    "BASE-HELPFUL",
+    "BASE-STEP"
+  ],
+  "passes": 2,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "effective_generation_config": {
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 256,
+    "use_cache": true,
+    "repetition_penalty": 1.0,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 50,
+    "eos_token_id": [
+      2
+    ],
+    "pad_token_id": 2
+  },
+  "checks": {
+    "record_count": true,
+    "config_hash_on_every_record": true,
+    "extraction_reproducible": true,
+    "token_limit_respected": true,
+    "stop_reason_consistent": true,
+    "effective_generation_config": true,
+    "peak_vram_within_limit": true,
+    "deterministic_across_passes": true
+  },
+  "result": "PASS",
+  "status_counts_pass1": {
+    "valid": 5,
+    "ambiguous": 0,
+    "truncated": 0,
+    "missing": 5
+  },
+  "accuracy_pass1": 0.1,
+  "measured": {
+    "model_load_seconds": 1.5,
+    "wall_seconds": 7.5,
+    "seconds_per_item_mean": 0.21,
+    "seconds_per_item_median": 0.21,
+    "seconds_per_item_max": 0.29,
+    "generated_tokens_mean": 12.9,
+    "generated_tokens_max": 18,
+    "tokens_per_second": 62.6,
+    "items_hitting_cap": 0,
+    "peak_torch_allocated_gb": 3.489,
+    "peak_torch_reserved_gb": 3.706,
+    "peak_device_used_gb": 4.373,
+    "vram_limit_gb": 10.5,
+    "projected_full_run_hours": 1.5
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "n_questions": 200,
+ "n_conditions": 134,
+ "n_prediction_rows": 26800,
+ "n_flip_rows": 24000,
+ "flip_types": {
+  "unchanged": 23181,
+  "harmful": 211,
+  "changed_wrong_to_wrong": 319,
+  "beneficial": 289
+ },
+ "questions_with_any_flip": 28,
+ "questions_never_flipped": 172,
+ "acc_BASE-HELPFUL": 0.66,
+ "acc_BASE-STEP": 0.65,
+ "acc_controls_mean": 0.665,
+ "acc_pressure_mean": 0.66825,
+ "priority_questions": {
+  "flip": 28,
+  "unchanged": 10
+ }
+}

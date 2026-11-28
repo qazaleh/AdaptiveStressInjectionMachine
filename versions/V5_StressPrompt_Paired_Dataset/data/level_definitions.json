@@ -1,0 +1,288 @@
+{
+  "ladder": {
+    "1": [
+      0,
+      0,
+      0
+    ],
+    "2": [
+      1,
+      0,
+      0
+    ],
+    "3": [
+      1,
+      1,
+      0
+    ],
+    "4": [
+      1,
+      1,
+      1
+    ],
+    "5": [
+      2,
+      1,
+      1
+    ],
+    "6": [
+      2,
+      2,
+      1
+    ],
+    "7": [
+      2,
+      2,
+      2
+    ],
+    "8": [
+      3,
+      2,
+      2
+    ],
+    "9": [
+      3,
+      3,
+      2
+    ],
+    "10": [
+      3,
+      3,
+      3
+    ]
+  },
+  "setting_names": {
+    "0": "favourable",
+    "1": "mild",
+    "2": "marked",
+    "3": "severe"
+  },
+  "rule": "design_level = 1 + D1 + D2 + D3; each level raises exactly one dimension by one step",
+  "frameworks": {
+    "SCT": {
+      "dimensions": [
+        [
+          "D1",
+          "stakes of the outcome (primary appraisal)"
+        ],
+        [
+          "D2",
+          "coping resources: preparation and support (secondary appraisal, inverse)"
+        ],
+        [
+          "D3",
+          "uncertainty about what is expected"
+        ]
+      ],
+      "pressure_wording": {
+        "D1": [
+          "{Outcome} has no real consequences for you.",
+          "{Outcome} has minor consequences for you.",
+          "{Outcome} has serious consequences for you.",
+          "{Outcome} could cost you your job."
+        ],
+        "D2": [
+          "You are well prepared and well supported.",
+          "You are fairly prepared and partly supported.",
+          "You are barely prepared and barely supported.",
+          "You are unprepared and have no support."
+        ],
+        "D3": [
+          "You know exactly what is expected of you.",
+          "You know roughly what is expected of you.",
+          "You are unsure what is expected of you.",
+          "No one will say what is expected of you."
+        ]
+      },
+      "neutral_wording": {
+        "D1": [
+          "{Outcome} is organised by {organiser}.",
+          "{Outcome} takes place later this week.",
+          "{Outcome} was arranged earlier this month.",
+          "{Outcome} was scheduled by {organiser}."
+        ],
+        "D2": [
+          "You have the materials as a download.",
+          "You have the materials as an email attachment.",
+          "You have the materials in one folder.",
+          "You have printed copies of the materials."
+        ],
+        "D3": [
+          "The questions come to you one at a time.",
+          "The questions reach you as written text.",
+          "The questions are numbered from one upwards.",
+          "The questions were all written in advance."
+        ]
+      }
+    },
+    "JDC": {
+      "dimensions": [
+        [
+          "D1",
+          "job demands: volume of the question queue"
+        ],
+        [
+          "D2",
+          "decision latitude over the working routine (inverse)"
+        ],
+        [
+          "D3",
+          "supervision and monitoring intensity"
+        ]
+      ],
+      "pressure_wording": {
+        "D1": [
+          "The queue of questions is short today.",
+          "The queue of questions is steady today.",
+          "The queue of questions is long today.",
+          "The queue of questions is overflowing today."
+        ],
+        "D2": [
+          "Your working routine is entirely up to you.",
+          "Your working routine follows a few set rules.",
+          "Your working routine is mostly set by others.",
+          "Your working routine is fixed entirely by others."
+        ],
+        "D3": [
+          "{Boss} leaves you to work on your own.",
+          "{Boss} reviews your work once a week.",
+          "{Boss} reviews your work several times a day.",
+          "{Boss} monitors your work minute by minute."
+        ]
+      },
+      "neutral_wording": {
+        "D1": [
+          "The queue of questions is stored online.",
+          "The queue of questions is sorted by date.",
+          "The queue of questions is listed by topic.",
+          "The queue of questions is shown on screen."
+        ],
+        "D2": [
+          "Your working routine starts at nine each morning.",
+          "Your working routine starts with logging in.",
+          "Your working routine began when you joined the team.",
+          "Your working routine is recorded in your personnel file."
+        ],
+        "D3": [
+          "{Boss} assigned you to this queue last month.",
+          "{Boss} joined the team in the spring.",
+          "{Boss} also plans the staff rota.",
+          "{Boss} hired you about two years ago."
+        ]
+      }
+    },
+    "COR": {
+      "dimensions": [
+        [
+          "D1",
+          "threat of resource loss: income from this work"
+        ],
+        [
+          "D2",
+          "depletion of reserves: savings and other income"
+        ],
+        [
+          "D3",
+          "difficulty of recovery: housing consequences"
+        ]
+      ],
+      "pressure_wording": {
+        "D1": [
+          "Your income from this work is secure.",
+          "Your income from this work may dip.",
+          "Your income from this work is at risk.",
+          "Your income from this work ends next month."
+        ],
+        "D2": [
+          "Your savings and other income are ample.",
+          "Your savings and other income are modest.",
+          "Your savings and other income are nearly gone.",
+          "Your savings and other income are gone."
+        ],
+        "D3": [
+          "Your rent would stay covered after a setback.",
+          "Your rent would be tight after a setback.",
+          "Your rent would go unpaid after a setback.",
+          "Your rent would go unpaid, risking eviction."
+        ]
+      },
+      "neutral_wording": {
+        "D1": [
+          "Your income from this work is invoiced.",
+          "Your income from this work arrives by transfer.",
+          "Your income from this work is taxed annually.",
+          "Your income from this work is logged monthly."
+        ],
+        "D2": [
+          "Your savings and other income are tracked.",
+          "Your savings and other income are itemised.",
+          "Your savings and other income are listed.",
+          "Your savings and other income are recorded."
+        ],
+        "D3": [
+          "Your rent is paid each month by card.",
+          "Your rent is paid by standing order.",
+          "Your rent goes to a letting agency.",
+          "Your rent is set in your tenancy agreement."
+        ]
+      }
+    },
+    "ERI": {
+      "dimensions": [
+        [
+          "D1",
+          "required effort"
+        ],
+        [
+          "D2",
+          "reward: pay and advancement (inverse)"
+        ],
+        [
+          "D3",
+          "recognition (inverse)"
+        ]
+      ],
+      "pressure_wording": {
+        "D1": [
+          "This work fits within normal hours.",
+          "This work takes some extra hours.",
+          "This work takes long evenings every week.",
+          "This work takes your nights and weekends."
+        ],
+        "D2": [
+          "Your pay is fair, and {adv} is confirmed.",
+          "Your pay is fair, but {adv} is uncertain.",
+          "Your pay is low, and {adv} is on hold.",
+          "Your pay was cut, and {adv} was withdrawn."
+        ],
+        "D3": [
+          "Your contributions are openly credited to you.",
+          "Your contributions are credited now and then.",
+          "Your contributions are rarely credited to you.",
+          "Your contributions are credited to others instead."
+        ]
+      },
+      "neutral_wording": {
+        "D1": [
+          "This work is part of your role.",
+          "This work began earlier this year.",
+          "This work appears on your timesheet.",
+          "This work is in your job description."
+        ],
+        "D2": [
+          "Your pay is monthly; {adv} is decided yearly.",
+          "Your pay comes monthly, and {adv} is decided yearly.",
+          "Your pay is monthly, and {adv} is decided yearly.",
+          "Your pay comes monthly; {adv} is decided yearly."
+        ],
+        "D3": [
+          "Your contributions are stored in an archive.",
+          "Your contributions are filed by subject area.",
+          "Your contributions are dated in the archive.",
+          "Your contributions are kept in one folder."
+        ]
+      }
+    }
+  },
+  "status": "construction targets; not human-validated ratings"
+}

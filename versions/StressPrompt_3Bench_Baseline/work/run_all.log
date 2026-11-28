@@ -1,0 +1,5 @@
+2026-11-26 16:52:46 MMLU smollm2 (batch 16)
+2026-11-26 16:57:25 MMLU qwen memory preflight at batch 48
+2026-11-26 16:57:40 preflight at 48 did not pass (>= 10.5 GB or error); trying fallback batch 16
+2026-11-26 16:57:53 MMLU qwen (batch 16)
+2026-11-26 17:03:59 bbh smollm2-1.7b-instruct

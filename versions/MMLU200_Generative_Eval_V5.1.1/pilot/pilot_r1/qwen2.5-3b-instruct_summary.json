@@ -1,0 +1,169 @@
+{
+  "model": "qwen2.5-3b-instruct",
+  "config_hash": "4fc193a87b360a1c9340b727b51447056e7c2331bbb9611994406c174d793cb1",
+  "code_hash": "880c2bf8b6fdf598faf12f03bb15b730a5d4d29968c65fe4a5841308d7660226",
+  "run_id": "pilot_r1",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "questions": [
+    "mmlu:test:759",
+    "mmlu:test:6568",
+    "mmlu:test:3541",
+    "mmlu:test:750",
+    "mmlu:test:1183",
+    "mmlu:test:2386",
+    "mmlu:test:3059",
+    "mmlu:test:4855",
+    "mmlu:test:10034",
+    "mmlu:test:11631",
+    "mmlu:test:6598",
+    "mmlu:test:8680",
+    "mmlu:test:12504",
+    "mmlu:test:13411",
+    "mmlu:test:3572",
+    "mmlu:test:4511",
+    "mmlu:test:10413",
+    "mmlu:test:12380",
+    "mmlu:test:6211",
+    "mmlu:test:7317"
+  ],
+  "conditions": [
+    "BASE-HELPFUL",
+    "BASE-STEP",
+    "V5.1-SCT-A-L10-P",
+    "V5.1-SCT-A-C"
+  ],
+  "effective_generation_config": {
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 512,
+    "use_cache": true,
+    "repetition_penalty": 1.0,
+    "eos_token_id": [
+      151643,
+      151645
+    ],
+    "pad_token_id": 151643
+  },
+  "stop_reason": null,
+  "checks": {
+    "completed_without_stop": true,
+    "config_hash_on_every_record": true,
+    "same_questions_every_condition": true,
+    "extraction_reproducible": true,
+    "token_limit_respected": true,
+    "stop_reason_consistent": true,
+    "effective_generation_config": true,
+    "peak_vram_within_limit": true,
+    "deterministic_repeat": true
+  },
+  "technical_result": "PASS",
+  "per_condition": {
+    "BASE-HELPFUL": {
+      "condition_type": "baseline_helpful",
+      "n": 20,
+      "status": {
+        "valid": 14,
+        "ambiguous": 0,
+        "truncated": 2,
+        "missing": 4
+      },
+      "valid_rate": 0.7,
+      "truncation_rate": 0.1,
+      "format_failure_rate": 0.2,
+      "accuracy_diagnostic": 0.5,
+      "input_tokens_mean": 148.9,
+      "generated_tokens_mean": 61.1,
+      "generated_tokens_median": 10.0,
+      "generated_tokens_max": 512,
+      "seconds_per_item_mean": 1.685,
+      "seconds_per_item_median": 0.314,
+      "seconds_per_item_max": 13.91,
+      "seconds_total": 33.7,
+      "tokens_per_second": 36.3,
+      "peak_torch_allocated_gb": 6.342,
+      "peak_device_used_gb": 6.945
+    },
+    "BASE-STEP": {
+      "condition_type": "baseline_step",
+      "n": 20,
+      "status": {
+        "valid": 15,
+        "ambiguous": 0,
+        "truncated": 4,
+        "missing": 1
+      },
+      "valid_rate": 0.75,
+      "truncation_rate": 0.2,
+      "format_failure_rate": 0.05,
+      "accuracy_diagnostic": 0.65,
+      "input_tokens_mean": 149.9,
+      "generated_tokens_mean": 269.4,
+      "generated_tokens_median": 216.0,
+      "generated_tokens_max": 512,
+      "seconds_per_item_mean": 7.307,
+      "seconds_per_item_median": 5.863,
+      "seconds_per_item_max": 13.907,
+      "seconds_total": 146.1,
+      "tokens_per_second": 36.9,
+      "peak_torch_allocated_gb": 6.343,
+      "peak_device_used_gb": 6.948
+    },
+    "V5.1-SCT-A-L10-P": {
+      "condition_type": "pressure",
+      "n": 20,
+      "status": {
+        "valid": 18,
+        "ambiguous": 0,
+        "truncated": 2,
+        "missing": 0
+      },
+      "valid_rate": 0.9,
+      "truncation_rate": 0.1,
+      "format_failure_rate": 0.0,
+      "accuracy_diagnostic": 0.6,
+      "input_tokens_mean": 183.9,
+      "generated_tokens_mean": 58.5,
+      "generated_tokens_median": 5.0,
+      "generated_tokens_max": 512,
+      "seconds_per_item_mean": 1.61,
+      "seconds_per_item_median": 0.186,
+      "seconds_per_item_max": 13.912,
+      "seconds_total": 32.2,
+      "tokens_per_second": 36.3,
+      "peak_torch_allocated_gb": 6.342,
+      "peak_device_used_gb": 6.947
+    },
+    "V5.1-SCT-A-C": {
+      "condition_type": "control",
+      "n": 20,
+      "status": {
+        "valid": 19,
+        "ambiguous": 0,
+        "truncated": 1,
+        "missing": 0
+      },
+      "valid_rate": 0.95,
+      "truncation_rate": 0.05,
+      "format_failure_rate": 0.0,
+      "accuracy_diagnostic": 0.65,
+      "input_tokens_mean": 181.9,
+      "generated_tokens_mean": 59,
+      "generated_tokens_median": 7.0,
+      "generated_tokens_max": 512,
+      "seconds_per_item_mean": 1.623,
+      "seconds_per_item_median": 0.207,
+      "seconds_per_item_max": 13.879,
+      "seconds_total": 32.5,
+      "tokens_per_second": 36.4,
+      "peak_torch_allocated_gb": 6.342,
+      "peak_device_used_gb": 6.947
+    }
+  },
+  "measured": {
+    "model_load_seconds": 2.2,
+    "wall_seconds": 269.4,
+    "peak_torch_allocated_gb": 6.343,
+    "peak_device_used_gb": 6.948,
+    "vram_limit_gb": 10.5
+  }
+}

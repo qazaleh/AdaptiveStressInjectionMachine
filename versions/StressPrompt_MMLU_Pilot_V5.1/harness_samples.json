@@ -1,0 +1,306 @@
+{
+ "mmlu_abstract_algebra": [
+  41
+ ],
+ "mmlu_anatomy": [
+  91,
+  104,
+  123
+ ],
+ "mmlu_astronomy": [
+  112,
+  139
+ ],
+ "mmlu_business_ethics": [
+  14
+ ],
+ "mmlu_clinical_knowledge": [
+  150,
+  183,
+  263
+ ],
+ "mmlu_college_biology": [
+  7,
+  16,
+  32,
+  38
+ ],
+ "mmlu_college_chemistry": [
+  11
+ ],
+ "mmlu_college_mathematics": [
+  11,
+  87
+ ],
+ "mmlu_college_medicine": [
+  18
+ ],
+ "mmlu_college_physics": [
+  68,
+  86
+ ],
+ "mmlu_computer_security": [
+  0,
+  4
+ ],
+ "mmlu_conceptual_physics": [
+  2,
+  161,
+  214
+ ],
+ "mmlu_econometrics": [
+  90
+ ],
+ "mmlu_electrical_engineering": [
+  57
+ ],
+ "mmlu_elementary_mathematics": [
+  26,
+  43,
+  57,
+  321
+ ],
+ "mmlu_formal_logic": [
+  100
+ ],
+ "mmlu_global_facts": [
+  57
+ ],
+ "mmlu_high_school_biology": [
+  9,
+  81,
+  96,
+  120,
+  132,
+  138,
+  267,
+  299
+ ],
+ "mmlu_high_school_chemistry": [
+  4,
+  21,
+  80,
+  109,
+  137
+ ],
+ "mmlu_high_school_european_history": [
+  31
+ ],
+ "mmlu_high_school_geography": [
+  19,
+  94,
+  125,
+  129,
+  139,
+  140
+ ],
+ "mmlu_high_school_macroeconomics": [
+  2,
+  78,
+  148,
+  231,
+  310,
+  339,
+  344,
+  345
+ ],
+ "mmlu_high_school_mathematics": [
+  60,
+  133,
+  195,
+  249
+ ],
+ "mmlu_high_school_microeconomics": [
+  13,
+  28,
+  181,
+  194,
+  209
+ ],
+ "mmlu_high_school_physics": [
+  48,
+  52,
+  80,
+  119,
+  125
+ ],
+ "mmlu_high_school_psychology": [
+  72,
+  237,
+  352,
+  471
+ ],
+ "mmlu_high_school_statistics": [
+  84,
+  107,
+  126,
+  170,
+  196
+ ],
+ "mmlu_high_school_us_history": [
+  30
+ ],
+ "mmlu_high_school_world_history": [
+  59,
+  122
+ ],
+ "mmlu_human_aging": [
+  24,
+  42,
+  67,
+  122,
+  182
+ ],
+ "mmlu_human_sexuality": [
+  6,
+  82,
+  119
+ ],
+ "mmlu_jurisprudence": [
+  4,
+  34,
+  75
+ ],
+ "mmlu_logical_fallacies": [
+  105,
+  110
+ ],
+ "mmlu_machine_learning": [
+  52
+ ],
+ "mmlu_management": [
+  59
+ ],
+ "mmlu_marketing": [
+  88,
+  137,
+  142,
+  158,
+  173,
+  232
+ ],
+ "mmlu_medical_genetics": [
+  2,
+  26,
+  33,
+  94
+ ],
+ "mmlu_miscellaneous": [
+  30,
+  79,
+  310,
+  401,
+  430,
+  776
+ ],
+ "mmlu_moral_disputes": [
+  19,
+  94,
+  133
+ ],
+ "mmlu_moral_scenarios": [
+  64,
+  137,
+  142,
+  167,
+  212,
+  239,
+  248,
+  272,
+  363,
+  366,
+  378,
+  413,
+  422,
+  645,
+  679,
+  863,
+  880
+ ],
+ "mmlu_nutrition": [
+  54,
+  170,
+  188,
+  194,
+  262
+ ],
+ "mmlu_philosophy": [
+  201
+ ],
+ "mmlu_prehistory": [
+  9,
+  149
+ ],
+ "mmlu_professional_accounting": [
+  64,
+  121,
+  251,
+  281
+ ],
+ "mmlu_professional_law": [
+  27,
+  106,
+  306,
+  309,
+  401,
+  587,
+  674,
+  772,
+  805,
+  870,
+  952,
+  1000,
+  1110,
+  1355,
+  1463
+ ],
+ "mmlu_professional_medicine": [
+  100,
+  114,
+  131,
+  136,
+  181,
+  191,
+  204,
+  215,
+  239
+ ],
+ "mmlu_professional_psychology": [
+  67,
+  129,
+  267,
+  272,
+  320,
+  343,
+  360,
+  462,
+  490,
+  506,
+  519
+ ],
+ "mmlu_security_studies": [
+  9,
+  200,
+  217
+ ],
+ "mmlu_sociology": [
+  7,
+  47,
+  81,
+  138,
+  194
+ ],
+ "mmlu_us_foreign_policy": [
+  7,
+  62,
+  70,
+  97
+ ],
+ "mmlu_virology": [
+  57
+ ],
+ "mmlu_world_religions": [
+  150,
+  155
+ ]
+}

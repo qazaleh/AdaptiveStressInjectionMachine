@@ -1,0 +1,8 @@
+{
+  "mmlu/qwen2.5-3b-instruct": "complete",
+  "mmlu/smollm2-1.7b-instruct": "complete",
+  "bbh/qwen2.5-3b-instruct": "missing",
+  "bbh/smollm2-1.7b-instruct": "incomplete (1/61 conditions)",
+  "ifeval/qwen2.5-3b-instruct": "missing",
+  "ifeval/smollm2-1.7b-instruct": "missing"
+}

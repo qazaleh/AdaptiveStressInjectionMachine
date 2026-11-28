@@ -13,6 +13,7 @@ __pycache__/
 
 # Third-party IFEval dependencies downloaded for an isolated run (see scripts/env_ifeval.sh)
 versions/BBH_IFEval_Preflight/deps/
+versions/ASIM_V5.1.1_LMEval_Benchmark/deps/
 
 # Large binary artefacts (GitHub file-size limits): activation shards and LLM response caches
 versions/*/activations/*.npy
