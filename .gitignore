@@ -29,3 +29,5 @@ versions/LM_Harness_Baseline_Validation/src/lm-evaluation-harness/
 versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/full_scanner_v1/features/
 versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/full_scanner_v1/_smoke*
 versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/full_scanner_v1/_work/
+# final_scanner_validation local intermediates (fold refits, state pickles, stdout/pid/exit-code files)
+versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/final_scanner_validation/_work/
