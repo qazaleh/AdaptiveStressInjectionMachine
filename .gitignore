@@ -31,3 +31,4 @@ versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/full_scanner_v1/_smoke*
 versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/full_scanner_v1/_work/
 # final_scanner_validation local intermediates (fold refits, state pickles, stdout/pid/exit-code files)
 versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/final_scanner_validation/_work/
+versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/scanner_behavioral_link_v1/_work/
