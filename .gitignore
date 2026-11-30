@@ -36,3 +36,5 @@ versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/scanner_behavioral_link_v1/_wo
 versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/dual_objective_scanner_v1/_work/
 # counterfactual_pressure_scanner_v1 local intermediates (chunks, preflight raw, baseline pairs)
 versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/counterfactual_pressure_scanner_v1/_work/
+# stakes_template_decomposition_v1 local intermediates
+versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/stakes_template_decomposition_v1/_work/
