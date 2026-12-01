@@ -1,7 +1,0 @@
-{
-  "model": "qwen2.5-3b-instruct",
-  "conditions_total": 811,
-  "wall_seconds": 3291.6,
-  "peak_gpu_memory_gb": 9.467,
-  "final_batch_size": 2
-}

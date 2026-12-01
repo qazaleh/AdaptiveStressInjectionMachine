@@ -1,46 +1,0 @@
-/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/scripts/prepare_manifest.py:55: DeprecationWarning: get_task_dict is deprecated. Use TaskManager.load() instead.
-  tasks = get_task_dict(H.TASKS, tm)
-Using the latest cached version of the dataset since cais/mmlu couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'high_school_biology' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/cais___mmlu/high_school_biology/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe (last modified on Tue Nov 24 16:57:53 2026).
-Using the latest cached version of the dataset since cais/mmlu couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'abstract_algebra' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/cais___mmlu/abstract_algebra/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe (last modified on Tue Nov 24 16:58:01 2026).
-Using the latest cached version of the dataset since openai/gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'main' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/openai___gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866 (last modified on Tue Nov 24 16:58:28 2026).
-Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'algebra' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/EleutherAI___hendrycks_math/algebra/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Tue Nov 24 16:58:41 2026).
-Using the latest cached version of the dataset since SaylorTwift/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'boolean_expressions' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/SaylorTwift___bbh/boolean_expressions/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd (last modified on Tue Nov 24 16:58:47 2026).
-Using the latest cached version of the dataset since SaylorTwift/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'date_understanding' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/SaylorTwift___bbh/date_understanding/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd (last modified on Tue Nov 24 16:58:50 2026).
-  0%|          | 0/50 [00:00<?, ?it/s] 34%|███▍      | 17/50 [00:00<00:00, 162.88it/s] 70%|███████   | 35/50 [00:00<00:00, 171.13it/s]100%|██████████| 50/50 [00:00<00:00, 172.44it/s]
-  0%|          | 0/50 [00:00<?, ?it/s] 36%|███▌      | 18/50 [00:00<00:00, 179.07it/s] 72%|███████▏  | 36/50 [00:00<00:00, 178.74it/s]100%|██████████| 50/50 [00:00<00:00, 178.54it/s]
-  0%|          | 0/50 [00:00<?, ?it/s] 56%|█████▌    | 28/50 [00:00<00:00, 276.05it/s]100%|██████████| 50/50 [00:00<00:00, 276.42it/s]
-  0%|          | 0/50 [00:00<?, ?it/s] 74%|███████▍  | 37/50 [00:00<00:00, 361.98it/s]100%|██████████| 50/50 [00:00<00:00, 361.82it/s]
-  0%|          | 0/50 [00:00<?, ?it/s] 76%|███████▌  | 38/50 [00:00<00:00, 372.40it/s]100%|██████████| 50/50 [00:00<00:00, 372.21it/s]
-  0%|          | 0/50 [00:00<?, ?it/s] 76%|███████▌  | 38/50 [00:00<00:00, 375.66it/s]100%|██████████| 50/50 [00:00<00:00, 372.99it/s]
-{
-  "phase": "B",
-  "records": 300,
-  "per_task": {
-    "mmlu_high_school_biology": 50,
-    "mmlu_abstract_algebra": 50,
-    "gsm8k": 50,
-    "minerva_math_algebra": 50,
-    "bbh_cot_fewshot_boolean_expressions": 50,
-    "bbh_cot_fewshot_date_understanding": 50
-  },
-  "dataset_revisions": {
-    "EleutherAI/hendrycks_math": [
-      "21a5633873b6a120296cce3e2df9d5550074f4a3"
-    ],
-    "SaylorTwift/bbh": [
-      "b5306be6f827cfafbb545ff5a51f96916029b0fd"
-    ],
-    "cais/mmlu": [
-      "c30699e8356da336a370243923dbaf21066bb9fe"
-    ],
-    "openai/gsm8k": [
-      "740312add88f781978c0658806c59bc2815b9866"
-    ]
-  }
-}

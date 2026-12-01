@@ -1,68 +1,0 @@
-2026-11-24:17:18:54 WARNING  [config.evaluate_config:337] --limit SHOULD ONLY BE USED FOR TESTING. REAL METRICS SHOULD NOT BE COMPUTED USING LIMIT.
-2026-11-24:17:19:02 INFO     [_cli.run:392] Selected Tasks: ['mmlu_high_school_biology', 'mmlu_abstract_algebra']
-2026-11-24:17:19:02 INFO     [evaluator:214] Setting random seed to 42 | Setting numpy seed to 42 | Setting torch manual seed to 42 | Setting fewshot manual seed to 42
-2026-11-24:17:19:02 INFO     [evaluator:239] Initializing hf model, with arguments: {'pretrained': '/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1', 'dtype': 'float16'}
-2026-11-24:17:19:04 INFO     [models.huggingface:289] Using device 'cuda:0'
-2026-11-24:17:19:05 INFO     [models.huggingface:582] Model parallel was set to False, max memory was not set, and device map was set to {'': 'cuda:0'}
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.47it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.08it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.95it/s]
-Using the latest cached version of the dataset since cais/mmlu couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'high_school_biology' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/cais___mmlu/high_school_biology/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe (last modified on Tue Nov 24 16:57:53 2026).
-Using the latest cached version of the dataset since cais/mmlu couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'abstract_algebra' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/cais___mmlu/abstract_algebra/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe (last modified on Tue Nov 24 16:58:01 2026).
-2026-11-24:17:19:06 INFO     [evaluator_utils:472] Selected tasks:
-2026-11-24:17:19:06 INFO     [evaluator_utils:506] Task: mmlu_abstract_algebra (mmlu/default/mmlu_abstract_algebra.yaml)
-2026-11-24:17:19:06 INFO     [evaluator_utils:506] Task: mmlu_high_school_biology (mmlu/default/mmlu_high_school_biology.yaml)
-2026-11-24:17:19:06 WARNING  [evaluator:335] Overwriting default num_fewshot of mmlu_high_school_biology from None to 5
-2026-11-24:17:19:06 WARNING  [evaluator:335] Overwriting default num_fewshot of mmlu_abstract_algebra from None to 5
-2026-11-24:17:19:06 INFO     [api.task:312] Building contexts for mmlu_high_school_biology on rank 0...
-  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 134.26it/s]
-2026-11-24:17:19:06 INFO     [api.task:312] Building contexts for mmlu_abstract_algebra on rank 0...
-  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 177.91it/s]
-2026-11-24:17:19:06 INFO     [evaluator:589] Running loglikelihood requests
-Tokenizing inputs:   0%|          | 0/40 [00:00<?, ?it/s]Tokenizing inputs: 100%|██████████| 40/40 [00:00<00:00, 651.91it/s]
-Running loglikelihood requests:   0%|          | 0/40 [00:00<?, ?it/s]Running loglikelihood requests:   2%|▎         | 1/40 [00:01<00:41,  1.06s/it]Running loglikelihood requests:  82%|████████▎ | 33/40 [00:01<00:00, 35.54it/s]Running loglikelihood requests: 100%|██████████| 40/40 [00:01<00:00, 32.25it/s]
-fatal: not a git repository (or any of the parent directories): .git
-2026-11-24:17:19:08 INFO     [loggers.evaluation_tracker:247] Saving results aggregated
-2026-11-24:17:19:08 INFO     [loggers.evaluation_tracker:119] Saving per-task samples to /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/override/harness_logs/phaseA/mmlu/__home__qazaleh__.cache__huggingface__hub__models--Qwen--Qwen2.5-3B-Instruct__snapshots__aa8e72537993ba99e69dfaafa59ed015b17504d1/*.jsonl
-hf ({'pretrained': '/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1', 'dtype': 'float16'}), gen_kwargs: ({}), limit: 5.0, num_fewshot: 5, batch_size: 8
-|       Tasks       |Version|Filter|n-shot|Metric|   |Value|   |Stderr|
-|-------------------|------:|------|-----:|------|---|----:|---|-----:|
-|abstract_algebra   |      1|none  |     5|acc   |↑  |  0.4|±  |0.2449|
-|high_school_biology|      1|none  |     5|acc   |↑  |  0.8|±  |0.2000|
-
-{
-  "phase": "A",
-  "variant": "override",
-  "group": "mmlu",
-  "gen_kwargs_override": null,
-  "argv": [
-    "lm-eval",
-    "run",
-    "--model",
-    "hf",
-    "--model_args",
-    "pretrained=/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1,dtype=float16",
-    "--tasks",
-    "mmlu_high_school_biology,mmlu_abstract_algebra",
-    "--apply_chat_template",
-    "--fewshot_as_multiturn",
-    "true",
-    "--batch_size",
-    "8",
-    "--seed",
-    "42",
-    "--limit",
-    "5",
-    "--log_samples",
-    "--output_path",
-    "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/override/harness_logs/phaseA/mmlu",
-    "--num_fewshot",
-    "5"
-  ],
-  "wall_seconds": 14.3,
-  "peak_gpu_memory_reserved_gb": 9.844,
-  "peak_gpu_memory_allocated_gb": 8.896,
-  "torch": "2.9.1+cu128",
-  "gpu": "NVIDIA GeForce RTX 2080 Ti",
-  "weights_unchanged": true
-}

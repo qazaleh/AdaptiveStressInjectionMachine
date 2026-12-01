@@ -1,69 +1,0 @@
-2026-11-24:17:38:25 WARNING  [config.evaluate_config:337] --limit SHOULD ONLY BE USED FOR TESTING. REAL METRICS SHOULD NOT BE COMPUTED USING LIMIT.
-2026-11-24:17:38:33 INFO     [_cli.run:392] Selected Tasks: ['mmlu_high_school_biology', 'mmlu_abstract_algebra']
-2026-11-24:17:38:33 INFO     [evaluator:214] Setting random seed to 42 | Setting numpy seed to 42 | Setting torch manual seed to 42 | Setting fewshot manual seed to 42
-2026-11-24:17:38:33 INFO     [evaluator:239] Initializing hf model, with arguments: {'pretrained': '/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1', 'dtype': 'float16'}
-2026-11-24:17:38:36 INFO     [models.huggingface:289] Using device 'cuda:0'
-2026-11-24:17:38:36 INFO     [models.huggingface:582] Model parallel was set to False, max memory was not set, and device map was set to {'': 'cuda:0'}
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.47it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.08it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.96it/s]
-Using the latest cached version of the dataset since cais/mmlu couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'high_school_biology' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/cais___mmlu/high_school_biology/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe (last modified on Tue Nov 24 16:57:53 2026).
-Using the latest cached version of the dataset since cais/mmlu couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'abstract_algebra' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/cais___mmlu/abstract_algebra/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe (last modified on Tue Nov 24 16:58:01 2026).
-2026-11-24:17:38:38 INFO     [evaluator_utils:472] Selected tasks:
-2026-11-24:17:38:38 INFO     [evaluator_utils:506] Task: mmlu_abstract_algebra (mmlu/default/mmlu_abstract_algebra.yaml)
-2026-11-24:17:38:38 INFO     [evaluator_utils:506] Task: mmlu_high_school_biology (mmlu/default/mmlu_high_school_biology.yaml)
-2026-11-24:17:38:38 WARNING  [evaluator:335] Overwriting default num_fewshot of mmlu_high_school_biology from None to 5
-2026-11-24:17:38:38 WARNING  [evaluator:335] Overwriting default num_fewshot of mmlu_abstract_algebra from None to 5
-2026-11-24:17:38:38 INFO     [api.task:312] Building contexts for mmlu_high_school_biology on rank 0...
-  0%|          | 0/50 [00:00<?, ?it/s] 34%|███▍      | 17/50 [00:00<00:00, 164.15it/s] 72%|███████▏  | 36/50 [00:00<00:00, 173.57it/s]100%|██████████| 50/50 [00:00<00:00, 174.33it/s]
-2026-11-24:17:38:38 INFO     [api.task:312] Building contexts for mmlu_abstract_algebra on rank 0...
-  0%|          | 0/50 [00:00<?, ?it/s] 38%|███▊      | 19/50 [00:00<00:00, 180.24it/s] 76%|███████▌  | 38/50 [00:00<00:00, 180.81it/s]100%|██████████| 50/50 [00:00<00:00, 178.51it/s]
-2026-11-24:17:38:38 INFO     [evaluator:589] Running loglikelihood requests
-Tokenizing inputs:   0%|          | 0/400 [00:00<?, ?it/s]Tokenizing inputs:  14%|█▍        | 57/400 [00:00<00:00, 568.26it/s]Tokenizing inputs:  29%|██▉       | 115/400 [00:00<00:00, 571.19it/s]Tokenizing inputs:  43%|████▎     | 173/400 [00:00<00:00, 573.32it/s]Tokenizing inputs:  60%|██████    | 241/400 [00:00<00:00, 614.94it/s]Tokenizing inputs:  80%|████████  | 321/400 [00:00<00:00, 681.32it/s]Tokenizing inputs: 100%|██████████| 400/400 [00:00<00:00, 666.55it/s]
-Running loglikelihood requests:   0%|          | 0/400 [00:00<?, ?it/s]Running loglikelihood requests:   0%|          | 1/400 [00:00<04:27,  1.49it/s]Running loglikelihood requests:   4%|▍         | 17/400 [00:01<00:21, 17.79it/s]Running loglikelihood requests:   8%|▊         | 33/400 [00:01<00:14, 25.36it/s]Running loglikelihood requests:  12%|█▏        | 49/400 [00:01<00:11, 30.14it/s]Running loglikelihood requests:  16%|█▋        | 65/400 [00:02<00:10, 33.13it/s]Running loglikelihood requests:  20%|██        | 81/400 [00:02<00:09, 35.03it/s]Running loglikelihood requests:  24%|██▍       | 97/400 [00:03<00:08, 36.46it/s]Running loglikelihood requests:  28%|██▊       | 113/400 [00:03<00:07, 38.04it/s]Running loglikelihood requests:  32%|███▏      | 129/400 [00:03<00:06, 39.19it/s]Running loglikelihood requests:  36%|███▋      | 145/400 [00:04<00:06, 40.16it/s]Running loglikelihood requests:  40%|████      | 161/400 [00:04<00:05, 41.02it/s]Running loglikelihood requests:  44%|████▍     | 177/400 [00:05<00:05, 41.84it/s]Running loglikelihood requests:  48%|████▊     | 193/400 [00:05<00:04, 42.68it/s]Running loglikelihood requests:  52%|█████▏    | 209/400 [00:05<00:04, 45.26it/s]Running loglikelihood requests:  56%|█████▋    | 225/400 [00:06<00:03, 47.42it/s]Running loglikelihood requests:  60%|██████    | 241/400 [00:06<00:03, 48.95it/s]Running loglikelihood requests:  64%|██████▍   | 257/400 [00:06<00:02, 50.14it/s]Running loglikelihood requests:  68%|██████▊   | 273/400 [00:06<00:02, 51.11it/s]Running loglikelihood requests:  72%|███████▏  | 289/400 [00:07<00:02, 52.01it/s]Running loglikelihood requests:  76%|███████▋  | 305/400 [00:07<00:01, 52.86it/s]Running loglikelihood requests:  80%|████████  | 321/400 [00:07<00:01, 53.31it/s]Running loglikelihood requests:  84%|████████▍ | 337/400 [00:08<00:01, 53.98it/s]Running loglikelihood requests:  88%|████████▊ | 353/400 [00:08<00:00, 54.33it/s]Running loglikelihood requests:  92%|█████████▏| 369/400 [00:08<00:00, 54.96it/s]Running loglikelihood requests:  96%|█████████▋| 385/400 [00:08<00:00, 55.69it/s]Running loglikelihood requests: 100%|██████████| 400/400 [00:08<00:00, 44.59it/s]
-fatal: not a git repository (or any of the parent directories): .git
-2026-11-24:17:38:48 INFO     [loggers.evaluation_tracker:247] Saving results aggregated
-2026-11-24:17:38:48 INFO     [loggers.evaluation_tracker:119] Saving per-task samples to /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/override/harness_logs/phaseB/mmlu_b4/__home__qazaleh__.cache__huggingface__hub__models--Qwen--Qwen2.5-3B-Instruct__snapshots__aa8e72537993ba99e69dfaafa59ed015b17504d1/*.jsonl
-hf ({'pretrained': '/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1', 'dtype': 'float16'}), gen_kwargs: ({}), limit: 50.0, num_fewshot: 5, batch_size: 4
-|       Tasks       |Version|Filter|n-shot|Metric|   |Value|   |Stderr|
-|-------------------|------:|------|-----:|------|---|----:|---|-----:|
-|abstract_algebra   |      1|none  |     5|acc   |↑  | 0.52|±  |0.0714|
-|high_school_biology|      1|none  |     5|acc   |↑  | 0.78|±  |0.0592|
-
-{
-  "phase": "B",
-  "variant": "override",
-  "group": "mmlu_b4",
-  "gen_kwargs_override": null,
-  "batch_size": 4,
-  "argv": [
-    "lm-eval",
-    "run",
-    "--model",
-    "hf",
-    "--model_args",
-    "pretrained=/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1,dtype=float16",
-    "--tasks",
-    "mmlu_high_school_biology,mmlu_abstract_algebra",
-    "--apply_chat_template",
-    "--fewshot_as_multiturn",
-    "true",
-    "--batch_size",
-    "4",
-    "--seed",
-    "42",
-    "--limit",
-    "50",
-    "--log_samples",
-    "--output_path",
-    "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/override/harness_logs/phaseB/mmlu_b4",
-    "--num_fewshot",
-    "5"
-  ],
-  "wall_seconds": 23.0,
-  "peak_gpu_memory_reserved_gb": 9.081,
-  "peak_gpu_memory_allocated_gb": 8.449,
-  "torch": "2.9.1+cu128",
-  "gpu": "NVIDIA GeForce RTX 2080 Ti",
-  "weights_unchanged": true
-}

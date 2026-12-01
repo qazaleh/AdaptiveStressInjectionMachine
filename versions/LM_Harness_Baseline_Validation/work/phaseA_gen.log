@@ -1,80 +1,0 @@
-2026-11-24:17:00:32 WARNING  [config.evaluate_config:337] --limit SHOULD ONLY BE USED FOR TESTING. REAL METRICS SHOULD NOT BE COMPUTED USING LIMIT.
-2026-11-24:17:00:40 INFO     [_cli.run:392] Selected Tasks: ['gsm8k', 'minerva_math_algebra', 'bbh_cot_fewshot_boolean_expressions', 'bbh_cot_fewshot_date_understanding']
-2026-11-24:17:00:40 INFO     [evaluator:214] Setting random seed to 42 | Setting numpy seed to 42 | Setting torch manual seed to 42 | Setting fewshot manual seed to 42
-2026-11-24:17:00:40 INFO     [evaluator:239] Initializing hf model, with arguments: {'pretrained': '/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1', 'dtype': 'float16'}
-2026-11-24:17:00:43 INFO     [models.huggingface:289] Using device 'cuda:0'
-2026-11-24:17:00:43 INFO     [models.huggingface:582] Model parallel was set to False, max memory was not set, and device map was set to {'': 'cuda:0'}
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.48it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.09it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.97it/s]
-Using the latest cached version of the dataset since openai/gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'main' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/openai___gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866 (last modified on Tue Nov 24 16:58:28 2026).
-Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'algebra' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/EleutherAI___hendrycks_math/algebra/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Tue Nov 24 16:58:41 2026).
-Using the latest cached version of the dataset since SaylorTwift/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'boolean_expressions' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/SaylorTwift___bbh/boolean_expressions/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd (last modified on Tue Nov 24 16:58:47 2026).
-Using the latest cached version of the dataset since SaylorTwift/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'date_understanding' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/SaylorTwift___bbh/date_understanding/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd (last modified on Tue Nov 24 16:58:50 2026).
-2026-11-24:17:00:45 INFO     [evaluator_utils:472] Selected tasks:
-2026-11-24:17:00:45 INFO     [evaluator_utils:506] Task: bbh_cot_fewshot_boolean_expressions (bbh/cot_fewshot/boolean_expressions.yaml)
-2026-11-24:17:00:45 INFO     [evaluator_utils:506] Task: bbh_cot_fewshot_date_understanding (bbh/cot_fewshot/date_understanding.yaml)
-2026-11-24:17:00:45 INFO     [evaluator_utils:506] Task: gsm8k (gsm8k/gsm8k.yaml)
-2026-11-24:17:00:45 INFO     [evaluator_utils:506] Task: minerva_math_algebra (minerva_math/minerva_math_algebra.yaml)
-2026-11-24:17:00:45 INFO     [evaluator:314] gsm8k: Using gen_kwargs: {'until': ['Question:', '</s>', '<|im_end|>'], 'do_sample': False, 'temperature': 0.0}
-2026-11-24:17:00:45 INFO     [evaluator:314] minerva_math_algebra: Using gen_kwargs: {'until': ['Problem:'], 'do_sample': False, 'temperature': 0.0}
-2026-11-24:17:00:45 INFO     [evaluator:314] bbh_cot_fewshot_boolean_expressions: Using gen_kwargs: {'max_gen_toks': 1024, 'until': ['</s>', 'Q', '\n\n'], 'do_sample': False, 'temperature': 0.0}
-2026-11-24:17:00:45 INFO     [evaluator:314] bbh_cot_fewshot_date_understanding: Using gen_kwargs: {'max_gen_toks': 1024, 'until': ['</s>', 'Q', '\n\n'], 'do_sample': False, 'temperature': 0.0}
-2026-11-24:17:00:45 INFO     [api.task:312] Building contexts for gsm8k on rank 0...
-  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 192.00it/s]
-2026-11-24:17:00:45 INFO     [api.task:312] Building contexts for minerva_math_algebra on rank 0...
-  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 361.17it/s]
-2026-11-24:17:00:45 INFO     [api.task:312] Building contexts for bbh_cot_fewshot_boolean_expressions on rank 0...
-  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 371.23it/s]
-2026-11-24:17:00:45 INFO     [api.task:312] Building contexts for bbh_cot_fewshot_date_understanding on rank 0...
-  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 380.27it/s]
-2026-11-24:17:00:45 INFO     [evaluator:589] Running generate_until requests
-Running generate_until requests:   0%|          | 0/20 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
-Running generate_until requests:   5%|▌         | 1/20 [00:10<03:12, 10.12s/it]Running generate_until requests:  30%|███       | 6/20 [00:19<00:39,  2.84s/it]Running generate_until requests:  55%|█████▌    | 11/20 [00:21<00:13,  1.53s/it]Running generate_until requests:  95%|█████████▌| 19/20 [00:22<00:00,  1.39it/s]Running generate_until requests: 100%|██████████| 20/20 [00:22<00:00,  1.11s/it]
-fatal: not a git repository (or any of the parent directories): .git
-2026-11-24:17:01:08 INFO     [loggers.evaluation_tracker:247] Saving results aggregated
-2026-11-24:17:01:08 INFO     [loggers.evaluation_tracker:119] Saving per-task samples to /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/harness_logs/phaseA/gen/__home__qazaleh__.cache__huggingface__hub__models--Qwen--Qwen2.5-3B-Instruct__snapshots__aa8e72537993ba99e69dfaafa59ed015b17504d1/*.jsonl
-hf ({'pretrained': '/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1', 'dtype': 'float16'}), gen_kwargs: ({}), limit: 5.0, num_fewshot: None, batch_size: 8
-|               Tasks               |Version|     Filter     |n-shot|  Metric   |   |Value|   |Stderr|
-|-----------------------------------|------:|----------------|-----:|-----------|---|----:|---|-----:|
-|bbh_cot_fewshot_boolean_expressions|    4.0|get-answer      |     3|exact_match|↑  |  0.0|±  |0.0000|
-|bbh_cot_fewshot_date_understanding |    4.0|get-answer      |     3|exact_match|↑  |  0.0|±  |0.0000|
-|gsm8k                              |    3.0|flexible-extract|     5|exact_match|↑  |  0.8|±  |0.2000|
-|                                   |       |strict-match    |     5|exact_match|↑  |  0.0|±  |0.0000|
-|minerva_math_algebra               |    3.1|none            |     4|exact_match|↑  |  0.0|±  |0.0000|
-|                                   |       |none            |     4|math_verify|↑  |  0.4|±  |0.2449|
-
-{
-  "phase": "A",
-  "group": "gen",
-  "argv": [
-    "lm-eval",
-    "run",
-    "--model",
-    "hf",
-    "--model_args",
-    "pretrained=/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1,dtype=float16",
-    "--tasks",
-    "gsm8k,minerva_math_algebra,bbh_cot_fewshot_boolean_expressions,bbh_cot_fewshot_date_understanding",
-    "--apply_chat_template",
-    "--fewshot_as_multiturn",
-    "true",
-    "--batch_size",
-    "8",
-    "--seed",
-    "42",
-    "--limit",
-    "5",
-    "--log_samples",
-    "--output_path",
-    "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/harness_logs/phaseA/gen"
-  ],
-  "wall_seconds": 36.3,
-  "peak_gpu_memory_reserved_gb": 7.38,
-  "peak_gpu_memory_allocated_gb": 7.105,
-  "torch": "2.9.1+cu128",
-  "gpu": "NVIDIA GeForce RTX 2080 Ti",
-  "weights_unchanged": true
-}

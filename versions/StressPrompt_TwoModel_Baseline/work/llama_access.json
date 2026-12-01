@@ -1,8 +1,0 @@
-{
-  "time": "2026-11-24 19:32:18",
-  "repo": "meta-llama/Meta-Llama-3-8B-Instruct",
-  "local_copies": [],
-  "hf_token_available": false,
-  "access": "denied",
-  "error": "GatedRepoError: 401 Client Error. (Request ID: Root=1-6b05bc12-088ce5a11f0082f461bb7ac0;148aaed4-9481-477e-b007-bb4e1e22abd9)"
-}

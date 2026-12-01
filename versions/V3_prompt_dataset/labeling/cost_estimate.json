@@ -1,9 +1,0 @@
-{
-  "timestamp": "2026-11-23T12:30:36+00:00",
-  "calls_planned_total": 18441,
-  "remaining_uncached_calls": 18160,
-  "cost_per_call_from_pilot_usd_upper": 0.0001522636925795052,
-  "estimated_remaining_usd_upper": 2.765108657243814,
-  "spent_before_usd_upper": 0.0432335,
-  "budget_usd": 10.0
-}

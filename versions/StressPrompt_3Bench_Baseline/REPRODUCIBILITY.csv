@@ -1,3 +1,0 @@
-benchmark,model,existing_baseline,items,identical_outputs,identical_scores,existing_score,rerun_score,baseline_used
-mmlu,qwen2.5-3b-instruct,"StressPrompt_Performance_200Q helpful_baseline ('you are a helpful assistant', batch 48 mixed-condition chunks) - consistency check only",200,191,197,0.65,0.655,re-run in this experiment (same setting as all conditions)
-mmlu,smollm2-1.7b-instruct,versions/SmolLM2_Baseline_200Q/PREDICTIONS_b16.csv,200,200,200,0.425,0.425,existing

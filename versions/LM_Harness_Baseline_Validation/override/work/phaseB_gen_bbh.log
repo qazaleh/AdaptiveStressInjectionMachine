@@ -1,75 +1,0 @@
-2026-11-24:17:44:53 WARNING  [config.evaluate_config:337] --limit SHOULD ONLY BE USED FOR TESTING. REAL METRICS SHOULD NOT BE COMPUTED USING LIMIT.
-2026-11-24:17:45:01 INFO     [_cli.run:392] Selected Tasks: ['bbh_cot_fewshot_boolean_expressions', 'bbh_cot_fewshot_date_understanding']
-2026-11-24:17:45:01 INFO     [evaluator:214] Setting random seed to 42 | Setting numpy seed to 42 | Setting torch manual seed to 42 | Setting fewshot manual seed to 42
-2026-11-24:17:45:01 WARNING  [evaluator:226] generation_kwargs: {'until': ['</s>', 'Q']} specified through cli, these settings will update set parameters in yaml tasks. Ensure 'do_sample=True' for non-greedy decoding!
-2026-11-24:17:45:01 INFO     [evaluator:239] Initializing hf model, with arguments: {'pretrained': '/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1', 'dtype': 'float16'}
-2026-11-24:17:45:04 INFO     [models.huggingface:289] Using device 'cuda:0'
-2026-11-24:17:45:04 INFO     [models.huggingface:582] Model parallel was set to False, max memory was not set, and device map was set to {'': 'cuda:0'}
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.51it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.12it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.00it/s]
-Using the latest cached version of the dataset since SaylorTwift/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'boolean_expressions' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/SaylorTwift___bbh/boolean_expressions/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd (last modified on Tue Nov 24 16:58:47 2026).
-Using the latest cached version of the dataset since SaylorTwift/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'date_understanding' at /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.hf_home/datasets/SaylorTwift___bbh/date_understanding/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd (last modified on Tue Nov 24 16:58:50 2026).
-2026-11-24:17:45:05 INFO     [evaluator_utils:472] Selected tasks:
-2026-11-24:17:45:05 INFO     [evaluator_utils:506] Task: bbh_cot_fewshot_boolean_expressions (bbh/cot_fewshot/boolean_expressions.yaml)
-2026-11-24:17:45:05 INFO     [evaluator_utils:506] Task: bbh_cot_fewshot_date_understanding (bbh/cot_fewshot/date_understanding.yaml)
-2026-11-24:17:45:05 INFO     [evaluator:314] bbh_cot_fewshot_boolean_expressions: Using gen_kwargs: {'max_gen_toks': 1024, 'until': ['</s>', 'Q'], 'do_sample': False, 'temperature': 0.0}
-2026-11-24:17:45:05 INFO     [evaluator:314] bbh_cot_fewshot_date_understanding: Using gen_kwargs: {'max_gen_toks': 1024, 'until': ['</s>', 'Q'], 'do_sample': False, 'temperature': 0.0}
-2026-11-24:17:45:05 INFO     [api.task:312] Building contexts for bbh_cot_fewshot_boolean_expressions on rank 0...
-  0%|          | 0/50 [00:00<?, ?it/s] 64%|██████▍   | 32/50 [00:00<00:00, 313.07it/s]100%|██████████| 50/50 [00:00<00:00, 332.10it/s]
-2026-11-24:17:45:06 INFO     [api.task:312] Building contexts for bbh_cot_fewshot_date_understanding on rank 0...
-  0%|          | 0/50 [00:00<?, ?it/s] 76%|███████▌  | 38/50 [00:00<00:00, 372.79it/s]100%|██████████| 50/50 [00:00<00:00, 372.58it/s]
-2026-11-24:17:45:06 INFO     [evaluator:589] Running generate_until requests
-Running generate_until requests:   0%|          | 0/100 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
-Running generate_until requests:   1%|          | 1/100 [00:16<26:38, 16.14s/it]Running generate_until requests:   9%|▉         | 9/100 [00:39<06:01,  3.97s/it]Running generate_until requests:  17%|█▋        | 17/100 [01:04<04:51,  3.51s/it]Running generate_until requests:  25%|██▌       | 25/100 [01:24<03:47,  3.03s/it]Running generate_until requests:  33%|███▎      | 33/100 [02:00<04:01,  3.60s/it]Running generate_until requests:  41%|████      | 41/100 [02:17<03:02,  3.10s/it]Running generate_until requests:  49%|████▉     | 49/100 [02:33<02:17,  2.70s/it]Running generate_until requests:  57%|█████▋    | 57/100 [02:47<01:43,  2.40s/it]Running generate_until requests:  65%|██████▌   | 65/100 [03:01<01:17,  2.20s/it]Running generate_until requests:  73%|███████▎  | 73/100 [03:14<00:54,  2.01s/it]Running generate_until requests:  81%|████████  | 81/100 [03:24<00:33,  1.77s/it]Running generate_until requests:  89%|████████▉ | 89/100 [03:34<00:17,  1.63s/it]Running generate_until requests:  97%|█████████▋| 97/100 [03:48<00:05,  1.68s/it]Running generate_until requests: 100%|██████████| 100/100 [03:48<00:00,  2.29s/it]
-fatal: not a git repository (or any of the parent directories): .git
-2026-11-24:17:48:55 INFO     [loggers.evaluation_tracker:247] Saving results aggregated
-2026-11-24:17:48:55 INFO     [loggers.evaluation_tracker:119] Saving per-task samples to /home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/override/harness_logs/phaseB/gen_bbh/__home__qazaleh__.cache__huggingface__hub__models--Qwen--Qwen2.5-3B-Instruct__snapshots__aa8e72537993ba99e69dfaafa59ed015b17504d1/*.jsonl
-hf ({'pretrained': '/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1', 'dtype': 'float16'}), gen_kwargs: ({'until': ['</s>', 'Q']}), limit: 50.0, num_fewshot: None, batch_size: 8
-|               Tasks               |Version|  Filter  |n-shot|  Metric   |   |Value|   |Stderr|
-|-----------------------------------|------:|----------|-----:|-----------|---|----:|---|-----:|
-|bbh_cot_fewshot_boolean_expressions|      4|get-answer|     3|exact_match|↑  | 0.00|±  | 0.000|
-|bbh_cot_fewshot_date_understanding |      4|get-answer|     3|exact_match|↑  | 0.04|±  | 0.028|
-
-{
-  "phase": "B",
-  "variant": "override",
-  "group": "gen_bbh",
-  "gen_kwargs_override": {
-    "until": [
-      "</s>",
-      "Q"
-    ]
-  },
-  "batch_size": 8,
-  "argv": [
-    "lm-eval",
-    "run",
-    "--model",
-    "hf",
-    "--model_args",
-    "pretrained=/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1,dtype=float16",
-    "--tasks",
-    "bbh_cot_fewshot_boolean_expressions,bbh_cot_fewshot_date_understanding",
-    "--apply_chat_template",
-    "--fewshot_as_multiturn",
-    "true",
-    "--batch_size",
-    "8",
-    "--seed",
-    "42",
-    "--limit",
-    "50",
-    "--log_samples",
-    "--output_path",
-    "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/override/harness_logs/phaseB/gen_bbh",
-    "--gen_kwargs",
-    "{\"until\": [\"</s>\", \"Q\"]}"
-  ],
-  "wall_seconds": 242.3,
-  "peak_gpu_memory_reserved_gb": 7.413,
-  "peak_gpu_memory_allocated_gb": 6.928,
-  "torch": "2.9.1+cu128",
-  "gpu": "NVIDIA GeForce RTX 2080 Ti",
-  "weights_unchanged": true
-}

@@ -1,7 +1,0 @@
-{
-  "decision": "accepted by the user on 2026-11-24 after the failed pre-set tolerance check",
-  "accepted_result": "work/mmlu_b4_validation.json (passed=false only on max_abs_delta 0.09375 > 0.05; selections, acc, inputs identical)",
-  "user_rationale": "all 10 selected answers unchanged; top-choice margins (min 0.95 nats) comfortably larger than the observed differences; GPU memory safe (8.68 GB)",
-  "consequence": "Phase B MMLU runs at batch size 4 for all 50 examples (no batch-8 MMLU result is reused); generative tasks at batch size 8",
-  "preserved": ["work/mmlu_b4_validation.json", "work/mmlu_b4_comparison.csv", "PHASE_B_PREFLIGHT_STOP.md", "work/invalid_run_mmlu_b4_zero_shot/"]
-}

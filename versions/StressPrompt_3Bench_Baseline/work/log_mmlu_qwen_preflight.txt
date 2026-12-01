@@ -1,4 +1,0 @@
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.74s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.29s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.36s/it]
-{"model": "qwen2.5-3b-instruct", "batch": 48, "condition_id": "V3-COR-L08-e4abda7379-B-CA", "system_tokens": 67, "max_prompt_tokens": 566, "peak_reserved_gb": 10.595, "seconds": 7.21, "ok": false}
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.26it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.86it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.75it/s]
-{"model": "qwen2.5-3b-instruct", "batch": 16, "condition_id": "V3-COR-L08-e4abda7379-B-CA", "system_tokens": 67, "max_prompt_tokens": 566, "peak_reserved_gb": 7.799, "seconds": 6.34, "ok": true}
