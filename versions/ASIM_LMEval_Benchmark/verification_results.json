@@ -243,11 +243,11 @@
     },
     "9_dataset_unchanged": {
       "result": "PASS",
-      "detail": "19 files of V5.1 build v5.1.1 match MANIFEST.sha256"
+      "detail": "16 files of V5.1 build v5.1.1 match MANIFEST.sha256"
     },
     "10_checkpoint_resume_tests": {
       "result": "PASS",
-      "detail": "14 passed in 0.08s"
+      "detail": "14 passed in 0.07s"
     },
     "11_dataset_cache_hashed": {
       "result": "PASS",

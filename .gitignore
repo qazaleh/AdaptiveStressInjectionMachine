@@ -38,3 +38,4 @@ versions/ASIM_LMEval_Benchmark/experiments/dual_objective_scanner_v1/_work/
 versions/ASIM_LMEval_Benchmark/experiments/counterfactual_pressure_scanner_v1/_work/
 # stakes_template_decomposition_v1 local intermediates
 versions/ASIM_LMEval_Benchmark/experiments/stakes_template_decomposition_v1/_work/
+versions/ASIM_LMEval_Benchmark/.hf_home/datasets/*.lock

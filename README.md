@@ -142,7 +142,7 @@ Step 1 starts at the repository root. Steps 2 and 3 run inside `versions/ASIM_LM
       $PY experiments/full_scanner_pilot_100/run_pilot.py package     # ZIP + read-back
       ```
 
-   2. `full_scanner_v1`, first the hidden-state extraction (about 2.35 hours), then the scanners (CPU):
+   2. `full_scanner_v1`, first the hidden-state extraction (GPU; about 2.35 hours), then the scanners (CPU):
 
       ```bash
       $PY experiments/full_scanner_v1/run_full_extraction.py smoke

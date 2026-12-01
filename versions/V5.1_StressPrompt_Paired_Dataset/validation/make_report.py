@@ -14,7 +14,6 @@ def main():
     R = json.loads((HERE / "validation_results.json").read_text())
     rows = {r["pair_id"]: r for r in csv.DictReader(open(HERE / "pair_status.csv"))}
 
-
     c = R["summary"]["checks"]
     yn = lambda b: "PASS" if b else "FAIL"  # noqa: E731
     q, s = R["7_token_length"]["by_tokenizer"]["qwen2.5-3b"], R["7_token_length"]["by_tokenizer"]["smollm2-1.7b"]
