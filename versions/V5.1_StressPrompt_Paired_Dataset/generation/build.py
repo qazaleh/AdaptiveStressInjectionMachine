@@ -1,7 +1,7 @@
 """Build the V5.1 paired dataset. Deterministic, CPU only, no model inference (tokenizers loaded without weights).
 
 Run from the project root:
-  PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 .venv/bin/python "versions/V5.1_StressPrompt_Paired_Dataset/generation/build.py"
+  PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 versions/LM_Harness_Baseline_Validation/.venv/bin/python "versions/V5.1_StressPrompt_Paired_Dataset/generation/build.py"
 """
 from __future__ import annotations
 

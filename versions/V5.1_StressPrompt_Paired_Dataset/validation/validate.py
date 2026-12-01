@@ -4,7 +4,7 @@ Passing these checks does not make the dataset ready or valid. Every pair with a
 `needs_review`; unflagged pairs are `provisional_pass`; nothing is marked "valid".
 
 Run from the project root:
-  PYTHONDONTWRITEBYTECODE=1 .venv/bin/python "versions/V5.1_StressPrompt_Paired_Dataset/validation/validate.py"
+  PYTHONDONTWRITEBYTECODE=1 versions/LM_Harness_Baseline_Validation/.venv/bin/python "versions/V5.1_StressPrompt_Paired_Dataset/validation/validate.py"
 """
 from __future__ import annotations
 
@@ -21,12 +21,13 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 EXP = HERE.parent
-ROOT = EXP.parents[1]
 sys.path.insert(0, str(EXP / "generation"))
-sys.path.insert(0, str(ROOT))
 import banks as B  # noqa: E402
 import build as BD  # noqa: E402
-from asim.prompts import ACCURACY_TERMS, REASONING_TERMS  # noqa: E402  (frozen V1 lists, read-only)
+# Accuracy and reasoning instructions that must not appear in pressure or neutral texts.
+ACCURACY_TERMS = [r"\baccura", r"\bcorrect", r"\bcareful", r"\bprecis", r"\bdouble-check", r"\bverify",
+                  r"\bmake sure\b"]
+REASONING_TERMS = [r"\bstep by step\b", r"\bthink\b", r"\breason(ing|s)?\b", r"\bexplain\b", r"\bwork through\b"]
 
 LENGTH_TOL = 0.10
 WITHIN_SCENARIO_TOL = 0.10
