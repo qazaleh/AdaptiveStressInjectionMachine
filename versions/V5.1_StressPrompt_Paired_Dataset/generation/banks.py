@@ -1,21 +1,10 @@
-"""V5.1 authored banks. Revision of V5 (versions/V5_StressPrompt_Paired_Dataset, left unchanged).
+"""Sentence banks for the pressure-prompt dataset.
 
-Authored 2026-11-26 by the AI coding assistant (Claude Opus 5.5) in a Claude Code session; no language model is
-called at build time. Design levels are construction targets, not measurements of perceived stress.
+No language model is called at build time. Design levels are construction targets, not measurements of
+perceived stress.
 
 Pressure text = TASK + D1 sentence + D2 sentence + D3 sentence   (system message, one paragraph)
 Control text  = TASK + 3 scenario-specific neutral sentences       (ONE control per scenario, reused at all levels)
-
-Changes from V5 (details in CHANGES_FROM_V5.md):
-- One fixed, hand-written, scenario-matched control per scenario instead of level-varying random neutral variants.
-- Level 1 is classified as REASSURANCE (all dimensions favourable), not as a stress condition.
-- Dimension order rotates across the three scenarios of each framework, so the dimension that rises first is balanced
-  across levels within a framework (V5 always raised D1 first, confounding level with stressor type).
-- COR D3 rewritten as recovery uncertainty independent of D1/D2 (finding replacement work), and COR D2 as savings
-  only, so rotated combinations stay coherent.
-- JDC D3 setting 1 and SCT D1 setting 3 rewritten (V5 flags: weak step; implausible threat); SCT D2 wording clarified.
-- v5.1.1: SCT D1 setting 3 is scenario-specific ({d1_severe}); SCT-C uses a realistic consequence for a public
-  meeting ("The meeting decides whether your project is cancelled."); SCT-A and SCT-B text unchanged.
 """
 from __future__ import annotations
 

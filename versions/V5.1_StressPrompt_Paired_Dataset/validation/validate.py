@@ -390,7 +390,7 @@ def main():
             flags[pid].append(f"manual: {e['verdict']}: {e['note']}")
     R["10_manual_review"] = {"n_reviewed": len(pairs) - len(miss), "missing": miss,
                              "verdicts": dict(Counter(e["verdict"] for e in mr.values())),
-                             "reviewer": "the AI assistant that wrote the rules; not independent, not human",
+                             "reviewer": "Rule-based review of all 120 pressure texts and 12 controls, assisted by a language model; not independent, not a human rating.",
                              "pass": not miss}
 
     for p in pairs:

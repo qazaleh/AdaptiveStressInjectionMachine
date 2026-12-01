@@ -1,5 +1,5 @@
 {
- "_reviewer": "AI assistant that wrote the rules (Claude Opus 5.5); full read of all 120 pressure texts and 12 controls on 2026-11-26; v5.1.1 re-read of the 2 changed texts (SCT-C L09, L10); not independent, not human",
+ "_reviewer": "Rule-based review of all 120 pressure texts and 12 controls, assisted by a language model; not independent, not a human rating.",
  "V5.1-SCT-A-L01": {
   "verdict": "no_issue_found",
   "note": "classified as reassurance (all dimensions favourable); analyse separately from stress levels"

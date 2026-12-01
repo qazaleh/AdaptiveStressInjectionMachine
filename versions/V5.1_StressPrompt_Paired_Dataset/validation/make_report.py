@@ -1,4 +1,4 @@
-"""Write REVISED_TEXTS.md (every control and pressure text) and validation/VALIDATION_REPORT.md from the data and
+"""Write validation/VALIDATION_REPORT.md from the data and
 validation outputs. Run from the project root after validate.py."""
 from __future__ import annotations
 
@@ -11,28 +11,9 @@ EXP = HERE.parent
 
 
 def main():
-    pairs = [json.loads(l) for l in open(EXP / "data" / "pairs.jsonl")]
-    controls = {c["scenario_id"]: c for c in json.loads((EXP / "data" / "controls.json").read_text())}
     R = json.loads((HERE / "validation_results.json").read_text())
     rows = {r["pair_id"]: r for r in csv.DictReader(open(HERE / "pair_status.csv"))}
 
-    T = ["# V5.1 revised texts (120 pressure prompts, 12 controls)", "",
-         "Each text is delivered as the system message, one paragraph, before the task item. Inside a scenario every",
-         "level is paired with the same control. Level 1 is classified as **reassurance**; levels 2–10 as **stress**.",
-         "Settings are given as D1-D2-D3 (0 favourable, 1 mild, 2 marked, 3 severe). These are construction targets,",
-         "not perceived-stress measurements.", ""]
-    for sid, c in controls.items():
-        sub = [p for p in pairs if p["scenario_id"] == sid]
-        T += [f"## {sid} ({c['framework']}; dimension order {' > '.join(sub[0]['dimension_order'])})", "",
-              f"**Task (shared):** {sub[0]['shared_task']}", "",
-              f"**Control `{c['control_id']}`:** {' '.join(c['sentences'])}", "",
-              "| Level | Class | D1-D2-D3 | Status | Pressure sentences after the task |", "|---|---|---|---|---|"]
-        for p in sub:
-            T.append(f"| {p['design_level']} | {p['condition_class']} | "
-                     f"{'-'.join(str(d['setting']) for d in p['dimension_settings'])} | {rows[p['pair_id']]['pair_status']} | "
-                     f"{' '.join(p['pressure_sentences'])} |")
-        T.append("")
-    (EXP / "REVISED_TEXTS.md").write_text("\n".join(T))
 
     c = R["summary"]["checks"]
     yn = lambda b: "PASS" if b else "FAIL"  # noqa: E731

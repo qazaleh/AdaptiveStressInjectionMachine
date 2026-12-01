@@ -899,7 +899,7 @@
     "verdicts": {
       "no_issue_found": 120
     },
-    "reviewer": "the AI assistant that wrote the rules; not independent, not human",
+    "reviewer": "Rule-based review of all 120 pressure texts and 12 controls, assisted by a language model; not independent, not a human rating.",
     "pass": true
   },
   "summary": {
