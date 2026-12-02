@@ -167,19 +167,25 @@ Step 1 starts at the repository root. Steps 2 and 3 run inside `versions/ASIM_LM
    4. `gated_residual_v1`:
 
       ```bash
-      $PY experiments/gated_residual_v1/run_gated_residual.py check | smoke | run | package
+      $PY experiments/gated_residual_v1/run_gated_residual.py check
+      $PY experiments/gated_residual_v1/run_gated_residual.py smoke
+      $PY experiments/gated_residual_v1/run_gated_residual.py run
+      $PY experiments/gated_residual_v1/run_gated_residual.py package
       ```
 
    5. `gated_residual_v2`:
 
       ```bash
-      $PY experiments/gated_residual_v2/run_gated_residual_v2.py check | smoke | run | package
+      $PY experiments/gated_residual_v2/run_gated_residual_v2.py check
+      $PY experiments/gated_residual_v2/run_gated_residual_v2.py smoke
+      $PY experiments/gated_residual_v2/run_gated_residual_v2.py run
+      $PY experiments/gated_residual_v2/run_gated_residual_v2.py package
       ```
 
    6. `final_scanner_validation` (stages `tests`, `folds`, `analyse`, `verify`; `all` runs them in order):
 
       ```bash
-      python run_final_validation.py all
+      $PY experiments/final_scanner_validation/run_final_validation.py all
       ```
 
    7. `scanner_behavioral_link_v1` (CPU only):
@@ -211,10 +217,17 @@ Step 1 starts at the repository root. Steps 2 and 3 run inside `versions/ASIM_LM
       $PY experiments/counterfactual_pressure_scanner_v1/run_experiment.py verify
       ```
 
-   10. `stakes_template_decomposition_v1` (CPU only; stages in order: `prespec`, `outputs`, `decode`, `behaviour`, `intervention`, `report`, `verify`):
+   10. `stakes_template_decomposition_v1` (CPU only):
 
        ```bash
-       $PY experiments/stakes_template_decomposition_v1/run_analysis.py prespec   (then the others)
+       $PY experiments/stakes_template_decomposition_v1/run_analysis.py prespec   # writes the pre-specified tests first
+       $PY experiments/stakes_template_decomposition_v1/run_analysis.py outputs
+       $PY experiments/stakes_template_decomposition_v1/run_analysis.py lexical   # exploratory edit-distance control
+       $PY experiments/stakes_template_decomposition_v1/run_analysis.py decode
+       $PY experiments/stakes_template_decomposition_v1/run_analysis.py behaviour
+       $PY experiments/stakes_template_decomposition_v1/run_analysis.py intervention
+       $PY experiments/stakes_template_decomposition_v1/run_analysis.py report
+       $PY experiments/stakes_template_decomposition_v1/run_analysis.py verify
        ```
 
    11. `text_baseline_lofo_v1` (CPU only; about 26 seconds):
